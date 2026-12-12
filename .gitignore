@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+papers/*/data/*.csv
+papers/*/data/*.zip
+papers/*/data/*.txt
+papers/*/data/openml/

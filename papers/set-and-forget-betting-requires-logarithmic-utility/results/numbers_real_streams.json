@@ -1,0 +1,957 @@
+{
+ "triple-identification-ab-stream": {
+  "_in": "triple-identification-ab-stream",
+  "stream_rate": {
+   "value": 0.003815,
+   "at": "the stream converts at $"
+  },
+  "arm_rate": {
+   "value": 0.003350550896557142,
+   "at": "converts at $0.38\\%$ ($"
+  },
+  "control_rate": {
+   "value": 0.002223934823296268,
+   "at": "against the control arm's $"
+  },
+  "subsample_stride": {
+   "value": 40.0,
+   "at": "subsample: every $"
+  },
+  "file_rows_read_millions": {
+   "value": 12.0,
+   "at": "th row of the first $"
+  },
+  "file_rows_millions": {
+   "value": 13.979592,
+   "at": "million of the $"
+  },
+  "rate_first_100000": {
+   "value": 0.00467,
+   "at": "along the file order, from $"
+  },
+  "rate_last_50000": {
+   "value": 0.00168,
+   "at": "events to $"
+  },
+  "running_rate_at_last_first_crossing": {
+   "value": 0.004586092288666168,
+   "at": "the running conversion rate ($"
+  },
+  "null_multiples": {
+   "value": [
+    0.6,
+    0.8,
+    1.0,
+    1.25,
+    1.6
+   ],
+   "at": [
+    "five base rates $p_0$, at $",
+    "rates $p_0$, at $0.6$, $",
+    "at $0.6$, $0.8$, $1$, $",
+    "$0.8$, $1$, $1.25$ and $"
+   ]
+  },
+  "gammas": {
+   "value": [
+    0.25,
+    0.5,
+    1.5
+   ],
+   "at": [
+    "with $\\gamma \\in \\{",
+    "with $\\gamma \\in \\{0.25,",
+    "stress test $\\gamma =",
+    "at the convex $\\gamma=",
+    "logarithm and $\\gamma =",
+    "0.25$ cross and $\\gamma =",
+    "= 0.5$ and $\\gamma =",
+    "rates at $\\gamma \\in \\{",
+    "at $\\gamma \\in \\{0.25,",
+    "$\\gamma \\in \\{0.25, 0.5,",
+    "rate: at $\\gamma =",
+    "$e$-process at $\\gamma =",
+    "those at $\\gamma =",
+    "\\DKL(P\\|Q)$ at $\\gamma =",
+    "with the tilt at $\\gamma ="
+   ]
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": [
+    "$\\log(1/\\alpha)$, $\\alpha =",
+    "\\log(1/\\alpha)$ at $\\alpha ="
+   ]
+  },
+  "delta_a_means": {
+   "value": [
+    0.0004258686673187107,
+    0.003121484845102892,
+    0.004811217822953422
+   ],
+   "at": [
+    "$\\Delta_a$ averaging $\\{",
+    "averaging $\\{0.00043,",
+    "$\\{0.00043, 0.0031,"
+   ]
+  },
+  "delta_b_means": {
+   "value": [
+    0.0005754964407336249,
+    0.0061879006625665586,
+    0.05530489405228276
+   ],
+   "at": [
+    "$\\Delta_b$ averaging $\\{",
+    "averaging $\\{0.00058,",
+    "$\\{0.00058, 0.0062,"
+   ]
+  },
+  "delta_a_half_range": {
+   "value": [
+    0.007045217069602929,
+    0.0005990697603894088
+   ],
+   "at": [
+    "$\\Delta_a$ falls from $",
+    "at the smallest $p_0$ to $"
+   ]
+  },
+  "final_e_value": {
+   "value": 1.8915793407886403e+37,
+   "at": "ends the stream at $\\widehat{E} \\approx"
+  },
+  "largest_null_rate": {
+   "value": 0.0035582957172740287,
+   "at": "is still above $p_0$ ($"
+  },
+  "tilt_growth_ratios": {
+   "value": [
+    0.8598858044561859,
+    -0.4309987537255593,
+    -5.6674396991894564
+   ],
+   "at": [
+    "control rate this equals $",
+    "at $\\gamma = 0.25$, $-",
+    "at $\\gamma = 0.5$ and $-"
+   ]
+  },
+  "subsample_rows": {
+   "value": 300000.0,
+   "at": "read through a $"
+  },
+  "stream_events": {
+   "value": 200000.0,
+   "at": [
+    "the stream is the first $",
+    "per-step average over the $"
+   ]
+  },
+  "treatment_events": {
+   "value": 254585.0,
+   "at": "of the subsample's $"
+  },
+  "first_window_events": {
+   "value": 100000.0,
+   "at": "over the first $"
+  },
+  "last_window_events": {
+   "value": 50000.0,
+   "at": "over the last $"
+  },
+  "first_crossing_smallest_null": {
+   "value": 1856.0,
+   "at": "first crossing comes at step $"
+  },
+  "first_crossing_largest_null": {
+   "value": 77626.0,
+   "at": "smallest $p_0$ and at step $"
+  },
+  "tilted_crossing_rates": {
+   "value": 5.0,
+   "at": "also crosses at all "
+  },
+  "tilted_first_crossing_range": {
+   "value": [
+    7526.0,
+    128526.0
+   ],
+   "at": "between steps $"
+  }
+ },
+ "hedge-horizon-stability": {
+  "_in": "hedge-horizon-stability",
+  "etas": {
+   "value": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    5.0
+   ],
+   "at": [
+    "for each $\\eta \\in \\{",
+    "for each $\\eta \\in \\{0.1,",
+    "$\\eta \\in \\{0.1, 0.25,",
+    "\\in \\{0.1, 0.25, 0.5,",
+    "\\{0.1, 0.25, 0.5, 0.75,",
+    "0.25, 0.5, 0.75, 1.0,",
+    "0.25, 0.5, 0.75, 1.0, 1.5,",
+    "0.5, 0.75, 1.0, 1.5, 2.0,",
+    "$0.197$ at $\\eta =",
+    "learning rate is $\\eta ="
+   ]
+  },
+  "ci_level": {
+   "value": 0.95,
+   "at": "with block-bootstrap $"
+  },
+  "gap_smallest_rate": {
+   "value": 0.1966350331615155,
+   "at": "horizon-stability}a): $"
+  },
+  "gap_bayes_rate": {
+   "value": 0.22065955272393098,
+   "at": "= 0.1$, rising through $"
+  },
+  "gap_largest_rate": {
+   "value": 0.22964515424007323,
+   "at": "$0.221$ at $\\eta = 1$ to $"
+  },
+  "argmin_bootstrap_share": {
+   "value": 0.989,
+   "at": "over series puts $"
+  },
+  "series": {
+   "value": 200.0,
+   "at": [
+    "uses the first $",
+    "learning rate $\\eta$ over the $"
+   ]
+  },
+  "experts": {
+   "value": 10.0,
+   "at": "order of the file, with a $"
+  },
+  "burn_in": {
+   "value": 48.0,
+   "at": "burn-in of $"
+  },
+  "largest_rate": {
+   "value": 5.0,
+   "at": "$0.230$ at $\\eta = "
+  }
+ },
+ "hedge-horizon-optimality": {
+  "_in": "hedge-horizon-optimality",
+  "minimizing_rates": {
+   "value": [
+    0.75,
+    0.5,
+    0.25,
+    0.1
+   ],
+   "at": [
+    "minimizing $\\eta$ falls from $",
+    "falls from $0.75$ through $",
+    "through $0.5$ and $",
+    "$0.5$ and $0.25$ to $",
+    "learning rate falls from $",
+    "falls from $0.75$ to $"
+   ]
+  },
+  "bayes_excess_first": {
+   "value": 0.025229793395150857,
+   "at": "exceeds the minimum by $"
+  },
+  "bayes_excess_later": {
+   "value": [
+    0.4729422572670392,
+    9.36558079501147
+   ],
+   "at": [
+    "on the excess grows from $",
+    "grows from $0.47$ to $"
+   ]
+  },
+  "log_k": {
+   "value": 2.302585092994046,
+   "at": "exceeds $\\log K ="
+  },
+  "bayes_mean_regret": {
+   "value": [
+    2.1262387102985962,
+    2.255775146581362
+   ],
+   "at": [
+    "mean $R_1$ rises from $",
+    "rises from $2.13$ to $"
+   ]
+  },
+  "smallest_rate": {
+   "value": 0.1,
+   "at": "while the mean at $\\eta ="
+  },
+  "smallest_rate_regret": {
+   "value": [
+    5.367417364406919,
+    -7.1098056484301075
+   ],
+   "at": [
+    "travels from $",
+    "travels from $5.37$ to $-"
+   ]
+  },
+  "control_expert_mean_step": {
+   "value": 0.5,
+   "at": "experts with means $0,"
+  },
+  "control_expert_mean_max": {
+   "value": 4.5,
+   "at": "means $0,0.5,\\dots,"
+  },
+  "horizons": {
+   "value": [
+    56.0,
+    93.0,
+    154.0,
+    255.0,
+    423.0,
+    700.0
+   ],
+   "at": "horizon grid $T \\in \\{"
+  },
+  "series": {
+   "value": 200.0,
+   "at": [
+    "horizon grows. Of the $",
+    "best fixed expert over the $"
+   ]
+  },
+  "series_minimizer_moves": {
+   "value": 112.0,
+   "at": "$200$ series, $"
+  },
+  "first_horizons": {
+   "value": [
+    56.0,
+    93.0
+   ],
+   "at": [
+    "at no horizon. At $T=",
+    "nats; from $T="
+   ]
+  },
+  "bayes_minimizes_some_horizon": {
+   "value": 9.0,
+   "at": "at some horizon in $"
+  },
+  "bayes_minimizes_every_horizon": {
+   "value": 2.0,
+   "at": "at every horizon in $"
+  },
+  "series_minimizer_fixed": {
+   "value": 88.0,
+   "at": "Among the $"
+  },
+  "most_concentrating_rate": {
+   "value": 5.0,
+   "at": "concentrating rate swept, $\\eta="
+  },
+  "fixed_at_most_concentrating": {
+   "value": 68.0,
+   "at": "$\\eta=5$, takes $"
+  },
+  "fixed_at_bayes": {
+   "value": 2.0,
+   "at": "the Bayesian point takes $"
+  },
+  "series_by_horizon": {
+   "value": 1200.0,
+   "at": [
+    "(b) the share of the $",
+    "this data. Across the $"
+   ]
+  },
+  "percent_above_log_k": {
+   "value": [
+    37.333333333333336,
+    68.58333333333333
+   ],
+   "at": [
+    "2.303$, against $",
+    "against $37$ to $"
+   ]
+  },
+  "real_minimizing_rate_count": {
+   "value": 4.0,
+   "at": "on the real streams it takes "
+  },
+  "control_series": {
+   "value": 40.0,
+   "at": "well-specified panel, $"
+  },
+  "control_length": {
+   "value": 4000.0,
+   "at": "series of length $"
+  },
+  "control_experts": {
+   "value": 10.0,
+   "at": "drawn from the first of "
+  },
+  "control_horizons": {
+   "value": [
+    87.0,
+    165.0,
+    312.0,
+    590.0,
+    1117.0,
+    2113.0,
+    4000.0
+   ],
+   "at": "horizons of its grid, $T\\in\\{"
+  },
+  "control_horizon_count": {
+   "value": 7.0,
+   "at": "$\\eta=2$ at all "
+  }
+ },
+ "anytime-power-clinical-replay": {
+  "_in": "anytime-power-clinical-replay",
+  "rate_obs": {
+   "value": 0.5619047619047619,
+   "at": [
+    "recurrence rates (Obs $",
+    "vs.\\ control $"
+   ]
+  },
+  "rate_lev": {
+   "value": 0.5548387096774193,
+   "at": [
+    "rates (Obs $0.562$, Lev $",
+    "arm (recurrence $"
+   ]
+  },
+  "rate_lev_5fu": {
+   "value": 0.39144736842105265,
+   "at": [
+    "Lev $0.555$, Lev$+5$-FU $",
+    "arm (recurrence $"
+   ]
+  },
+  "wald_alternative": {
+   "value": 0.45,
+   "at": "at a recurrence rate of $"
+  },
+  "gammas": {
+   "value": [
+    0.5,
+    1.5
+   ],
+   "at": [
+    "at $\\gamma \\in \\{",
+    "at $\\gamma \\in \\{0.5,",
+    "mixture $0.035$, $U_{",
+    "$0.035$, $U_{0.5}$ $0.043$, $U_{",
+    "for the in-hypothesis $U_{",
+    "Inada-violating $U_{",
+    "ranks above the $\\gamma =",
+    "of $0.997$ the $\\gamma ="
+   ]
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": "e-to-rejection at $\\alpha ="
+  },
+  "type_i_kelly": {
+   "value": 0.035,
+   "at": "is below $\\alpha$: Kelly $"
+  },
+  "type_i_wald": {
+   "value": 0.04,
+   "at": "Kelly $0.035$, Wald $"
+  },
+  "type_i_mixture": {
+   "value": 0.035,
+   "at": "Wald $0.040$, mixture $"
+  },
+  "type_i_u05": {
+   "value": 0.0425,
+   "at": "$0.035$, $U_{0.5}$ $"
+  },
+  "type_i_u15": {
+   "value": 0.01,
+   "at": "$0.043$, $U_{1.5}$ $"
+  },
+  "power_kelly": {
+   "value": 0.9975,
+   "at": "attains anytime power $"
+  },
+  "power_u05": {
+   "value": 0.79,
+   "at": "clinical-replay}), against $"
+  },
+  "power_u15": {
+   "value": 0.0,
+   "at": "in-hypothesis $U_{0.5}$ and $"
+  },
+  "margin": {
+   "value": 0.20750000000000002,
+   "at": "in-hypothesis comparator is $"
+  },
+  "sweep_log_reference": {
+   "value": 0.9966666666666667,
+   "at": "a log reference of $"
+  },
+  "sweep_half_power": {
+   "value": 0.7483333333333333,
+   "at": "= 0.5$ comparator attains $"
+  },
+  "sweep_margin": {
+   "value": 0.2483333333333334,
+   "at": "a margin of about $"
+  },
+  "lev_effect_size": {
+   "value": -0.0070660522273425785,
+   "at": "the arm with effect size $-"
+  },
+  "lev_ttr_kelly": {
+   "value": 27.1,
+   "at": "for the Kelly test (mean $"
+  },
+  "lev_ttr_wald": {
+   "value": 124.88888888888889,
+   "at": "mis-specified Wald (mean $"
+  },
+  "effect_ttr_wald": {
+   "value": 59.5825,
+   "at": "than the Kelly test ($"
+  },
+  "effect_ttr_kelly": {
+   "value": 73.82205513784461,
+   "at": "test ($59.6$ against $"
+  },
+  "bakeoff_wald_kelly": {
+   "value": 0.0,
+   "at": "coincide exactly, to $"
+  },
+  "patients": {
+   "value": 929.0,
+   "at": "moertel1990levamisole} ($"
+  },
+  "replays": {
+   "value": 400.0,
+   "at": "for each arm we draw $"
+  },
+  "replay_patients": {
+   "value": 300.0,
+   "at": "replay streams of $"
+  },
+  "log_leads_from": {
+   "value": 26.0,
+   "at": "CRRA baselines from $"
+  }
+ },
+ "log_anytime_eval": {
+  "_in": "log_anytime_eval",
+  "effect_ttr": {
+   "value": [
+    59.5825,
+    73.82205513784461
+   ],
+   "at": [
+    "the Kelly $e$-process ($",
+    "($59.6$ against $"
+   ]
+  },
+  "ab_subsample_rows": {
+   "value": 300000.0,
+   "at": "testing study runs on a $"
+  }
+ },
+ "crra-gamma-sweep": {
+  "_in": "crra-gamma-sweep",
+  "grid": {
+   "value": [
+    -2.0,
+    -1.0,
+    -0.5,
+    -0.25,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.85,
+    1.15,
+    1.25,
+    1.5,
+    2.0
+   ],
+   "at": [
+    "-1,\\allowbreak -",
+    "-0.5,\\allowbreak -",
+    "-0.25,\\allowbreak -",
+    "0,\\allowbreak",
+    "0.1,\\allowbreak",
+    "\\dots,\\allowbreak",
+    "0.8,\\allowbreak",
+    "0.85,\\allowbreak",
+    "1.15,\\allowbreak",
+    "1.25,\\allowbreak"
+   ]
+  },
+  "excluded_band": {
+   "value": [
+    0.85,
+    1.15
+   ],
+   "at": [
+    "2\\}$, skipping the band $",
+    "the band $0.85<\\gamma<",
+    "the unmeasured band $",
+    "band $0.85<\\gamma<"
+   ]
+  },
+  "leverage_cap": {
+   "value": 1.7999999989996787,
+   "at": [
+    "leverage cap $|\\lambda|\\le",
+    "leverage cap $|\\lambda|="
+   ]
+  },
+  "first_capped_gamma": {
+   "value": 0.8,
+   "at": [
+    "of panel (b) from $\\gamma=",
+    "construction. From $\\gamma =",
+    "flat from $\\gamma="
+   ]
+  },
+  "near_log_bound": {
+   "value": 0.015,
+   "at": "power stays within $"
+  },
+  "ci_level": {
+   "value": 0.95,
+   "at": "shaded in gray and $"
+  },
+  "log_reference": {
+   "value": 0.9966666666666667,
+   "at": "a log reference of $"
+  },
+  "arm_a_minus_2": {
+   "value": 0.9833333333333333,
+   "at": "crra-gamma-sweep}a) reads $"
+  },
+  "arm_a_minus_1": {
+   "value": 0.9916666666666667,
+   "at": "$0.983$ at $\\gamma = -2$, $"
+  },
+  "arm_a_flat": {
+   "value": 0.9966666666666667,
+   "at": "at $\\gamma = -1$ and $"
+  },
+  "arm_a_flat_range": {
+   "value": [
+    -0.5,
+    0.2
+   ],
+   "at": [
+    "$0.997$ from $\\gamma = -",
+    "from $\\gamma = -0.5$ to $"
+   ]
+  },
+  "arm_a_tail_gammas": {
+   "value": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.85
+   ],
+   "at": [
+    "then $0.987$ at $\\gamma =",
+    "= 0.3$, $0.952$ at $",
+    "$0.952$ at $0.4$, $0.748$ at $",
+    "$0.748$ at $0.5$, $0.365$ at $",
+    "$0.365$ at $0.6$, $0.150$ at $",
+    "$0.150$ at $0.7$ and $0.090$ at $",
+    "and $0.090$ at $0.8$. At $"
+   ]
+  },
+  "arm_a_tail_power": {
+   "value": [
+    0.9866666666666667,
+    0.9516666666666667,
+    0.7483333333333333,
+    0.365,
+    0.15,
+    0.09
+   ],
+   "at": [
+    "= -0.5$ to $0.2$, then $",
+    "at $\\gamma = 0.3$, $",
+    "= 0.3$, $0.952$ at $0.4$, $",
+    "$0.4$, $0.748$ at $0.5$, $",
+    "$0.5$, $0.365$ at $0.6$, $",
+    "$0.150$ at $0.7$ and $"
+   ]
+  },
+  "arm_a_last": {
+   "value": 0.13333333333333333,
+   "at": "excluded band, it reads $"
+  },
+  "arm_a_above": {
+   "value": 0.98,
+   "at": "Power stays above $"
+  },
+  "arm_a_above_range_end": {
+   "value": 0.3,
+   "at": "for $-2\\le\\gamma \\le"
+  },
+  "exponent_at_end": {
+   "value": 1.4285714285714286,
+   "at": "lies between $1/3$ and $"
+  },
+  "arm_a_at_most": {
+   "value": 0.15,
+   "at": "$1.43$, and is at most $"
+  },
+  "arm_a_at_most_from": {
+   "value": 0.7,
+   "at": "every tested $\\gamma$ in $["
+  },
+  "arm_b_log": {
+   "value": 1.0,
+   "at": "crra-gamma-sweep}b) reads $"
+  },
+  "arm_b_gammas": {
+   "value": [
+    0.4,
+    0.5,
+    0.6,
+    0.7
+   ],
+   "at": [
+    "then $0.945$ at $\\gamma =",
+    "= 0.4$, $0.822$ at $",
+    "$0.822$ at $0.5$, $0.560$ at $",
+    "$0.560$ at $0.6$ and $0.340$ at $",
+    "at $0.7$. From $\\gamma ="
+   ]
+  },
+  "arm_b_power": {
+   "value": [
+    0.945,
+    0.8216666666666667,
+    0.56,
+    0.34
+   ],
+   "at": [
+    "$1.000$ at log, then $",
+    "at $\\gamma = 0.4$, $",
+    "= 0.4$, $0.822$ at $0.5$, $",
+    "$0.560$ at $0.6$ and $"
+   ]
+  },
+  "cap_crossing_gamma": {
+   "value": 0.7656163320108964,
+   "at": "the cap near $\\gamma="
+  },
+  "log_meets_reference": {
+   "value": 0.0,
+   "at": "the log reference to $"
+  },
+  "max_type_i": {
+   "value": 0.04666666666666667,
+   "at": "anytime type-I error is $"
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": "at the nominal $\\alpha ="
+  },
+  "arm_a_replays": {
+   "value": 600.0,
+   "at": [
+    "arm A draws $",
+    "normal-approximation bands over the $"
+   ]
+  },
+  "arm_a_patients": {
+   "value": 300.0,
+   "at": "fresh replay streams of $"
+  },
+  "arm_b_replays": {
+   "value": 600.0,
+   "at": "Observation), with $"
+  },
+  "arm_b_pairs": {
+   "value": 600.0,
+   "at": "replays at its horizon of $"
+  },
+  "gamma_values": {
+   "value": 19.0,
+   "at": [
+    "both arms run on the ",
+    "both arms and all "
+   ]
+  },
+  "exponent_at_lowest_gamma": {
+   "value": 0.3333333333333333,
+   "at": "lies between $"
+  },
+  "exponent_floor_below_one": {
+   "value": 3.0,
+   "at": "where the exponent exceeds $"
+  }
+ },
+ "real-truncation-mismatch": {
+  "_in": "real-truncation-mismatch",
+  "gammas": {
+   "value": [
+    0.25,
+    0.5,
+    0.75,
+    1.5
+   ],
+   "at": [
+    "at $\\gamma\\in\\{-1,0,",
+    "at $\\gamma\\in\\{-1,0,0.25,",
+    "$\\gamma\\in\\{-1,0,0.25,0.5,",
+    "\\gamma\\in\\{-1,0,0.25,0.5,0.75,"
+   ]
+  },
+  "leverage_cap": {
+   "value": 0.95,
+   "at": "leverage cap $|\\pi^*| \\le"
+  },
+  "null_level": {
+   "value": 0.05,
+   "at": "line at $1$ is the $p <"
+  },
+  "ratio_min": {
+   "value": 11.659755408830867,
+   "at": "bottom), at $"
+  },
+  "p_floor": {
+   "value": 0.004975124378109453,
+   "at": "every one at the $p ="
+  },
+  "colon_readings": {
+   "value": [
+    0.003162725031258677,
+    0.15641266376210303
+   ],
+   "at": [
+    "its $5$ readings, between $",
+    "$3\\times10^{-3}$ and $"
+   ]
+  },
+  "colon_ratio": {
+   "value": [
+    1.7888729026537398,
+    1.9842917550809684
+   ],
+   "at": [
+    "they sit at $",
+    "sit at $1.79$--$"
+   ]
+  },
+  "colon_p": {
+   "value": 0.14427860696517414,
+   "at": "null mean with $p \\approx"
+  },
+  "criteo_visit_rate_rise": {
+   "value": [
+    0.024266666666666666,
+    0.0866
+   ],
+   "at": [
+    "with a visit rate that rises from $",
+    "rises from $0.024$ to $"
+   ]
+  },
+  "horizon": {
+   "value": 512.0,
+   "at": "at the horizon $T="
+  },
+  "volatility_window": {
+   "value": 60.0,
+   "at": "over the previous $"
+  },
+  "fx_steps": {
+   "value": [
+    322637.0,
+    322955.0
+   ],
+   "at": "EUR/USD and USD/JPY ($"
+  },
+  "m4_steps": {
+   "value": 353086.0,
+   "at": "concatenated ($"
+  },
+  "normalization_change_bound": {
+   "value": 1e-06,
+   "at": "by less than $"
+  },
+  "regime_states": {
+   "value": 4.0,
+   "at": "discretized to $K="
+  },
+  "bins": {
+   "value": 9.0,
+   "at": "states and $B="
+  },
+  "bin_share": {
+   "value": 0.1111111111111111,
+   "at": "visit rate is below $"
+  },
+  "shuffles": {
+   "value": 200.0,
+   "at": [
+    "compared with $",
+    "floor of a $"
+   ]
+  },
+  "nonlog_readings": {
+   "value": 15.0,
+   "at": "All $"
+  },
+  "ratio_max": {
+   "value": 199.03533885394427,
+   "at": "$11.7$ to $"
+  },
+  "colon_patients": {
+   "value": 929.0,
+   "at": "the colon trial ($n = "
+  },
+  "colon_readings_count": {
+   "value": 5.0,
+   "at": "and none of its $"
+  },
+  "colon_readings_above_null": {
+   "value": 0.0,
+   "at": "exists there to find, and "
+  },
+  "criteo_runs": {
+   "value": 7.0,
+   "at": "blocks of the treatment arm, "
+  },
+  "criteo_rows": {
+   "value": 300000.0,
+   "at": "seven runs in $"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "built": "2026-11-20T00:50:26Z",
+  "content_sha": "sha256:db4e9136bc0e21bdf20d7212729bb7f6b61a1528eba45cfce29e30eeea4f6f7d",
+  "figures": {
+    "figures/anytime_power_clinical_replay.pdf": "fe013493a08f9cdbce82e6040309f958c580a6dba894b0f1299f3cf70b435c4f",
+    "figures/crra_gamma_sweep.pdf": "f75aeeacb7733cd5d91bbd2d63699cbcf28c3c50c530f99f3e0d1aeca8b5fa64",
+    "figures/growth_rate_convergence.pdf": "05ec07678d6227a164a0627de64b27faadfdcc93e52c2a5883a0a7b0ab40c153",
+    "figures/hedge_horizon_optimality.pdf": "2e67cd2d59b9d752aef38417826219fa23d97608140bc98b8ac28a26b56fa07e",
+    "figures/hedge_horizon_stability.pdf": "4f914b0a906ce227e207ce374b8f63e8177cd01be49637ad986232b4457f484d",
+    "figures/horizon_stability_gap.pdf": "939b4e0c2dff8438b607deb86fb7207f05150cf020fd98a7e3c94a3e618f1930",
+    "figures/merton_finite_step_cost.pdf": "bae52866b3780809a876347e1a243dfa97cc09e0775623673348e1310a7126ab",
+    "figures/numeraire_bakeoff.pdf": "f64ac156972c376e66081b3de1c4c6ee84f47decb9771307521fd01769e8c2dc",
+    "figures/numeraire_dominance_fx_bars.pdf": "b8aa2aa557bfb74ab0e1bcd3b8206dcbda8a974fdad9509c14aaecfa24a56721",
+    "figures/real_truncation_mismatch.pdf": "bb0efa2d4ba9f992a608fdfd82b9f6a06c1728c25661927b9660d8545db9ff85",
+    "figures/triple_identification_ab_stream.pdf": "c45d145db747b5886b7b043069e439f09ff0873af9fa3ee23a749b597340e367",
+    "figures/triple_identification_bernoulli.pdf": "772584698dc182b0c1eaf2bf73853bfe8dcfdfb05596929f6671d6b53d8e7593",
+    "figures/universal_portfolio_regret.pdf": "f9dc2fb98f7374bce1f59f2bd2d4cc8f6461db82cb63c92d4c4a76a36d754b17",
+    "figures/value_of_information_slope.pdf": "d156be8a2ce8eb4f4b63e25c963cd57bfdae93558d760b6f48e47ae9eb70e5ff",
+    "figures/wealth_independence_converse.pdf": "9ab12b70c1d234d5b53266e815d1b7205a7ddd994da540c19c04f54d78684d33"
+  },
+  "pdf_bytes": 1056638,
+  "pdf_sha256": "d2abb68c3f0023deb7b3ae3ac317d78701646c3ebb857e2626cbecad0277096b",
+  "schema": 1,
+  "source": "manuscript",
+  "source_fingerprint": "86edf67cf94f8bb0467750d5ca0e4f497dc96cf12aeb9333a05c780508b30a3e",
+  "source_sha256": "68cbb562d21b5464481d36af0bc853c5e09ff8d3cc368d7c57f33f013503883e",
+  "title": "Set-and-forget betting requires logarithmic utility",
+  "version": "v3"
+}

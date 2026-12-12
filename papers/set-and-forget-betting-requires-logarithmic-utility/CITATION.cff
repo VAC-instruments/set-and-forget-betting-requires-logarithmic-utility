@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below. The paper is a manuscript with no arXiv identifier yet."
+title: "Set-and-forget betting requires logarithmic utility (reproduction code)"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+license: MIT
+repository-code: "https://github.com/VAC-instruments/set-and-forget-betting-requires-logarithmic-utility/tree/main/papers/set-and-forget-betting-requires-logarithmic-utility"
+preferred-citation:
+  type: unpublished
+  title: "Set-and-forget betting requires logarithmic utility"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  notes: "Manuscript. It has no arXiv identifier yet."
+  url: "https://github.com/VAC-instruments/set-and-forget-betting-requires-logarithmic-utility/blob/main/papers/set-and-forget-betting-requires-logarithmic-utility/paper/set-and-forget-betting-requires-logarithmic-utility.pdf"
+  filename: paper/set-and-forget-betting-requires-logarithmic-utility.pdf

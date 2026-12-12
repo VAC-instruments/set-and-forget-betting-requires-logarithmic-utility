@@ -1,0 +1,567 @@
+{
+ "cover-kelly-finite-sample-regret": {
+  "_in": "cover-kelly-finite-sample-regret",
+  "synthetic_rates": {
+   "value": [
+    0.4,
+    0.5,
+    0.6
+   ],
+   "at": [
+    "Bernoulli at $p \\in \\{",
+    "streams at $p \\in \\{"
+   ]
+  },
+  "hedge_rates": {
+   "value": [
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5
+   ],
+   "at": "and Hedge at $\\eta \\in \\{"
+  },
+  "hedge_rates_drawn": {
+   "value": [
+    0.5,
+    1.5
+   ],
+   "at": [
+    "curves are Hedge at $\\eta=",
+    "at $\\eta=0.5$ and $\\eta="
+   ]
+  },
+  "grid_gap_caption": {
+   "value": 0.010050335853501506,
+   "at": "about $\\log((K+1)/K)\\approx"
+  },
+  "slope_range": {
+   "value": [
+    -0.0020496679456812705,
+    0.23987730442164135
+   ],
+   "at": [
+    "is in the range $[-",
+    "is in the range $[-0.002,"
+   ]
+  },
+  "interior_frequency": {
+   "value": [
+    0.2,
+    0.8
+   ],
+   "at": [
+    "$\\hat p_t$ lies between $",
+    "lies between $0.2$ and $"
+   ]
+  },
+  "distance_from_asymptotic_value": {
+   "value": 0.06,
+   "at": "regret tracks, to within $"
+  },
+  "asymptotic_rate": {
+   "value": 0.5,
+   "at": "the regret rises by about $"
+  },
+  "interior_slopes": {
+   "value": [
+    0.22233972852641123,
+    0.23987730442164135
+   ],
+   "at": [
+    "and the fitted slopes are $",
+    "fitted slopes are $0.22$--$"
+   ]
+  },
+  "opening_run_peak": {
+   "value": [
+    3.0954555869311022,
+    4.286022404396277
+   ],
+   "at": [
+    "the regret to between $",
+    "to between $3.1$ and $"
+   ]
+  },
+  "log_k": {
+   "value": 4.59511985013459,
+   "at": "the bound $\\log K \\approx"
+  },
+  "class_ordered_slopes": {
+   "value": [
+    -0.0020496679456812705,
+    0.13554135580973897
+   ],
+   "at": [
+    "slopes lie between $-",
+    "lie between $-0.002$ and $"
+   ]
+  },
+  "final_regret": {
+   "value": [
+    2.3293049572554896,
+    3.239182559750475
+   ],
+   "at": [
+    "final regret runs from $",
+    "the shortest streams to $"
+   ]
+  },
+  "horizon_to_reach_log_k": {
+   "value": [
+    12374.408634263535,
+    15707.963267948951
+   ],
+   "at": [
+    "$T$ between $",
+    "$1.2\\times 10^{4}$ and $"
+   ]
+  },
+  "terminal_gap": {
+   "value": 0.01005033585351905,
+   "at": "regret exceeds Cover's by $"
+  },
+  "grid_gap_k99": {
+   "value": 0.010050335853501506,
+   "at": "which at $K = 99$ is $"
+  },
+  "grid_sweep_gaps": {
+   "value": [
+    0.02020270731760654,
+    0.01005033585364501,
+    0.005012541823688821,
+    0.0020020026708174044,
+    0.0010005003337241192,
+    0.0005001250418246173
+   ],
+   "at": [
+    "999, 1999\\}$ give $",
+    "give $0.0202$, $",
+    "$0.0202$, $0.0101$, $",
+    "$0.0101$, $0.0050$, $",
+    "$0.0050$, $0.0020$, $",
+    "$0.0020$, $0.0010$ and $"
+   ]
+  },
+  "grid_sweep_deviation": {
+   "value": 1.1891793704449372e-05,
+   "at": "and $0.0005$, each within $"
+  },
+  "grid_outermost_points": {
+   "value": [
+    0.01,
+    0.99
+   ],
+   "at": [
+    "grid's outermost points, $",
+    "points, $0.01$ and $"
+   ]
+  },
+  "largest_path_gap": {
+   "value": 0.7173687421503132,
+   "at": "$e$-process's by up to $"
+  },
+  "best_grid_point_within": {
+   "value": 0.010000000000000009,
+   "at": "is consistently within $"
+  },
+  "streams": {
+   "value": 11.0,
+   "at": [
+    "comparison on ",
+    "\\textbf{On all ",
+    "curves on the ",
+    "0.24]$ across the ",
+    "the same constant on all "
+   ]
+  },
+  "class_ordered_streams": {
+   "value": 7.0,
+   "at": "so on those "
+  },
+  "length_wine": {
+   "value": 178.0,
+   "at": [
+    "Wine ($n = "
+   ]
+  },
+  "length_iris": {
+   "value": 150.0,
+   "at": [
+    "Iris ($n = "
+   ]
+  },
+  "length_balance_scale": {
+   "value": 576.0,
+   "at": [
+    "balance-scale ($n = "
+   ]
+  },
+  "length_pima": {
+   "value": 768.0,
+   "at": [
+    "diabetes ($n = "
+   ]
+  },
+  "length_synthetic": {
+   "value": 1000.0,
+   "at": [
+    "0.6\\}$, $n = ",
+    "of $p$ for $T = "
+   ]
+  },
+  "classes_wine": {
+   "value": 3.0,
+   "at": "Wine ($n = 178$, "
+  },
+  "classes_iris": {
+   "value": 3.0,
+   "at": "Iris ($n = 150$, "
+  },
+  "grid_size": {
+   "value": 99.0,
+   "at": [
+    "k = 1, \\ldots, ",
+    "throughout, where $K=",
+    "best grid point with $K = ",
+    "which at $K = "
+   ]
+  },
+  "grid_denominator": {
+   "value": 100.0,
+   "at": "\\{p_k = k / "
+  },
+  "grid_sizes_swept": {
+   "value": [
+    49.0,
+    99.0,
+    199.0,
+    499.0,
+    999.0,
+    1999.0
+   ],
+   "at": "reproduces that expression: $K \\in \\{"
+  },
+  "balance_scale_opening_run": {
+   "value": 24.0,
+   "at": [
+    "which opens with $",
+    "stream opens with $"
+   ]
+  },
+  "terminal_gap_agreement_decimals": {
+   "value": 12.0,
+   "at": "streams to "
+  },
+  "gap_settles_within": {
+   "value": 150.0,
+   "at": "within the first $"
+  }
+ },
+ "log_anytime_eval": {
+  "_in": "log_anytime_eval",
+  "log_k_rounded": {
+   "value": 4.59511985013459,
+   "at": "below the $\\log K\\approx"
+  },
+  "interior_frequency": {
+   "value": [
+    0.2,
+    0.8
+   ],
+   "at": [
+    "frequency of ones lies between $",
+    "lies between $0.2$ and $"
+   ]
+  },
+  "slope_range": {
+   "value": [
+    -0.0020496679456812705,
+    0.23987730442164135
+   ],
+   "at": [
+    "on $\\log T$ ranges from $-",
+    "ranges from $-0.002$ to $"
+   ]
+  },
+  "final_regret": {
+   "value": [
+    2.3293049572554896,
+    3.239182559750475
+   ],
+   "at": [
+    "and its final value from $",
+    "value from $2.33$ to $"
+   ]
+  },
+  "horizon_bound": {
+   "value": 1000.0,
+   "at": "study, at $T\\le "
+  },
+  "grid_size": {
+   "value": 99.0,
+   "at": "grid size $K="
+  }
+ },
+ "gro-growth-rate-convergence": {
+  "_in": "gro-growth-rate-convergence",
+  "oracle_relative_error": {
+   "value": 0.01127562834432265,
+   "at": [
+    "\\mathrm{Ber}(1/2))$ to $\\le",
+    "of $4\\%$ to $5\\%$. The $"
+   ]
+  },
+  "ci_level": {
+   "value": 0.95,
+   "at": "bands are BCa-bootstrap"
+  },
+  "slope_range": {
+   "value": [
+    -0.5233606782186586,
+    -0.5805252402881729
+   ],
+   "at": [
+    "convergence} lie between $-",
+    "lie between $-0.52$ and $-"
+   ]
+  },
+  "slope_Beta(1,1)": {
+   "value": -0.5428776116432334,
+   "at": "CI contains $-1/2$: $-"
+  },
+  "slope_interval_Beta(1,1)": {
+   "value": [
+    -0.5535541663198182,
+    -0.5310810375998785
+   ],
+   "at": [
+    "$-1/2$: $-0.543$ [$-",
+    "$-0.543$ [$-0.554, -"
+   ]
+  },
+  "slope_Beta(2,1)": {
+   "value": -0.5233606782186586,
+   "at": "-0.531$] for Beta(1,1), $-"
+  },
+  "slope_interval_Beta(2,1)": {
+   "value": [
+    -0.5372898853272305,
+    -0.5113813455983135
+   ],
+   "at": [
+    "for Beta(1,1), $-0.523$ [$-",
+    "$-0.523$ [$-0.537, -"
+   ]
+  },
+  "slope_Beta(1,2)": {
+   "value": -0.5391962585291653,
+   "at": "-0.511$] for Beta(2,1), $-"
+  },
+  "slope_interval_Beta(1,2)": {
+   "value": [
+    -0.5512500274747745,
+    -0.5281228796014529
+   ],
+   "at": [
+    "for Beta(2,1), $-0.539$ [$-",
+    "$-0.539$ [$-0.551, -"
+   ]
+  },
+  "slope_Beta(5,5)": {
+   "value": -0.5805252402881729,
+   "at": "-0.528$] for Beta(1,2), $-"
+  },
+  "slope_interval_Beta(5,5)": {
+   "value": [
+    -0.5935382135322737,
+    -0.5683216699798599
+   ],
+   "at": [
+    "for Beta(1,2), $-0.581$ [$-",
+    "$-0.581$ [$-0.594, -"
+   ]
+  },
+  "slope_Beta(0.5,0.5)": {
+   "value": -0.5402490504686216,
+   "at": "for Beta(5,5), and $-"
+  },
+  "slope_interval_Beta(0.5,0.5)": {
+   "value": [
+    -0.5517266926199788,
+    -0.5274126236395947
+   ],
+   "at": [
+    "Beta(5,5), and $-0.540$ [$-",
+    "and $-0.540$ [$-0.552, -"
+   ]
+  },
+  "min_r2": {
+   "value": 0.998,
+   "at": "Beta(0.5,0.5). $R^2 \\ge"
+  },
+  "beta_half": {
+   "value": [
+    0.5,
+    0.5
+   ],
+   "at": [
+    "] for Beta(",
+    "] for Beta(0.5,",
+    "U-shaped Beta(",
+    "U-shaped Beta(0.5,",
+    "only for Beta(",
+    "only for Beta(0.5,"
+   ]
+  },
+  "sigma2_u_shaped": {
+   "value": 0.2370793669233028,
+   "at": "family has $\\overline{\\sigma^2} \\approx"
+  },
+  "sigma2_bell": {
+   "value": 0.08528560193429388,
+   "at": "at $\\overline{\\sigma^2} \\approx"
+  },
+  "sigma2_ratio": {
+   "value": 2.779828734819209,
+   "at": "$\\overline{\\sigma^2}$ is about $"
+  },
+  "relative_gap_bound": {
+   "value": 0.05,
+   "at": "at $T = 1000$ is below $"
+  },
+  "relative_gap_u_shaped": {
+   "value": 0.04042205240831476,
+   "at": "for Beta(0.5, 0.5), at $"
+  },
+  "relative_gap_others": {
+   "value": [
+    0.053172188562769195,
+    0.1534594715773913
+   ],
+   "at": [
+    "relative gaps between $",
+    "gaps between $0.053$ and $"
+   ]
+  },
+  "relative_gap_bell": {
+   "value": 0.1534594715773913,
+   "at": "is the largest at $"
+  },
+  "fluctuation_ratio_1000": {
+   "value": [
+    1.0003166769798313,
+    1.1683906647003401
+   ],
+   "at": [
+    "the per-trajectory gap is $",
+    "gap is $1.00$ to $"
+   ]
+  },
+  "fluctuation_ratio_10000": {
+   "value": [
+    0.9174943249963224,
+    1.0254770550635615
+   ],
+   "at": [
+    "at $T = 1000$ and $",
+    "$T = 1000$ and $0.92$ to $"
+   ]
+  },
+  "monte_carlo_relative_se": {
+   "value": [
+    0.039252038259111804,
+    0.05062860651965456
+   ],
+   "at": [
+    "standard error of $",
+    "error of $4\\%$ to $"
+   ]
+  },
+  "plug_in_relative_error": {
+   "value": [
+    0.01099413895084613,
+    0.05034573425869331
+   ],
+   "at": [
+    "for each trajectory, is $",
+    "trajectory, is $1.1\\%$ to $"
+   ]
+  },
+  "plug_in_predicted_relative_error": {
+   "value": [
+    0.011138878151411352,
+    0.05854521356171906
+   ],
+   "at": [
+    "at $T = 1000$, predicts $",
+    "predicts $1.1\\%$ to $"
+   ]
+  },
+  "oracle_check_horizon": {
+   "value": 1000.0,
+   "at": "1.13\\%$ at $T = "
+  },
+  "oracle_check_trajectories": {
+   "value": 200.0,
+   "at": "$T = 1000$, $B = "
+  },
+  "null_rate": {
+   "value": 0.5,
+   "at": "the simple null $p_0 = "
+  },
+  "trajectories": {
+   "value": 500.0,
+   "at": "each family runs $B = "
+  },
+  "horizons": {
+   "value": [
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0,
+    1000.0,
+    2000.0,
+    5000.0,
+    10000.0
+   ],
+   "at": "trajectories at each $T \\in \\{"
+  },
+  "bell_parameters": {
+   "value": [
+    5.0,
+    5.0
+   ],
+   "at": [
+    "] for Beta(",
+    "for Beta(5,",
+    "bell-shaped Beta(",
+    "bell-shaped Beta(5, ",
+    "$0.153$ (Beta(",
+    "(Beta(5,"
+   ]
+  },
+  "gap_horizon": {
+   "value": 1000.0,
+   "at": [
+    "the gap at $T = ",
+    "fluctuation at $T = ",
+    "5.0\\%$ at $T = ",
+    "3$ nats at $T = "
+   ]
+  },
+  "largest_horizon": {
+   "value": 10000.0,
+   "at": "times it at $T = "
+  },
+  "plug_in_expected_regret": {
+   "value": [
+    2.7816154041148593,
+    3.417996166159753
+   ],
+   "at": "against the oracle, about $"
+  }
+ }
+}

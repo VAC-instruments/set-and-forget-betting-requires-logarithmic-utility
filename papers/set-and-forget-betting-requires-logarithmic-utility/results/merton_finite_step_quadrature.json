@@ -1,0 +1,60 @@
+{
+ "description": "Deterministic Gauss-Hermite quadrature table of the finite-step Merton correction; no Monte-Carlo.",
+ "mu": 0.05,
+ "sigma": 0.2,
+ "r_free": 0.0,
+ "pi_star": 1.2499999999999998,
+ "g_cont_rate": 0.03125,
+ "rows": [
+  {
+   "dt": 0.0007936507936507937,
+   "g_disc_per_step": 2.4801562696793425e-05,
+   "pi_hat_disc": 1.2499925594892192,
+   "growth_rate_gap": 3.100204028563813e-08,
+   "growth_rate_gap_over_dt": 3.906257075990405e-05,
+   "pi_fraction_gap": 7.440510780609699e-06,
+   "pi_fraction_gap_over_dt": 0.009375043583568221
+  },
+  {
+   "dt": 0.003968253968253968,
+   "g_disc_per_step": 0.00012400732138518147,
+   "pi_hat_disc": 1.249962796757368,
+   "growth_rate_gap": 1.5501093426906198e-07,
+   "growth_rate_gap_over_dt": 3.906275543580362e-05,
+   "pi_fraction_gap": 3.720324263167818e-05,
+   "pi_fraction_gap_over_dt": 0.009375217143182901
+  },
+  {
+   "dt": 0.019230769230769232,
+   "g_disc_per_step": 0.0006009470918043112,
+   "pi_hat_disc": 1.2498196912323047,
+   "growth_rate_gap": 7.512261758178818e-07,
+   "growth_rate_gap_over_dt": 3.906376114252985e-05,
+   "pi_fraction_gap": 0.00018030876769503656,
+   "pi_fraction_gap_over_dt": 0.009376055920141901
+  },
+  {
+   "dt": 0.08333333333333333,
+   "g_disc_per_step": 0.0026038953604303645,
+   "pi_hat_disc": 1.2492183635331386,
+   "growth_rate_gap": 3.2556748356254994e-06,
+   "growth_rate_gap_over_dt": 3.906809802750599e-05,
+   "pi_fraction_gap": 0.0007816364668611353,
+   "pi_fraction_gap_over_dt": 0.009379637602333624
+  },
+  {
+   "dt": 0.25,
+   "g_disc_per_step": 0.007791461828807129,
+   "pi_hat_disc": 1.187149871067168,
+   "growth_rate_gap": 8.41526847714831e-05,
+   "growth_rate_gap_over_dt": 0.0003366107390859324,
+   "pi_fraction_gap": 0.06285012893283182,
+   "pi_fraction_gap_over_dt": 0.25140051573132727
+  }
+ ],
+ "asymptotic_dt_max": 0.01923077023076923,
+ "growth_rate_gap_slope": 1.0000095380193712,
+ "growth_rate_gap_r2": 0.9999999999850945,
+ "pi_fraction_gap_slope": 1.0000337997622586,
+ "pi_fraction_gap_r2": 0.9999999998299153
+}

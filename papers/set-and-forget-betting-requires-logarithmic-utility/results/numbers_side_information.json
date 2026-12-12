@@ -1,0 +1,186 @@
+{
+ "wealth-independence-converse": {
+  "_in": "wealth-independence-converse",
+  "value_of_information_market_levels": {
+   "value": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+   ],
+   "at": "16,32\\}$ and $I(\\F_T;G)\\in\\{"
+  },
+  "b_point_market_levels": {
+   "value": [
+    0.05,
+    0.1,
+    0.2,
+    0.4
+   ],
+   "at": "8,16\\}$ and $I(\\F_T;G)\\in\\{"
+  },
+  "log_step_span": {
+   "value": 0.6,
+   "at": "evenly spaced over a span of $"
+  },
+  "crra_exponents": {
+   "value": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "at": "CRRA at $\\gamma\\in\\{-1,"
+  },
+  "sum_of_powers_first": {
+   "value": [
+    1.5,
+    3.0
+   ],
+   "at": "with $(a_1,a_2)=("
+  },
+  "sum_of_powers_second": {
+   "value": [
+    0.4,
+    0.8
+   ],
+   "at": "$(a_1,a_2)=(1.5,3)$ and $("
+  },
+  "smallest_spread_bound": {
+   "value": 0.76,
+   "at": "curvature has $r_V\\ge"
+  },
+  "smallest_spread_binomial": {
+   "value": 0.7776102865070874,
+   "at": "smallest $r_V$ equal to $"
+  },
+  "smallest_spread_four_eight_point": {
+   "value": 0.7655737668930803,
+   "at": "the binomial markets and $"
+  },
+  "smallest_spread_second_insider_bound": {
+   "value": 0.74,
+   "at": "curvature ($r_V\\ge"
+  },
+  "other_frequency_spread_low": {
+   "value": 0.0006398756370094827,
+   "at": "with $r_V$ between $"
+  },
+  "other_frequency_spread_high": {
+   "value": 0.34353906862557687,
+   "at": "$6\\times10^{-4}$ and $"
+  },
+  "second_insider_profile_spread_low": {
+   "value": 1.392130085356824e-07,
+   "at": "too, with $r_V$ between $"
+  },
+  "second_insider_profile_spread_high": {
+   "value": 0.054177318795816914,
+   "at": "$1.4\\times10^{-7}$ and $"
+  },
+  "gaussian_step_variance": {
+   "value": 2.25,
+   "at": "\\sigma^2)$, $\\sigma^2="
+  },
+  "gaussian_cell_probabilities": {
+   "value": [
+    0.25541383172472437,
+    0.29932132745243306,
+    0.06672439212374201,
+    0.041505404261139495
+   ],
+   "at": [
+    "the lowest cell, equal to $",
+    "equal to $0.255$, $",
+    "$0.255$, $0.299$, $",
+    "$0.299$, $0.067$ and $"
+   ]
+  },
+  "gaussian_mutual_information": {
+   "value": 0.049999999999999975,
+   "at": "$D(1)=0$ at $I(\\F_2;G)="
+  },
+  "gaussian_profile_amplitudes": {
+   "value": [
+    0.1,
+    0.3,
+    0.6
+   ],
+   "at": "and $\\varepsilon\\in\\{"
+  },
+  "gaussian_crra_exponent": {
+   "value": 0.5,
+   "at": "while CRRA at $\\gamma="
+  },
+  "gaussian_crra_spread": {
+   "value": 1.6271291541010757,
+   "at": "the same market has $r_V="
+  },
+  "panel_a_mutual_information": {
+   "value": 0.049999999999999815,
+   "at": "$T=16$, $I(\\F_T;G)="
+  },
+  "value_of_information_depths": {
+   "value": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ],
+   "at": "forensic-plan} at $T\\in\\{"
+  },
+  "b_point_values": {
+   "value": [
+    2.0,
+    4.0,
+    8.0
+   ],
+   "at": "takes $b\\in\\{"
+  },
+  "b_point_depths": {
+   "value": [
+    4.0,
+    8.0,
+    16.0
+   ],
+   "at": "equally likely values, at $T\\in\\{"
+  },
+  "starting_values": {
+   "value": 8.0,
+   "at": "information is evaluated at "
+  },
+  "wealth_range": {
+   "value": [
+    1.0,
+    10000.0
+   ],
+   "at": [
+    "starting values from $x=",
+    "$x=1$ to $x="
+   ]
+  },
+  "direct_check_markets": {
+   "value": 2.0,
+   "at": "checked on "
+  },
+  "direct_check_wealths": {
+   "value": [
+    1.0,
+    10.0
+   ],
+   "at": [
+    "small markets, at $x=",
+    "at $x=1$ and $x="
+   ]
+  },
+  "panel_a_depth": {
+   "value": 16.0,
+   "at": "eight-point market ($T="
+  },
+  "wealth_independence_line": {
+   "value": 1e-10,
+   "at": "dashed line at $"
+  }
+ }
+}

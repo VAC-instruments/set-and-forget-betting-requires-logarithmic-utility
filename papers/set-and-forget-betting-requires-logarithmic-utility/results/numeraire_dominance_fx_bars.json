@@ -1,0 +1,313 @@
+{
+ "smoke": false,
+ "substitution_flag": false,
+ "provenance": {
+  "stream": "HistData.com FX 1-minute bars (2023)",
+  "url": "http://www.histdata.com/",
+  "pairs": [
+   "EURUSD",
+   "GBPUSD",
+   "USDJPY",
+   "AUDUSD"
+  ],
+  "n_one_step_bets_total": 1290190,
+  "n_cells": 16
+ },
+ "config": {
+  "pairs": [
+   "EURUSD",
+   "GBPUSD",
+   "USDJPY",
+   "AUDUSD"
+  ],
+  "gammas": [
+   0.25,
+   0.5,
+   1.5,
+   2.0
+  ],
+  "n_blocks": 4,
+  "n_boot": 2000,
+  "seed": 42
+ },
+ "numeraire_dominance_outofsample": {
+  "crra_0.25": {
+   "mean_rel_return_pooled": 0.967902993937096,
+   "ci_lo": 0.9143999722800589,
+   "ci_hi": 1.072090955098247,
+   "ci_upper_le_1": false,
+   "per_cell": [
+    0.6069385317100323,
+    0.9997701624742585,
+    1.0211014270743213,
+    0.8967165072861558,
+    1.2233453709329345,
+    1.0523165633407245,
+    0.969998524097476,
+    0.8602364765516132,
+    0.9641622426671855,
+    1.053158381469799,
+    0.8409664903851495,
+    0.8720990377896486,
+    0.8639180291762341,
+    1.2905063642585344,
+    1.2269543057970682,
+    0.7442594879824019
+   ],
+   "frac_cells_dominated": 0.625
+  },
+  "crra_0.5": {
+   "mean_rel_return_pooled": 0.9565339508683258,
+   "ci_lo": 0.9358599585488455,
+   "ci_hi": 1.0020380069506805,
+   "ci_upper_le_1": false,
+   "per_cell": [
+    0.783855646749343,
+    0.9999231651989424,
+    1.006947511307962,
+    0.8967165072861558,
+    1.0505372236355401,
+    1.0195552533573318,
+    0.9914751438641805,
+    0.8602364765516132,
+    0.98495173226211,
+    1.0121448574563705,
+    0.939731762342489,
+    0.958309803889916,
+    0.8569660993405585,
+    1.0637742945499553,
+    1.0888005439094486,
+    0.7906171921912966
+   ],
+   "frac_cells_dominated": 0.625
+  },
+  "crra_1.5": {
+   "mean_rel_return_pooled": 1.0275037693928617,
+   "ci_lo": 1.004717827526916,
+   "ci_hi": 1.0434183985118421,
+   "ci_upper_le_1": false,
+   "per_cell": [
+    1.0954010156337313,
+    1.0000256612409806,
+    0.9977032835688069,
+    1.073621438786759,
+    0.9880489102652719,
+    0.9930937800059481,
+    0.9991970628044822,
+    1.084818837885572,
+    1.0048360625782344,
+    0.9972906531528837,
+    1.0215138740423728,
+    1.0136153204440763,
+    1.1467701792143425,
+    0.9823799352181396,
+    0.973033809851462,
+    1.0687104855927205
+   ],
+   "frac_cells_dominated": 0.4375
+  },
+  "crra_2": {
+   "mean_rel_return_pooled": 1.0446341335586788,
+   "ci_lo": 1.0077710473028376,
+   "ci_hi": 1.072950787754374,
+   "ci_upper_le_1": false,
+   "per_cell": [
+    1.1489455115134892,
+    1.000038501189532,
+    0.9965584802902029,
+    1.1156651334648768,
+    0.9828457945626445,
+    0.9895732782940246,
+    0.9979869784239466,
+    1.1313927223985698,
+    1.007146739623927,
+    0.9961959321735993,
+    1.0326335770505701,
+    1.0203676746309522,
+    1.258127753184635,
+    0.9740654272902113,
+    0.9598266565133905,
+    1.102775976334289
+   ],
+   "frac_cells_dominated": 0.4375
+  },
+  "buy_and_hold": {
+   "mean_rel_return_pooled": 1.1168239858085123,
+   "ci_lo": 1.0197806260996465,
+   "ci_hi": 1.2165703099442284,
+   "ci_upper_le_1": false,
+   "per_cell": [
+    1.3379302503397807,
+    1.0004256409743455,
+    0.9925218691235024,
+    1.258177802412344,
+    0.9698388846763912,
+    0.9788485712667455,
+    0.9904763449973188,
+    1.2821498720376487,
+    1.0145664766372628,
+    0.9950018345851624,
+    1.068416736474361,
+    1.038618791520801,
+    1.8644959819112816,
+    0.9508050406344234,
+    0.9211889496262258,
+    1.2057207257186022
+   ],
+   "frac_cells_dominated": 0.4375
+  },
+  "adaptive_numeraire": {
+   "mean_rel_return_pooled": 1.0542416931551222,
+   "ci_lo": 1.000471477052667,
+   "ci_hi": 1.088303320469357,
+   "ci_upper_le_1": false,
+   "per_cell": [
+    1.3235612083810602,
+    0.9421851139976963,
+    1.011052942310259,
+    1.0256603201977568,
+    1.089925317948163,
+    0.9436940403757188,
+    0.9609505172677608,
+    1.0277557475397994,
+    0.9514825150746272,
+    0.9990273858942267,
+    1.002236077145156,
+    1.0987114102061752,
+    1.2092705482103558,
+    0.9659124708317244,
+    1.1758000584430246,
+    1.1406414166584522
+   ],
+   "frac_cells_dominated": 0.375
+  }
+ },
+ "insample_dominance": {
+  "max_realized_ratio": 1.0,
+  "holds_all_by_construction": true,
+  "n_cells_holding": 16,
+  "n_cells": 16,
+  "note": "pi* refit on each eval segment as the grid maximizer of realized log-wealth, so every ratio is <= 1 by construction (one-minute bars)."
+ },
+ "shortfall_identity_fit": {
+  "slope": 0.24903917727374225,
+  "intercept": -0.018036877022689073,
+  "corr": 0.3292338051781855,
+  "n_points": 64,
+  "interpretation": "slope ~ 1 means realized shortfall lies on the closed-form quadratic line"
+ },
+ "headline": {
+  "insample_numeraire_dominance_holds_by_construction": true,
+  "insample_max_realized_ratio": 1.0,
+  "outofsample_dominance_holds_all_competitors": false,
+  "outofsample_per_comparator_ci_upper_le_1": {
+   "crra_0.25": false,
+   "crra_0.5": false,
+   "crra_1.5": false,
+   "crra_2": false,
+   "buy_and_hold": false,
+   "adaptive_numeraire": false
+  },
+  "shortfall_identity_slope": 0.24903917727374225,
+  "interpretation": "In sample, pi* is refit on each evaluation segment as the grid maximizer of realized log-wealth, so every in-class ratio is at most 1 by construction. Out of sample, with pi* fixed on the warm-up third of each block, the upper end of the pooled interval of E[X/X*] is above 1 for crra_0.25, crra_0.5, crra_1.5, crra_2, buy_and_hold, adaptive_numeraire."
+ },
+ "per_cell_summary": [
+  {
+   "cell_id": "EURUSD_blk0",
+   "n_one_step_bets": 80659,
+   "pi_star": 72.90756071248313,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "EURUSD_blk1",
+   "n_one_step_bets": 80658,
+   "pi_star": -0.32867042562159554,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "EURUSD_blk2",
+   "n_one_step_bets": 80658,
+   "pi_star": 7.8407288970704485,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "EURUSD_blk3",
+   "n_one_step_bets": 80658,
+   "pi_star": 148.1110243517564,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "GBPUSD_blk0",
+   "n_one_step_bets": 80616,
+   "pi_star": 37.21956855635875,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "GBPUSD_blk1",
+   "n_one_step_bets": 80616,
+   "pi_star": 23.140218744877075,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "GBPUSD_blk2",
+   "n_one_step_bets": 80615,
+   "pi_star": 67.51452485757312,
+   "all_dominated": true
+  },
+  {
+   "cell_id": "GBPUSD_blk3",
+   "n_one_step_bets": 80615,
+   "pi_star": 150.71132080209793,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "USDJPY_blk0",
+   "n_one_step_bets": 80738,
+   "pi_star": -21.475818045522438,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "USDJPY_blk1",
+   "n_one_step_bets": 80738,
+   "pi_star": -19.23604789162509,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "USDJPY_blk2",
+   "n_one_step_bets": 80738,
+   "pi_star": -40.807977943022394,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "USDJPY_blk3",
+   "n_one_step_bets": 80737,
+   "pi_star": 18.356704246318998,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "AUDUSD_blk0",
+   "n_one_step_bets": 80536,
+   "pi_star": 80.83964786766794,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "AUDUSD_blk1",
+   "n_one_step_bets": 80536,
+   "pi_star": 28.641177726129882,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "AUDUSD_blk2",
+   "n_one_step_bets": 80536,
+   "pi_star": 39.09648254751335,
+   "all_dominated": false
+  },
+  {
+   "cell_id": "AUDUSD_blk3",
+   "n_one_step_bets": 80536,
+   "pi_star": 73.10136603524657,
+   "all_dominated": false
+  }
+ ],
+ "wall_time_sec": 34.46
+}

@@ -1,0 +1,19 @@
+{
+ "oracle_kelly_lambda": -0.6693690654940545,
+ "agrapa_terminal": -0.6553611838419042,
+ "ons_terminal": -0.6433653215749832,
+ "grapa_terminal": -0.6588845654993516,
+ "agrapa_err": 0.014007881652150278,
+ "ons_err": 0.026003743919071343,
+ "grapa_err": 0.010484499994702912,
+ "edge": -0.08594999999999997,
+ "signs_agree": true,
+ "crra_gamma_1e-6": -0.6694012510787013,
+ "crra_limit_err": 3.218558464679333e-05,
+ "null_rejrate_agrapa": 0.04833333333333333,
+ "null_rejrate_ons": 0.045,
+ "null_rejrate_up": 0.056666666666666664,
+ "null_rejrate_laplace": 0.056666666666666664,
+ "type_I_all_within_alpha_plus_0.02": true,
+ "up_finite": true
+}

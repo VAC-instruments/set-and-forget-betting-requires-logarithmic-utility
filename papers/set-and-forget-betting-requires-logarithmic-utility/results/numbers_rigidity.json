@@ -1,0 +1,204 @@
+{
+ "log_anytime": {
+  "_in": "log_anytime",
+  "convex_members_numerical_section": {
+   "value": [
+    1.5,
+    2.0
+   ],
+   "at": "convex members $\\gamma\\in\\{"
+  },
+  "tuple_u_low": {
+   "value": 0.5,
+   "at": "drawn uniformly from $["
+  },
+  "tuple_lambda_low": {
+   "value": 0.1,
+   "at": "from $[0.5,2]^2\\times["
+  },
+  "tuple_lambda_high": {
+   "value": 0.9,
+   "at": "from $[0.5,2]^2\\times[0.1,"
+  },
+  "convex_members_table_caption": {
+   "value": [
+    1.5,
+    2.0
+   ],
+   "at": "the entries at $\\gamma\\in\\{"
+  },
+  "sweep_null_rate": {
+   "value": 0.5,
+   "at": "the null $\\mathrm{Ber}("
+  },
+  "sweep_mi_levels": {
+   "value": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+   ],
+   "at": "the target $\\mathrm{MI}\\in\\{"
+  },
+  "sweep_gammas": {
+   "value": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "at": "$U_\\gamma$ at $\\gamma\\in\\{"
+  },
+  "sweep_mi_levels_caption": {
+   "value": [
+    0.001,
+    0.1
+   ],
+   "at": "$\\mathrm{MI}\\in\\{"
+  },
+  "sweep_gammas_caption": {
+   "value": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "at": "$U_\\gamma$ ($\\gamma\\in\\{"
+  },
+  "triple_alternatives": {
+   "value": [
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6
+   ],
+   "at": "$\\mathrm{Ber}(p)$, $p\\in\\{"
+  },
+  "triple_gammas": {
+   "value": [
+    0.25,
+    0.5,
+    1.5
+   ],
+   "at": "power utility $U_\\gamma$ with $\\gamma\\in\\{"
+  },
+  "triple_convex_gamma": {
+   "value": 1.5,
+   "at": [
+    "at the convex $\\gamma=",
+    "largest at $\\gamma=",
+    "violation at $\\gamma="
+   ]
+  },
+  "triple_alternatives_caption": {
+   "value": [
+    0.4,
+    0.45,
+    0.55,
+    0.6
+   ],
+   "at": "averaged over the alternatives $p\\in\\{"
+  },
+  "truncation_power_exponent": {
+   "value": 0.5,
+   "at": [
+    "against $U_{",
+    "computed for $U_{",
+    "under $U_{"
+   ]
+  },
+  "truncation_sigma": {
+   "value": 0.2,
+   "at": "with $\\sigma="
+  },
+  "truncation_mixture_max": {
+   "value": 3.3384121598818983,
+   "at": "with maximum $"
+  },
+  "triple_identification_exponents": {
+   "value": [
+    0.25,
+    0.5,
+    1.5
+   ],
+   "at": "check runs at $T=50$ for $\\gamma\\in\\{"
+  },
+  "value_of_information_exponents": {
+   "value": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "at": "sweep covers $\\gamma\\in\\{"
+  },
+  "horizon_stability_convex_exponents": {
+   "value": [
+    1.5,
+    2.0
+   ],
+   "at": "adds the convex members $\\gamma\\in\\{"
+  },
+  "stability_tuples": {
+   "value": 4096.0,
+   "at": "at $u=u_\\gamma$, over $"
+  },
+  "seed": {
+   "value": 42.0,
+   "at": "of the accompanying code (seed $"
+  },
+  "tree_depths": {
+   "value": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ],
+   "at": [
+    "tree depths $T\\in\\{",
+    "across tree depth $T\\in\\{"
+   ]
+  },
+  "value_of_information_configurations": {
+   "value": 24.0,
+   "at": "exactly zero across all "
+  },
+  "triple_trajectories": {
+   "value": 200.0,
+   "at": "we draw $B="
+  },
+  "triple_horizon": {
+   "value": 50.0,
+   "at": [
+    "data of length $T=",
+    "is not drawn. $T="
+   ]
+  },
+  "triple_null_rate": {
+   "value": 0.5,
+   "at": "The null is $\\mathrm{Ber}("
+  },
+  "truncation_horizon": {
+   "value": 10.0,
+   "at": "on three regimes, $T="
+  },
+  "truncation_binomial_steps": {
+   "value": [
+    0.5,
+    2.0
+   ],
+   "at": "increments in $\\{"
+  },
+  "truncation_binomial_probabilities": {
+   "value": [
+    0.6666666666666666,
+    0.3333333333333333
+   ],
+   "at": "with probabilities $\\{"
+  },
+  "truncation_mixture_weight": {
+   "value": 0.5,
+   "at": "\\emph{mixture}: "
+  }
+ }
+}

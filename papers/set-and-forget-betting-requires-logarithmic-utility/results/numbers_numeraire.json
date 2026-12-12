@@ -1,0 +1,813 @@
+{
+ "numeraire-merton-correction-gbm": {
+  "_in": "numeraire-merton-correction-gbm",
+  "mu": {
+   "value": 0.05,
+   "at": [
+    "dW_t)$ with $\\mu =",
+    "on GBM ($\\mu ="
+   ]
+  },
+  "sigma": {
+   "value": 0.2,
+   "at": [
+    "$\\mu = 0.05$, $\\sigma ="
+   ]
+  },
+  "kelly_fraction": {
+   "value": 1.2499999999999998,
+   "at": [
+    "= (\\mu - r)/\\sigma^{2} =",
+    "probability. At $\\pi=",
+    "Kelly $\\pi^{*} ="
+   ]
+  },
+  "horizons": {
+   "value": [
+    0.5,
+    1.0,
+    2.0,
+    5.0
+   ],
+   "at": [
+    "over horizons $T \\in \\{",
+    "two at $T=",
+    "continuous-Kelly fraction at $T="
+   ]
+  },
+  "risk_aversions": {
+   "value": [
+    0.25,
+    0.5,
+    1.5,
+    2.0
+   ],
+   "at": [
+    "risk aversion $\\rho\\in\\{",
+    "aversion $\\rho\\in\\{0.25,",
+    "$\\rho\\in\\{0.25,0.5,"
+   ]
+  },
+  "investor_rho_examples": {
+   "value": [
+    0.5,
+    0.25
+   ],
+   "at": [
+    "investor at $\\rho =",
+    "the investor at $\\rho ="
+   ]
+  },
+  "ruin_threshold": {
+   "value": 0.19999999999999984,
+   "at": "step return $G_k$ below $"
+  },
+  "ruin_fall": {
+   "value": 0.8000000000000002,
+   "at": "a fall of more than $"
+  },
+  "ruin_probability": {
+   "value": 4.14649378193423e-59,
+   "at": "with probability about $"
+  },
+  "ci_level": {
+   "value": 0.95,
+   "at": "two-sided $"
+  },
+  "chance_count": {
+   "value": 2.4000000000000004,
+   "at": "lie below $1$. About $"
+  },
+  "above_one_excess": {
+   "value": 8.150982111487792e-10,
+   "at": "estimate exceeds $1$ by $"
+  },
+  "above_one_z": {
+   "value": 2.5921279301166873,
+   "at": "$8.2\\times 10^{-10}$, or $"
+  },
+  "off_optimal_max_excess": {
+   "value": 0.024039427249105128,
+   "at": "exceed $1$, by at most $"
+  },
+  "capped_benchmark": {
+   "value": 1.187149871067168,
+   "at": [
+    "just below that bound, at $",
+    "that bet more than $",
+    "caps its fraction at $",
+    "the benchmark fraction at $"
+   ]
+  },
+  "root_92_nodes": {
+   "value": 1.2476526467793252,
+   "at": [
+    "but the four smallest, is $",
+    "outside the ruin region, $",
+    "$1.187$, below the root $"
+   ]
+  },
+  "kelly_relative_wealth_range": {
+   "value": [
+    7.720226644858386e-05,
+    0.0007722909282583679
+   ],
+   "at": [
+    "$1$ at every horizon: by $",
+    "by $7.7\\times 10^{-5}$ to $"
+   ]
+  },
+  "levered_relative_wealth_range": {
+   "value": [
+    0.001613264951178861,
+    0.016250272854746672
+   ],
+   "at": [
+    "fraction and by $",
+    "by $1.6\\times 10^{-3}$ to $"
+   ]
+  },
+  "quarterly_gap_at_root": {
+   "value": 9.770090624729166e-06,
+   "at": "growth-rate gap is $"
+  },
+  "g_cont": {
+   "value": 0.03125,
+   "at": "= \\mu^{2}/(2\\sigma^{2}) ="
+  },
+  "first_order_constant": {
+   "value": 3.906257075990405e-05,
+   "at": [
+    "is constant at $c =",
+    "ratio is constant at $"
+   ]
+  },
+  "first_order_spread": {
+   "value": 0.0002,
+   "at": [
+    "10^{-5}$ to within $",
+    "10^{-5}$, to within $"
+   ]
+  },
+  "gap_slope": {
+   "value": 1.0000095380193712,
+   "at": "finest steps gives slope $"
+  },
+  "gap_r2": {
+   "value": 0.9999999999850945,
+   "at": "$1.0000$ with $R^{2} ="
+  },
+  "fraction_gap_slope": {
+   "value": 1.0000337997622586,
+   "at": "measurement (fitted slope $"
+  },
+  "coupled_gap_bound": {
+   "value": 7e-05,
+   "at": "Brownian path) sits below $"
+  },
+  "first_order_mean_bound": {
+   "value": 4.882821344988006e-05,
+   "at": "$-cT\\Delta t$, below $"
+  },
+  "first_order_mean_in_se": {
+   "value": 1.2,
+   "at": "in magnitude and below $"
+  },
+  "chance_count_coupled": {
+   "value": 0.8,
+   "at": "sizes exclude it, against $"
+  },
+  "cross_check_max_difference": {
+   "value": 0.003220007912676154,
+   "at": "the two differ by at most $"
+  },
+  "cross_check_z2": {
+   "value": 15.013829068832802,
+   "at": "squared $z$-scores sum to $"
+  },
+  "cross_check_p": {
+   "value": 0.7756157638943143,
+   "at": "$20$ configurations ($P="
+  },
+  "cross_check_max_relative": {
+   "value": 0.15796207397127082,
+   "at": "configurations and reaches $"
+  },
+  "reference_magnitude": {
+   "value": 0.015626330651496115,
+   "at": "magnitude $\\mathbb{E}[\\log X^{*}] \\approx"
+  },
+  "cost_within": {
+   "value": 0.0015,
+   "at": "this expression to within $"
+  },
+  "cost_slope": {
+   "value": 1.99983286460753,
+   "at": "a log--log slope of $"
+  },
+  "step_sizes": {
+   "value": [
+    0.0007936507936507937,
+    0.003968253968253968,
+    0.019230769230769232,
+    0.08333333333333333,
+    0.25
+   ],
+   "at": "step sizes $\\delta t \\in \\{"
+  },
+  "paths": {
+   "value": 100000.0,
+   "at": "ratios use $B = "
+  },
+  "configurations": {
+   "value": 20.0,
+   "at": [
+    "except at six of the ",
+    "configuration. Of the $",
+    "sum to $15.0$ over the $",
+    "exceeds two percent at seven of the "
+   ]
+  },
+  "configurations_capped": {
+   "value": 6.0,
+   "at": "per configuration, except at "
+  },
+  "capped_paths_range": {
+   "value": [
+    8000.0,
+    74404.0
+   ],
+   "at": "memory caps the count at $"
+  },
+  "bootstrap_resamples": {
+   "value": 2000.0,
+   "at": "bootstrap interval from $"
+  },
+  "quadrature_nodes": {
+   "value": 96.0,
+   "at": "four smallest of the $"
+  },
+  "nodes_outside_ruin": {
+   "value": 92.0,
+   "at": [
+    "first-order condition over the $",
+    "at the root over the $"
+   ]
+  },
+  "competitor_intervals": {
+   "value": 96.0,
+   "at": "monthly), one of the $"
+  },
+  "competitor_intervals_above_below": {
+   "value": [
+    1.0,
+    5.0
+   ],
+   "at": [
+    "monthly), ",
+    "lies above $1$ and "
+   ]
+  },
+  "off_optimal_estimates": {
+   "value": 80.0,
+   "at": "resolved steps, $40$ of the $"
+  },
+  "off_optimal_above_one": {
+   "value": 40.0,
+   "at": "On the resolved steps, $"
+  },
+  "off_optimal_intervals_above_below": {
+   "value": [
+    0.0,
+    4.0
+   ],
+   "at": [
+    "by at most $0.024$. ",
+    "lies above $1$ and "
+   ]
+  },
+  "coupled_means_positive": {
+   "value": 11.0,
+   "at": "estimated means, $"
+  },
+  "coupled_intervals_with_exact_mean": {
+   "value": 16.0,
+   "at": "Two of the $"
+  },
+  "coupled_intervals_excluding": {
+   "value": 2.0,
+   "at": "mean of this difference. "
+  },
+  "cross_check_relative_threshold": {
+   "value": 0.02,
+   "at": "The relative difference exceeds "
+  },
+  "cross_check_above_threshold": {
+   "value": 7.0,
+   "at": "exceeds two percent at "
+  },
+  "lowest_rho_fraction": {
+   "value": 4.999999999999999,
+   "at": "with fraction $"
+  },
+  "nonpositive_returns_monthly": {
+   "value": [
+    32.0,
+    253.0
+   ],
+   "at": "gross return at $"
+  },
+  "nonpositive_returns_quarterly": {
+   "value": [
+    2166.0,
+    21248.0
+   ],
+   "at": "monthly step and at $"
+  },
+  "root_distance_bound": {
+   "value": 1e-71,
+   "at": "condition lies within $"
+  }
+ },
+ "log_anytime": {
+  "_in": "log_anytime",
+  "capped_benchmark_main": {
+   "value": 1.187149871067168,
+   "at": "just below that bound, at $"
+  },
+  "minute_bars_main": {
+   "value": 1290210.0,
+   "at": "the high-frequency study $"
+  },
+  "root_distance_bound_main": {
+   "value": 1e-71,
+   "at": "condition lies within $"
+  }
+ },
+ "numeraire-dominance-hf-tick": {
+  "_in": "numeraire-dominance-hf-tick",
+  "ci_level": {
+   "value": 0.95,
+   "at": "per comparator, with $"
+  },
+  "insample_gammas": {
+   "value": [
+    0.25,
+    0.5,
+    1.5,
+    2.0
+   ],
+   "at": [
+    "segment, for $\\gamma\\in\\{",
+    "\\gamma\\in\\{0.25,\\allowbreak",
+    "0.5,\\allowbreak"
+   ]
+  },
+  "outofsample_rhos": {
+   "value": [
+    0.25,
+    0.5,
+    1.5,
+    2.0
+   ],
+   "at": [
+    "for $\\rho\\in\\{",
+    "for $\\rho\\in\\{0.25,",
+    "for $\\rho\\in\\{0.25,0.5,",
+    "the cap binds for $\\rho=",
+    "configurations and for $\\rho=",
+    "comparators at $\\rho\\in\\{",
+    "at $\\rho\\in\\{0.25,",
+    "at $\\rho="
+   ]
+  },
+  "outofsample_gammas": {
+   "value": [
+    0.75,
+    0.5,
+    -0.5,
+    -1.0
+   ],
+   "at": [
+    "with $\\gamma=1-\\rho\\in\\{",
+    "$\\gamma=1-\\rho\\in\\{0.75,",
+    "\\gamma=1-\\rho\\in\\{0.75,0.5,-",
+    "ones except at $\\gamma="
+   ]
+  },
+  "cap_share": {
+   "value": 0.95,
+   "at": ",0.5,-0.5,-1\\}$, capped at $"
+  },
+  "realized_rho_1_5": {
+   "value": 1.0275037693928617,
+   "at": "\\widehat{X}]$ is $"
+  },
+  "realized_rho_2": {
+   "value": 1.0446341335586788,
+   "at": "is $1.03$ at $\\rho=1.5$, $"
+  },
+  "realized_adaptive": {
+   "value": 1.0542416931551222,
+   "at": "$1.04$ at $\\rho=2$, $"
+  },
+  "realized_buy_and_hold": {
+   "value": 1.1168239858085123,
+   "at": "adaptive num\\'eraire, and $"
+  },
+  "buy_and_hold_insample_max": {
+   "value": 1.060153795785927,
+   "at": "$16$ configurations, at $"
+  },
+  "minute_bars": {
+   "value": 1290210.0,
+   "at": "at a tractable scale: $"
+  },
+  "configurations": {
+   "value": 16.0,
+   "at": [
+    "The experiment has $",
+    "$12$ of the $",
+    "intervals over the $",
+    "comparators across all $",
+    "$9$ of the $",
+    "one of the $"
+   ]
+  },
+  "bars_per_configuration": {
+   "value": 80638.125,
+   "at": "of the year, about $"
+  },
+  "sub_paths": {
+   "value": 40.0,
+   "at": "split into $"
+  },
+  "sub_path_bars": {
+   "value": 1343.5,
+   "at": "sub-paths of about $"
+  },
+  "warmup_fraction_positive": {
+   "value": 12.0,
+   "at": "fraction is positive on $"
+  },
+  "warmup_fraction_negative": {
+   "value": [
+    3.0,
+    1.0
+   ],
+   "at": [
+    "and negative on ",
+    "USD/JPY blocks and "
+   ]
+  },
+  "cap_binds_rho_0.25": {
+   "value": 9.0,
+   "at": "for $\\rho=0.25$ in $"
+  },
+  "cap_binds_rho_0.5": {
+   "value": 2.0,
+   "at": "for $\\rho=0.5$ in $"
+  },
+  "buy_and_hold_insample_above_one": {
+   "value": 1.0,
+   "at": "in sample it exceeds $1$ in "
+  }
+ },
+ "numeraire-bakeoff": {
+  "_in": "numeraire-bakeoff",
+  "base_rate_range": {
+   "value": [
+    0.002223934823296268,
+    0.5619047619047619
+   ],
+   "at": [
+    "the real base rates span $",
+    "rates span $0.002$ to $"
+   ]
+  },
+  "misspecified_alternative": {
+   "value": 0.6,
+   "at": "\\mid d \\neq 0) ="
+  },
+  "realized_odds_colon": {
+   "value": 0.33400451522362556,
+   "at": "the realized values are $"
+  },
+  "realized_odds_diabetic": {
+   "value": 0.2641259489478779,
+   "at": "values are $0.33$ and $"
+  },
+  "validation_terminal_errors": {
+   "value": [
+    0.010484499994702912,
+    0.026003743919071343
+   ],
+   "at": [
+    "bet, with terminal errors $",
+    "terminal errors $0.010$--$"
+   ]
+  },
+  "validation_crra_limit": {
+   "value": 3.218558464679333e-05,
+   "at": "bet at $\\gamma \\to 0$ to $"
+  },
+  "validation_null_rates": {
+   "value": [
+    0.045,
+    0.056666666666666664
+   ],
+   "at": [
+    "null rejection rate at $",
+    "rate at $0.045$--$"
+   ]
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": [
+    "against a nominal $",
+    "the nominal $\\alpha =",
+    "two-sided test at level $"
+   ]
+  },
+  "wald_kelly_difference": {
+   "value": 0.0,
+   "at": "power between the two is $"
+  },
+  "colon_log_power": {
+   "value": 0.9983333333333333,
+   "at": [
+    "bet attains anytime power $",
+    ".975$ against its $"
+   ]
+  },
+  "colon_agrapa_up_mixture": {
+   "value": 0.9966666666666667,
+   "at": "the uniform mixture reach $"
+  },
+  "colon_ons_grapa": {
+   "value": 0.9916666666666667,
+   "at": "and ONS and GRAPA reach $"
+  },
+  "colon_terminal_bets": {
+   "value": [
+    -0.6528902417916073,
+    -0.6537304984707318,
+    -0.6822473972700264
+   ],
+   "at": [
+    "to the oracle log bet ($-",
+    "log bet ($-0.653$, $-",
+    "bet ($-0.653$, $-0.654$, $-"
+   ]
+  },
+  "colon_oracle_bet": {
+   "value": -0.6639819367960049,
+   "at": "$-0.682$ against $-"
+  },
+  "lead_at_least": {
+   "value": 0.2,
+   "at": "baseline's by at least $"
+  },
+  "lead_colon": {
+   "value": 0.2916666666666667,
+   "at": [
+    "baselines by up to $",
+    "at least $0.2$, by up to $"
+   ]
+  },
+  "lead_diabetic": {
+   "value": 0.35000000000000003,
+   "at": [
+    "on the colon stream and $",
+    "$140$ pairs, and by up to $"
+   ]
+  },
+  "visit_adaptive_rates": {
+   "value": [
+    0.03833333333333333,
+    0.06166666666666667
+   ],
+   "at": [
+    "and the adaptive rules in $",
+    "rules in $4\\%$ to $",
+    "adaptive rules reject in $",
+    "reject in $3.8\\%$ to $"
+   ]
+  },
+  "overbet_gammas": {
+   "value": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "at": [
+    "bets at $\\gamma\\in\\{",
+    "bets at $\\gamma\\in\\{0.25,",
+    "at $\\gamma\\in\\{0.25,0.5,",
+    "log bet, at $\\gamma\\in\\{",
+    "bet, at $\\gamma\\in\\{0.25,",
+    "the CRRA bets at $\\gamma=",
+    "$\\gamma=0.5$ and $\\gamma=",
+    "from $0.7\\%$ at $\\gamma=",
+    "to $11.5\\%$ at $\\gamma="
+   ]
+  },
+  "colon_overbet_power": {
+   "value": [
+    0.935,
+    0.975
+   ],
+   "at": [
+    "than the log bet, reach $",
+    "log bet, reach $0.935$--$"
+   ]
+  },
+  "colon_capped_overbets": {
+   "value": 0.935,
+   "at": "that bound, so both read $"
+  },
+  "sweep_cap": {
+   "value": 1.7999999989996787,
+   "at": "the bound at $|\\lambda|\\le"
+  },
+  "sweep_gamma": {
+   "value": 0.5,
+   "at": "places the bet at $\\gamma="
+  },
+  "sweep_lambda": {
+   "value": -1.1961289977771392,
+   "at": "at its optimum $\\lambda=-"
+  },
+  "sweep_power": {
+   "value": 0.8216666666666667,
+   "at": "horizon, where it reaches $"
+  },
+  "colon_underbet_power": {
+   "value": 1.0,
+   "at": "stakes less, reaches $"
+  },
+  "overbet_lead": {
+   "value": 0.12,
+   "at": "lead the log bet by up to $"
+  },
+  "overbet_trail": {
+   "value": 0.1266666666666667,
+   "at": "and trail it by up to $"
+  },
+  "underbet_trail_colon": {
+   "value": 0.31666666666666665,
+   "at": "trails it by up to $"
+  },
+  "underbet_trail_diabetic": {
+   "value": 0.3333333333333333,
+   "at": "pairs there, and by up to $"
+  },
+  "misspecified_type_i": {
+   "value": [
+    0.06,
+    0.056666666666666664
+   ],
+   "at": [
+    "anytime type-I errors are $",
+    "errors are $0.060$ and $"
+   ]
+  },
+  "monte_carlo_se": {
+   "value": 0.008897565210026092,
+   "at": "Monte-Carlo standard error ($"
+  },
+  "other_type_i_max": {
+   "value": 0.041666666666666664,
+   "at": "test stays at or below $"
+  },
+  "visit_difference": {
+   "value": 0.009448716052388367,
+   "at": "the arm difference is $"
+  },
+  "visit_expected_log_capital": {
+   "value": 0.3176061361873752,
+   "at": "after $600$ pairs is $"
+  },
+  "log_threshold": {
+   "value": 2.995732273553991,
+   "at": "threshold $\\log 20\\approx"
+  },
+  "visit_null_rates": {
+   "value": [
+    0.008333333333333333,
+    0.02666666666666667
+   ],
+   "at": [
+    "above their rates of $",
+    "their rates of $0.8\\%$ to $"
+   ]
+  },
+  "visit_overbet_rates": {
+   "value": [
+    0.006666666666666667,
+    0.115
+   ],
+   "at": [
+    "as the stake grows, from $",
+    "at $\\gamma=0.25$ to $"
+   ]
+  },
+  "conversion_power": {
+   "value": 0.0,
+   "at": "endpoint every test reads $"
+  },
+  "power_level": {
+   "value": 0.8,
+   "at": "level $0.05$ with $"
+  },
+  "detectable_ratio_visit": {
+   "value": 3.5169737198525417,
+   "at": "resolves differences about $"
+  },
+  "detectable_ratio_conversion": {
+   "value": 7.568743609778376,
+   "at": "visit difference and $"
+  },
+  "conversion_difference": {
+   "value": 0.0011266160732608744,
+   "at": "conversion difference of $"
+  },
+  "replays": {
+   "value": 600.0,
+   "at": [
+    "advertising tests, over $",
+    "$120$ of the $",
+    "none of the $",
+    "0.009$ at $"
+   ]
+  },
+  "pairs": {
+   "value": 600.0,
+   "at": [
+    "$600$ replays of $",
+    "\\textbf{By $",
+    "residual gaps at $",
+    "no such margin is found at $",
+    "\\textbf{At $",
+    "can match it at $",
+    "capital after $",
+    "conversion endpoint every test reads $0.000$. At $"
+   ]
+  },
+  "grapa_replays": {
+   "value": 120.0,
+   "at": "runs on $"
+  },
+  "lead_pairs_colon": {
+   "value": [
+    98.0,
+    140.0
+   ],
+   "at": [
+    "on the colon stream, near $",
+    "near $100$ to $"
+   ]
+  },
+  "lead_pairs_diabetic": {
+   "value": [
+    41.0,
+    65.0
+   ],
+   "at": [
+    "retinopathy stream, near $",
+    "near $40$ to $"
+   ]
+  },
+  "overbet_lead_pair": {
+   "value": 38.0,
+   "at": "by up to $0.12$ near $"
+  },
+  "overbet_trail_pair": {
+   "value": 237.0,
+   "at": "by up to $0.13$ near $"
+  },
+  "underbet_trail_pair_colon": {
+   "value": 89.0,
+   "at": "by up to $0.32$ near $"
+  },
+  "underbet_trail_pair_diabetic": {
+   "value": 36.0,
+   "at": "by up to $0.33$ near $"
+  },
+  "threshold_e_value": {
+   "value": 20.0,
+   "at": "the threshold $\\log "
+  },
+  "visit_oracle_rejections": {
+   "value": 0.0,
+   "at": "reaches the threshold in "
+  },
+  "pairs_needed": {
+   "value": [
+    7421.462487680051,
+    34371.5278983366
+   ],
+   "at": "would need about $"
+  }
+ }
+}

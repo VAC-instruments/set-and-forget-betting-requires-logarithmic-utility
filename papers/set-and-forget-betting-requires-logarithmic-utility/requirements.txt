@@ -1,0 +1,22 @@
+# Everything the notebooks and the scripts in reproduce/ need. This is a
+# clone-and-run reproduction folder, not a library, so it ships requirements.txt
+# and no pyproject.toml.
+#
+# Pinned to the versions of the notebook runner (Linux, Python 3.12; notebooks/OUTPUTS.json).
+# On Python 3.10, which numpy 2.4 and scipy 1.17 do not support:
+numpy==2.2.6; python_version < "3.11"
+scipy==1.15.3; python_version < "3.11"
+# On Python 3.11 to 3.14:
+numpy==2.4.4; python_version >= "3.11"
+scipy==1.17.1; python_version >= "3.11"
+matplotlib==3.10.9
+
+# Only the scripts in reproduce/ that read real data need these; the notebooks do not.
+# Pinned to the versions of the runner that reran them (Linux, Python 3.12). scikit-learn 1.8
+# needs Python 3.11 or later.
+pandas==2.3.3
+scikit-learn==1.7.2; python_version < "3.11"
+scikit-learn==1.8.0; python_version >= "3.11"
+
+# Only needed to open the notebooks as notebooks; the .py sources run as scripts.
+#   pip install "jupytext==1.19.6" "notebook"

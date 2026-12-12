@@ -1,0 +1,57 @@
+{
+ "log_anytime": {
+  "_in": "log_anytime",
+  "lattice_two_epsilon_bound": {
+   "value": 0.10965258099938507,
+   "at": "(2\\pi/\\ln 2)^{2})^{-1/2}\\approx"
+  },
+  "lattice_two_epsilon_simple": {
+   "value": 0.1,
+   "at": "\\log_2 r)$ with $0<\\varepsilon<"
+  },
+  "curvature_counterexample_rho": {
+   "value": 0.7548776662466927,
+   "at": "numerically, $\\rho\\approx"
+  },
+  "curvature_counterexample_nu": {
+   "value": 22.34422054979093,
+   "at": "$\\nu\\approx"
+  },
+  "curvature_counterexample_epsilon_bound": {
+   "value": 0.0447095492056622,
+   "at": "(1+\\nu^2)^{-1/2}\\approx"
+  },
+  "curvature_counterexample_mutual_information": {
+   "value": 0.05439245537602322,
+   "at": "$I(\\F_T;G)\\approx"
+  },
+  "non_transitive_high_value": {
+   "value": 1.8,
+   "at": "taking the values $"
+  },
+  "non_transitive_low_value": {
+   "value": 0.2,
+   "at": "taking the values $1.8$ and $"
+  },
+  "non_transitive_mean_of_square": {
+   "value": 1.6400000000000001,
+   "at": "while $\\E[X]="
+  },
+  "drawdown_up_probability": {
+   "value": 0.6,
+   "at": "with probabilities $"
+  },
+  "drawdown_down_probability": {
+   "value": 0.4,
+   "at": "with probabilities $0.6$ and $"
+  },
+  "drawdown_one_step_fraction": {
+   "value": 0.7999999997082053,
+   "at": "at the first step is $"
+  },
+  "drawdown_two_step_fraction": {
+   "value": 0.6666666559747265,
+   "at": "when the horizon is one step and $"
+  }
+ }
+}

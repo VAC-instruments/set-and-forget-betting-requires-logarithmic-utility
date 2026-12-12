@@ -1,0 +1,835 @@
+{
+  "schema": 1,
+  "notebooks": {
+    "notebooks/1_rigidity_checks.py": {
+      "source_sha256": "cec3ed31139a3a848687c310ff475b2ea2554d40915244af59bf28c141fc149e",
+      "executed": "notebooks/1_rigidity_checks.ipynb",
+      "executed_sha256": "a1a1a5b60e9c84772d84708a088b3482823d0ac74181914ae6cca28409aa24de",
+      "inputs": {
+        "notebooks/figure_style.py": "9e5704fe695341a72e917bfe72bfb9e4aae6d13da3ed37d54d8c417a8ac4ce98",
+        "notebooks/reported.py": "fa5c71c28271c782a23a0e923b9086230c12d8542012d39f4084e7ab99e6f2a6",
+        "results/rigidity_diagnostics.json": "0592cb6bdaa6d6258dacc83724354ab5114f7dfbbee2f0348337b40942e62531"
+      },
+      "unread": {
+        "data/fetch_data.py": "1e450ab17c7ecb22bdc72141bb44bd0941730fb37d46e88bcc424b9c9d208d93",
+        "results/betting_baselines_validation.json": "7c590d205473e0ec2c9bf6102e19c269e010fe3ed174f6ac801c990749b7e751",
+        "results/clinical_replay_power.json": "b92edb490868899013b6078c074ed342fc5c2dd5ec1f3d6889fd84a723ee4239",
+        "results/clinical_replay_power_cells.json": "925604c05a3e98ee25ad0432210e6fa65d9be19ec3ff9eeef545d95b2d386357",
+        "results/criteo_stream_facts.json": "4c1b6e6eaacc46ab1f014e714d55136b9ff9b0d38a4f464cb5901799f51d5c65",
+        "results/crra_gamma_sweep.json": "7491cd2e92e257910eecefd79292dd0052856cbb020eda63964d3c3d9c0c9f53",
+        "results/crra_gamma_sweep_cells.json": "7957d7853f5faa0a143640fa0a8a16e41570843439547b2f18365b78a27160e8",
+        "results/growth_rate_convergence.json": "d5c62add622a931b59fa25fd88f3243d0587fc17138ce97907a253bbc894a2e6",
+        "results/hedge_horizon_optimality.json": "f03e0792199d55edeed0f2df9ad52887d35e213aecf62ec4a8bd710056f59b5d",
+        "results/hedge_horizon_stability.json": "6ccf8ea2d43cfde6b9570b5921b9220a21e07f43745bcfcdecb46f6283d3d191",
+        "results/merton_finite_step_gbm.json": "b740edf69213c27a5ef75815accd3916dc89a1ddb4020adf91959312e3d6fccb",
+        "results/merton_finite_step_quadrature.json": "536a6064de66301616b837c87a8ca181f4c3751a86a0785e88f3705d7b89d4af",
+        "results/numeraire_bakeoff.json": "d5af13d309e22b7bf21e1649ad08bb0bae43d58b198fea36b0c5343b3645847d",
+        "results/numeraire_bakeoff_cells.json": "31fafaeb43db6955f3be14595afed0f54efc64d70215d21284b2b90b64badfe7",
+        "results/numeraire_dominance_fx_bars.json": "78e9f2641cf3dd91929d18ae23ef000e6b13a7c133f06d3feb85a8fe023ec3b9",
+        "results/numeraire_dominance_fx_bars_cells.json": "e204534410222e60bb5d54ad42d61624dc1d6f71a50f36275a57d923ca069428",
+        "results/real_truncation_mismatch.json": "3d565e9b96a92e3f763e3129300b61bd7f1f4acb68e96198c3d04da6dcadbbcf",
+        "results/real_truncation_mismatch_cells.json": "b728926f92055e267441298564dcfb615afdde71b8d953aa01174924d5d0d3bd",
+        "results/side_information_exact_markets.json": "ec91d90f8a6ca5e2aa27f666bbb991129afbbeca0471c99132c3b5d9be179964",
+        "results/side_information_exact_markets_cells.json": "6abd4751429b6ca441a9ecde3f2aba7f66edd3deec9294044976ff5a94524434",
+        "results/triple_identification_ab_stream.json": "502838f5cf8ac74838f9be388fdadee7e9ac5fc99eb75d388d572cb26b35acd6",
+        "results/universal_portfolio_regret.json": "8b40e95139946c502bb02a3ae90109ae1c907bf0c7322c9ca336807ebdd1ee40"
+      },
+      "trace": {
+        "complete": true,
+        "imports": [
+          "PIL",
+          "cycler",
+          "dateutil",
+          "defusedxml",
+          "figure_style",
+          "fontTools",
+          "kiwisolver",
+          "lxml",
+          "matplotlib",
+          "mpl_toolkits",
+          "numpy",
+          "psutil",
+          "pyparsing",
+          "reported",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "failed_imports": [
+          "figure_style",
+          "lxml",
+          "psutil",
+          "reported",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "spawns": [
+          "subprocess.Popen:fc-list"
+        ]
+      },
+      "outputs": {
+        "figures/horizon_stability_gap.pdf": "939b4e0c2dff8438b607deb86fb7207f05150cf020fd98a7e3c94a3e618f1930",
+        "figures/triple_identification_bernoulli.pdf": "772584698dc182b0c1eaf2bf73853bfe8dcfdfb05596929f6671d6b53d8e7593",
+        "figures/value_of_information_slope.pdf": "d156be8a2ce8eb4f4b63e25c963cd57bfdae93558d760b6f48e47ae9eb70e5ff",
+        "results/numbers_rigidity.json": "37d413e58b57db48f1f5fbbeb7c863a1807f6dcd85ca59a0cc3075bc7a84c294",
+        "tables/numerical_checks.tex": "fe2f74c68f66ff24b648d3ce9602fa21b1fa4b3ba03f332fee87ce5ff64023bd"
+      },
+      "figure_checks": {
+        "figures/horizon_stability_gap.pdf": {
+          "sha256": "939b4e0c2dff8438b607deb86fb7207f05150cf020fd98a7e3c94a3e618f1930",
+          "version": 2,
+          "texts": 24,
+          "data": 24,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/triple_identification_bernoulli.pdf": {
+          "sha256": "772584698dc182b0c1eaf2bf73853bfe8dcfdfb05596929f6671d6b53d8e7593",
+          "version": 2,
+          "texts": 26,
+          "data": 0,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/value_of_information_slope.pdf": {
+          "sha256": "d156be8a2ce8eb4f4b63e25c963cd57bfdae93558d760b6f48e47ae9eb70e5ff",
+          "version": 2,
+          "texts": 128,
+          "data": 0,
+          "faint": 0,
+          "hits": []
+        }
+      },
+      "environment": {
+        "image": "core+notebook",
+        "image_build": "core+notebook@9e52623ec21c",
+        "python": "3.12.1",
+        "packages": {
+          "cycler": "0.12.1",
+          "defusedxml": "0.7.1",
+          "fonttools": "4.66.0",
+          "kiwisolver": "1.5.1",
+          "matplotlib": "3.10.9",
+          "numpy": "2.4.4",
+          "pillow": "12.3.0",
+          "pyparsing": "3.3.3",
+          "python_dateutil": "2.9.0.post0"
+        }
+      },
+      "ran": "20261208T003929Z-07bd",
+      "wall_s": 7.2
+    },
+    "notebooks/2_side_information.py": {
+      "source_sha256": "b3b80cbec28a2d6975195400ddd3628302c10a4e796b48a9898d4214fa33e3ab",
+      "executed": "notebooks/2_side_information.ipynb",
+      "executed_sha256": "003a11aa119b6b0b48da868edae56abf971990c743e4e420a6d4276a8fe16f8e",
+      "inputs": {
+        "notebooks/figure_style.py": "9e5704fe695341a72e917bfe72bfb9e4aae6d13da3ed37d54d8c417a8ac4ce98",
+        "notebooks/reported.py": "fa5c71c28271c782a23a0e923b9086230c12d8542012d39f4084e7ab99e6f2a6",
+        "notebooks/side_information_plots.py": "e507478d018c51f019e74a8f7adf8677a2129ab73481c6fb95da342d0dac63cc",
+        "results/side_information_exact_markets.json": "ec91d90f8a6ca5e2aa27f666bbb991129afbbeca0471c99132c3b5d9be179964",
+        "results/side_information_exact_markets_cells.json": "6abd4751429b6ca441a9ecde3f2aba7f66edd3deec9294044976ff5a94524434"
+      },
+      "unread": {
+        "data/fetch_data.py": "1e450ab17c7ecb22bdc72141bb44bd0941730fb37d46e88bcc424b9c9d208d93",
+        "results/betting_baselines_validation.json": "7c590d205473e0ec2c9bf6102e19c269e010fe3ed174f6ac801c990749b7e751",
+        "results/clinical_replay_power.json": "b92edb490868899013b6078c074ed342fc5c2dd5ec1f3d6889fd84a723ee4239",
+        "results/clinical_replay_power_cells.json": "925604c05a3e98ee25ad0432210e6fa65d9be19ec3ff9eeef545d95b2d386357",
+        "results/criteo_stream_facts.json": "4c1b6e6eaacc46ab1f014e714d55136b9ff9b0d38a4f464cb5901799f51d5c65",
+        "results/crra_gamma_sweep.json": "7491cd2e92e257910eecefd79292dd0052856cbb020eda63964d3c3d9c0c9f53",
+        "results/crra_gamma_sweep_cells.json": "7957d7853f5faa0a143640fa0a8a16e41570843439547b2f18365b78a27160e8",
+        "results/growth_rate_convergence.json": "d5c62add622a931b59fa25fd88f3243d0587fc17138ce97907a253bbc894a2e6",
+        "results/hedge_horizon_optimality.json": "f03e0792199d55edeed0f2df9ad52887d35e213aecf62ec4a8bd710056f59b5d",
+        "results/hedge_horizon_stability.json": "6ccf8ea2d43cfde6b9570b5921b9220a21e07f43745bcfcdecb46f6283d3d191",
+        "results/merton_finite_step_gbm.json": "b740edf69213c27a5ef75815accd3916dc89a1ddb4020adf91959312e3d6fccb",
+        "results/merton_finite_step_quadrature.json": "536a6064de66301616b837c87a8ca181f4c3751a86a0785e88f3705d7b89d4af",
+        "results/numbers_rigidity.json": "37d413e58b57db48f1f5fbbeb7c863a1807f6dcd85ca59a0cc3075bc7a84c294",
+        "results/numeraire_bakeoff.json": "d5af13d309e22b7bf21e1649ad08bb0bae43d58b198fea36b0c5343b3645847d",
+        "results/numeraire_bakeoff_cells.json": "31fafaeb43db6955f3be14595afed0f54efc64d70215d21284b2b90b64badfe7",
+        "results/numeraire_dominance_fx_bars.json": "78e9f2641cf3dd91929d18ae23ef000e6b13a7c133f06d3feb85a8fe023ec3b9",
+        "results/numeraire_dominance_fx_bars_cells.json": "e204534410222e60bb5d54ad42d61624dc1d6f71a50f36275a57d923ca069428",
+        "results/real_truncation_mismatch.json": "3d565e9b96a92e3f763e3129300b61bd7f1f4acb68e96198c3d04da6dcadbbcf",
+        "results/real_truncation_mismatch_cells.json": "b728926f92055e267441298564dcfb615afdde71b8d953aa01174924d5d0d3bd",
+        "results/rigidity_diagnostics.json": "0592cb6bdaa6d6258dacc83724354ab5114f7dfbbee2f0348337b40942e62531",
+        "results/triple_identification_ab_stream.json": "502838f5cf8ac74838f9be388fdadee7e9ac5fc99eb75d388d572cb26b35acd6",
+        "results/universal_portfolio_regret.json": "8b40e95139946c502bb02a3ae90109ae1c907bf0c7322c9ca336807ebdd1ee40"
+      },
+      "trace": {
+        "complete": true,
+        "imports": [
+          "PIL",
+          "cycler",
+          "dateutil",
+          "defusedxml",
+          "figure_style",
+          "fontTools",
+          "kiwisolver",
+          "lxml",
+          "matplotlib",
+          "mpl_toolkits",
+          "numpy",
+          "psutil",
+          "pyparsing",
+          "reported",
+          "side_information_plots",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "failed_imports": [
+          "figure_style",
+          "lxml",
+          "psutil",
+          "reported",
+          "side_information_plots",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "spawns": [
+          "subprocess.Popen:fc-list"
+        ]
+      },
+      "outputs": {
+        "figures/wealth_independence_converse.pdf": "9ab12b70c1d234d5b53266e815d1b7205a7ddd994da540c19c04f54d78684d33",
+        "results/numbers_side_information.json": "4b88f2443e57f18c16512cf631288649c1f00f1d247efa51636c9eb7b650b7a2"
+      },
+      "figure_checks": {
+        "figures/wealth_independence_converse.pdf": {
+          "sha256": "9ab12b70c1d234d5b53266e815d1b7205a7ddd994da540c19c04f54d78684d33",
+          "version": 2,
+          "texts": 40,
+          "data": 918,
+          "faint": 0,
+          "hits": []
+        }
+      },
+      "environment": {
+        "image": "core+notebook",
+        "image_build": "core+notebook@9e52623ec21c",
+        "python": "3.12.1",
+        "packages": {
+          "cycler": "0.12.1",
+          "defusedxml": "0.7.1",
+          "fonttools": "4.66.0",
+          "kiwisolver": "1.5.1",
+          "matplotlib": "3.10.9",
+          "numpy": "2.4.4",
+          "pillow": "12.3.0",
+          "pyparsing": "3.3.3",
+          "python_dateutil": "2.9.0.post0"
+        }
+      },
+      "ran": "20261208T004002Z-ce9d",
+      "wall_s": 15.2
+    },
+    "notebooks/3_universal_portfolio.py": {
+      "source_sha256": "7b9a04f2e0eac0df2afbea54055f39e412e7d25693f56b58b8419947c53eb395",
+      "executed": "notebooks/3_universal_portfolio.ipynb",
+      "executed_sha256": "f39ab107697d1b74289041eb51fc0be8db01d68168fee17d3ca45d3504cb84e1",
+      "inputs": {
+        "notebooks/figure_style.py": "9e5704fe695341a72e917bfe72bfb9e4aae6d13da3ed37d54d8c417a8ac4ce98",
+        "notebooks/portfolio_plots.py": "8fbf52aeb619cabd7acf846552a03ac10100732f7ed15c55dd44b55768be07a1",
+        "notebooks/reported.py": "fa5c71c28271c782a23a0e923b9086230c12d8542012d39f4084e7ab99e6f2a6",
+        "results/growth_rate_convergence.json": "d5c62add622a931b59fa25fd88f3243d0587fc17138ce97907a253bbc894a2e6",
+        "results/rigidity_diagnostics.json": "0592cb6bdaa6d6258dacc83724354ab5114f7dfbbee2f0348337b40942e62531",
+        "results/universal_portfolio_regret.json": "8b40e95139946c502bb02a3ae90109ae1c907bf0c7322c9ca336807ebdd1ee40"
+      },
+      "unread": {
+        "data/fetch_data.py": "1e450ab17c7ecb22bdc72141bb44bd0941730fb37d46e88bcc424b9c9d208d93",
+        "results/betting_baselines_validation.json": "7c590d205473e0ec2c9bf6102e19c269e010fe3ed174f6ac801c990749b7e751",
+        "results/clinical_replay_power.json": "b92edb490868899013b6078c074ed342fc5c2dd5ec1f3d6889fd84a723ee4239",
+        "results/clinical_replay_power_cells.json": "925604c05a3e98ee25ad0432210e6fa65d9be19ec3ff9eeef545d95b2d386357",
+        "results/criteo_stream_facts.json": "4c1b6e6eaacc46ab1f014e714d55136b9ff9b0d38a4f464cb5901799f51d5c65",
+        "results/crra_gamma_sweep.json": "7491cd2e92e257910eecefd79292dd0052856cbb020eda63964d3c3d9c0c9f53",
+        "results/crra_gamma_sweep_cells.json": "7957d7853f5faa0a143640fa0a8a16e41570843439547b2f18365b78a27160e8",
+        "results/hedge_horizon_optimality.json": "f03e0792199d55edeed0f2df9ad52887d35e213aecf62ec4a8bd710056f59b5d",
+        "results/hedge_horizon_stability.json": "6ccf8ea2d43cfde6b9570b5921b9220a21e07f43745bcfcdecb46f6283d3d191",
+        "results/merton_finite_step_gbm.json": "b740edf69213c27a5ef75815accd3916dc89a1ddb4020adf91959312e3d6fccb",
+        "results/merton_finite_step_quadrature.json": "536a6064de66301616b837c87a8ca181f4c3751a86a0785e88f3705d7b89d4af",
+        "results/numbers_rigidity.json": "37d413e58b57db48f1f5fbbeb7c863a1807f6dcd85ca59a0cc3075bc7a84c294",
+        "results/numbers_side_information.json": "4b88f2443e57f18c16512cf631288649c1f00f1d247efa51636c9eb7b650b7a2",
+        "results/numeraire_bakeoff.json": "d5af13d309e22b7bf21e1649ad08bb0bae43d58b198fea36b0c5343b3645847d",
+        "results/numeraire_bakeoff_cells.json": "31fafaeb43db6955f3be14595afed0f54efc64d70215d21284b2b90b64badfe7",
+        "results/numeraire_dominance_fx_bars.json": "78e9f2641cf3dd91929d18ae23ef000e6b13a7c133f06d3feb85a8fe023ec3b9",
+        "results/numeraire_dominance_fx_bars_cells.json": "e204534410222e60bb5d54ad42d61624dc1d6f71a50f36275a57d923ca069428",
+        "results/real_truncation_mismatch.json": "3d565e9b96a92e3f763e3129300b61bd7f1f4acb68e96198c3d04da6dcadbbcf",
+        "results/real_truncation_mismatch_cells.json": "b728926f92055e267441298564dcfb615afdde71b8d953aa01174924d5d0d3bd",
+        "results/side_information_exact_markets.json": "ec91d90f8a6ca5e2aa27f666bbb991129afbbeca0471c99132c3b5d9be179964",
+        "results/side_information_exact_markets_cells.json": "6abd4751429b6ca441a9ecde3f2aba7f66edd3deec9294044976ff5a94524434",
+        "results/triple_identification_ab_stream.json": "502838f5cf8ac74838f9be388fdadee7e9ac5fc99eb75d388d572cb26b35acd6"
+      },
+      "trace": {
+        "complete": true,
+        "imports": [
+          "PIL",
+          "charset_normalizer",
+          "cycler",
+          "cython",
+          "dateutil",
+          "defusedxml",
+          "figure_style",
+          "fontTools",
+          "kiwisolver",
+          "lxml",
+          "matplotlib",
+          "mpl_toolkits",
+          "numpy",
+          "portfolio_plots",
+          "psutil",
+          "pyparsing",
+          "reported",
+          "scikits",
+          "scipy",
+          "sksparse",
+          "uarray",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "failed_imports": [
+          "charset_normalizer",
+          "cython",
+          "figure_style",
+          "lxml",
+          "portfolio_plots",
+          "psutil",
+          "reported",
+          "scikits",
+          "sksparse",
+          "uarray",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "spawns": [
+          "subprocess.Popen:fc-list"
+        ]
+      },
+      "outputs": {
+        "figures/growth_rate_convergence.pdf": "05ec07678d6227a164a0627de64b27faadfdcc93e52c2a5883a0a7b0ab40c153",
+        "figures/universal_portfolio_regret.pdf": "f9dc2fb98f7374bce1f59f2bd2d4cc8f6461db82cb63c92d4c4a76a36d754b17",
+        "results/numbers_universal_portfolio.json": "e5697bea0b00e478cf27af49450793f87b2b62bbf58c070a15fd166aaef33f98"
+      },
+      "figure_checks": {
+        "figures/growth_rate_convergence.pdf": {
+          "sha256": "05ec07678d6227a164a0627de64b27faadfdcc93e52c2a5883a0a7b0ab40c153",
+          "version": 2,
+          "texts": 13,
+          "data": 7,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/universal_portfolio_regret.pdf": {
+          "sha256": "f9dc2fb98f7374bce1f59f2bd2d4cc8f6461db82cb63c92d4c4a76a36d754b17",
+          "version": 2,
+          "texts": 91,
+          "data": 44,
+          "faint": 0,
+          "hits": []
+        }
+      },
+      "environment": {
+        "image": "core+notebook",
+        "image_build": "core+notebook@9e52623ec21c",
+        "python": "3.12.1",
+        "packages": {
+          "cycler": "0.12.1",
+          "defusedxml": "0.7.1",
+          "fonttools": "4.66.0",
+          "kiwisolver": "1.5.1",
+          "matplotlib": "3.10.9",
+          "numpy": "2.4.4",
+          "pillow": "12.3.0",
+          "pyparsing": "3.3.3",
+          "python_dateutil": "2.9.0.post0",
+          "scipy": "1.17.1"
+        }
+      },
+      "ran": "20261208T004052Z-875d",
+      "wall_s": 12.2
+    },
+    "notebooks/4_numeraire.py": {
+      "source_sha256": "e931cca660b5e6d0600ed9ae6e711aa0dc4f413c8c3ed0622110a9fa8da2fea3",
+      "executed": "notebooks/4_numeraire.ipynb",
+      "executed_sha256": "652294d938e7de5f83d0107443881ee814227052035d8cac3f5df41657c3dc81",
+      "inputs": {
+        "notebooks/figure_style.py": "9e5704fe695341a72e917bfe72bfb9e4aae6d13da3ed37d54d8c417a8ac4ce98",
+        "notebooks/numeraire_plots.py": "c17e0befd5be3920d1198d728f87b5c0c5b6f7a604ebdd39978cf819333243ad",
+        "notebooks/reported.py": "fa5c71c28271c782a23a0e923b9086230c12d8542012d39f4084e7ab99e6f2a6",
+        "results/betting_baselines_validation.json": "7c590d205473e0ec2c9bf6102e19c269e010fe3ed174f6ac801c990749b7e751",
+        "results/crra_gamma_sweep.json": "7491cd2e92e257910eecefd79292dd0052856cbb020eda63964d3c3d9c0c9f53",
+        "results/merton_finite_step_gbm.json": "b740edf69213c27a5ef75815accd3916dc89a1ddb4020adf91959312e3d6fccb",
+        "results/merton_finite_step_quadrature.json": "536a6064de66301616b837c87a8ca181f4c3751a86a0785e88f3705d7b89d4af",
+        "results/numeraire_bakeoff.json": "d5af13d309e22b7bf21e1649ad08bb0bae43d58b198fea36b0c5343b3645847d",
+        "results/numeraire_bakeoff_cells.json": "31fafaeb43db6955f3be14595afed0f54efc64d70215d21284b2b90b64badfe7",
+        "results/numeraire_dominance_fx_bars.json": "78e9f2641cf3dd91929d18ae23ef000e6b13a7c133f06d3feb85a8fe023ec3b9",
+        "results/numeraire_dominance_fx_bars_cells.json": "e204534410222e60bb5d54ad42d61624dc1d6f71a50f36275a57d923ca069428"
+      },
+      "unread": {
+        "data/fetch_data.py": "1e450ab17c7ecb22bdc72141bb44bd0941730fb37d46e88bcc424b9c9d208d93",
+        "results/clinical_replay_power.json": "b92edb490868899013b6078c074ed342fc5c2dd5ec1f3d6889fd84a723ee4239",
+        "results/clinical_replay_power_cells.json": "925604c05a3e98ee25ad0432210e6fa65d9be19ec3ff9eeef545d95b2d386357",
+        "results/criteo_stream_facts.json": "4c1b6e6eaacc46ab1f014e714d55136b9ff9b0d38a4f464cb5901799f51d5c65",
+        "results/crra_gamma_sweep_cells.json": "7957d7853f5faa0a143640fa0a8a16e41570843439547b2f18365b78a27160e8",
+        "results/growth_rate_convergence.json": "d5c62add622a931b59fa25fd88f3243d0587fc17138ce97907a253bbc894a2e6",
+        "results/hedge_horizon_optimality.json": "f03e0792199d55edeed0f2df9ad52887d35e213aecf62ec4a8bd710056f59b5d",
+        "results/hedge_horizon_stability.json": "6ccf8ea2d43cfde6b9570b5921b9220a21e07f43745bcfcdecb46f6283d3d191",
+        "results/numbers_rigidity.json": "37d413e58b57db48f1f5fbbeb7c863a1807f6dcd85ca59a0cc3075bc7a84c294",
+        "results/numbers_side_information.json": "4b88f2443e57f18c16512cf631288649c1f00f1d247efa51636c9eb7b650b7a2",
+        "results/numbers_universal_portfolio.json": "e5697bea0b00e478cf27af49450793f87b2b62bbf58c070a15fd166aaef33f98",
+        "results/real_truncation_mismatch.json": "3d565e9b96a92e3f763e3129300b61bd7f1f4acb68e96198c3d04da6dcadbbcf",
+        "results/real_truncation_mismatch_cells.json": "b728926f92055e267441298564dcfb615afdde71b8d953aa01174924d5d0d3bd",
+        "results/rigidity_diagnostics.json": "0592cb6bdaa6d6258dacc83724354ab5114f7dfbbee2f0348337b40942e62531",
+        "results/side_information_exact_markets.json": "ec91d90f8a6ca5e2aa27f666bbb991129afbbeca0471c99132c3b5d9be179964",
+        "results/side_information_exact_markets_cells.json": "6abd4751429b6ca441a9ecde3f2aba7f66edd3deec9294044976ff5a94524434",
+        "results/triple_identification_ab_stream.json": "502838f5cf8ac74838f9be388fdadee7e9ac5fc99eb75d388d572cb26b35acd6",
+        "results/universal_portfolio_regret.json": "8b40e95139946c502bb02a3ae90109ae1c907bf0c7322c9ca336807ebdd1ee40"
+      },
+      "trace": {
+        "complete": true,
+        "imports": [
+          "PIL",
+          "charset_normalizer",
+          "cycler",
+          "cython",
+          "dateutil",
+          "defusedxml",
+          "figure_style",
+          "fontTools",
+          "kiwisolver",
+          "lxml",
+          "matplotlib",
+          "mpl_toolkits",
+          "numeraire_plots",
+          "numpy",
+          "psutil",
+          "pyparsing",
+          "reported",
+          "scikits",
+          "scipy",
+          "sksparse",
+          "uarray",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "failed_imports": [
+          "charset_normalizer",
+          "cython",
+          "figure_style",
+          "lxml",
+          "numeraire_plots",
+          "psutil",
+          "reported",
+          "scikits",
+          "sksparse",
+          "uarray",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "spawns": [
+          "subprocess.Popen:fc-list"
+        ]
+      },
+      "outputs": {
+        "figures/merton_finite_step_cost.pdf": "bae52866b3780809a876347e1a243dfa97cc09e0775623673348e1310a7126ab",
+        "figures/numeraire_bakeoff.pdf": "f64ac156972c376e66081b3de1c4c6ee84f47decb9771307521fd01769e8c2dc",
+        "figures/numeraire_dominance_fx_bars.pdf": "b8aa2aa557bfb74ab0e1bcd3b8206dcbda8a974fdad9509c14aaecfa24a56721",
+        "results/numbers_numeraire.json": "aadd56982beab44ac8ab0c8e2c31ba9fab242229af4e80e3c1cae862b4eb8be3",
+        "tables/merton_finite_step_correction.tex": "1789640d6e1d39df00e7c5e0902094741c2931ff1e48ea5d5b87d436cc867c01"
+      },
+      "figure_checks": {
+        "figures/merton_finite_step_cost.pdf": {
+          "sha256": "bae52866b3780809a876347e1a243dfa97cc09e0775623673348e1310a7126ab",
+          "version": 2,
+          "texts": 14,
+          "data": 5,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/numeraire_bakeoff.pdf": {
+          "sha256": "f64ac156972c376e66081b3de1c4c6ee84f47decb9771307521fd01769e8c2dc",
+          "version": 2,
+          "texts": 35,
+          "data": 44,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/numeraire_dominance_fx_bars.pdf": {
+          "sha256": "b8aa2aa557bfb74ab0e1bcd3b8206dcbda8a974fdad9509c14aaecfa24a56721",
+          "version": 2,
+          "texts": 16,
+          "data": 5,
+          "faint": 0,
+          "hits": []
+        }
+      },
+      "environment": {
+        "image": "core+notebook",
+        "image_build": "core+notebook@9e52623ec21c",
+        "python": "3.12.1",
+        "packages": {
+          "cycler": "0.12.1",
+          "defusedxml": "0.7.1",
+          "fonttools": "4.66.0",
+          "kiwisolver": "1.5.1",
+          "matplotlib": "3.10.9",
+          "numpy": "2.4.4",
+          "pillow": "12.3.0",
+          "pyparsing": "3.3.3",
+          "python_dateutil": "2.9.0.post0",
+          "scipy": "1.17.1"
+        }
+      },
+      "ran": "20261208T004139Z-57d0",
+      "wall_s": 8.5
+    },
+    "notebooks/5_real_streams.py": {
+      "source_sha256": "4f2d35f9514a7e9b592a364af432172535fb89dcdca6c8f57593af6659b1d343",
+      "executed": "notebooks/5_real_streams.ipynb",
+      "executed_sha256": "442c67e6c2d22c8f05e590999aa9454daf6408c1641f58196f17a43529d061ca",
+      "inputs": {
+        "notebooks/figure_style.py": "9e5704fe695341a72e917bfe72bfb9e4aae6d13da3ed37d54d8c417a8ac4ce98",
+        "notebooks/reported.py": "fa5c71c28271c782a23a0e923b9086230c12d8542012d39f4084e7ab99e6f2a6",
+        "notebooks/streams_plots.py": "f79696463eed3619374bb1a304ac377f982deee92094ec74f4be8e4d4d7d6db2",
+        "results/clinical_replay_power.json": "b92edb490868899013b6078c074ed342fc5c2dd5ec1f3d6889fd84a723ee4239",
+        "results/clinical_replay_power_cells.json": "925604c05a3e98ee25ad0432210e6fa65d9be19ec3ff9eeef545d95b2d386357",
+        "results/criteo_stream_facts.json": "4c1b6e6eaacc46ab1f014e714d55136b9ff9b0d38a4f464cb5901799f51d5c65",
+        "results/crra_gamma_sweep.json": "7491cd2e92e257910eecefd79292dd0052856cbb020eda63964d3c3d9c0c9f53",
+        "results/crra_gamma_sweep_cells.json": "7957d7853f5faa0a143640fa0a8a16e41570843439547b2f18365b78a27160e8",
+        "results/hedge_horizon_optimality.json": "f03e0792199d55edeed0f2df9ad52887d35e213aecf62ec4a8bd710056f59b5d",
+        "results/hedge_horizon_stability.json": "6ccf8ea2d43cfde6b9570b5921b9220a21e07f43745bcfcdecb46f6283d3d191",
+        "results/numeraire_bakeoff.json": "d5af13d309e22b7bf21e1649ad08bb0bae43d58b198fea36b0c5343b3645847d",
+        "results/real_truncation_mismatch.json": "3d565e9b96a92e3f763e3129300b61bd7f1f4acb68e96198c3d04da6dcadbbcf",
+        "results/real_truncation_mismatch_cells.json": "b728926f92055e267441298564dcfb615afdde71b8d953aa01174924d5d0d3bd",
+        "results/triple_identification_ab_stream.json": "502838f5cf8ac74838f9be388fdadee7e9ac5fc99eb75d388d572cb26b35acd6"
+      },
+      "unread": {
+        "data/fetch_data.py": "1e450ab17c7ecb22bdc72141bb44bd0941730fb37d46e88bcc424b9c9d208d93",
+        "results/betting_baselines_validation.json": "7c590d205473e0ec2c9bf6102e19c269e010fe3ed174f6ac801c990749b7e751",
+        "results/growth_rate_convergence.json": "d5c62add622a931b59fa25fd88f3243d0587fc17138ce97907a253bbc894a2e6",
+        "results/merton_finite_step_gbm.json": "b740edf69213c27a5ef75815accd3916dc89a1ddb4020adf91959312e3d6fccb",
+        "results/merton_finite_step_quadrature.json": "536a6064de66301616b837c87a8ca181f4c3751a86a0785e88f3705d7b89d4af",
+        "results/numbers_numeraire.json": "aadd56982beab44ac8ab0c8e2c31ba9fab242229af4e80e3c1cae862b4eb8be3",
+        "results/numbers_rigidity.json": "37d413e58b57db48f1f5fbbeb7c863a1807f6dcd85ca59a0cc3075bc7a84c294",
+        "results/numbers_side_information.json": "4b88f2443e57f18c16512cf631288649c1f00f1d247efa51636c9eb7b650b7a2",
+        "results/numbers_universal_portfolio.json": "e5697bea0b00e478cf27af49450793f87b2b62bbf58c070a15fd166aaef33f98",
+        "results/numeraire_bakeoff_cells.json": "31fafaeb43db6955f3be14595afed0f54efc64d70215d21284b2b90b64badfe7",
+        "results/numeraire_dominance_fx_bars.json": "78e9f2641cf3dd91929d18ae23ef000e6b13a7c133f06d3feb85a8fe023ec3b9",
+        "results/numeraire_dominance_fx_bars_cells.json": "e204534410222e60bb5d54ad42d61624dc1d6f71a50f36275a57d923ca069428",
+        "results/rigidity_diagnostics.json": "0592cb6bdaa6d6258dacc83724354ab5114f7dfbbee2f0348337b40942e62531",
+        "results/side_information_exact_markets.json": "ec91d90f8a6ca5e2aa27f666bbb991129afbbeca0471c99132c3b5d9be179964",
+        "results/side_information_exact_markets_cells.json": "6abd4751429b6ca441a9ecde3f2aba7f66edd3deec9294044976ff5a94524434",
+        "results/universal_portfolio_regret.json": "8b40e95139946c502bb02a3ae90109ae1c907bf0c7322c9ca336807ebdd1ee40"
+      },
+      "trace": {
+        "complete": true,
+        "imports": [
+          "PIL",
+          "charset_normalizer",
+          "cycler",
+          "cython",
+          "dateutil",
+          "defusedxml",
+          "figure_style",
+          "fontTools",
+          "kiwisolver",
+          "lxml",
+          "matplotlib",
+          "mpl_toolkits",
+          "numpy",
+          "psutil",
+          "pyparsing",
+          "reported",
+          "scipy",
+          "streams_plots",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "failed_imports": [
+          "charset_normalizer",
+          "cython",
+          "figure_style",
+          "lxml",
+          "psutil",
+          "reported",
+          "streams_plots",
+          "uharfbuzz",
+          "unicodedata2"
+        ],
+        "spawns": [
+          "subprocess.Popen:fc-list"
+        ]
+      },
+      "outputs": {
+        "figures/anytime_power_clinical_replay.pdf": "fe013493a08f9cdbce82e6040309f958c580a6dba894b0f1299f3cf70b435c4f",
+        "figures/crra_gamma_sweep.pdf": "f75aeeacb7733cd5d91bbd2d63699cbcf28c3c50c530f99f3e0d1aeca8b5fa64",
+        "figures/hedge_horizon_optimality.pdf": "2e67cd2d59b9d752aef38417826219fa23d97608140bc98b8ac28a26b56fa07e",
+        "figures/hedge_horizon_stability.pdf": "4f914b0a906ce227e207ce374b8f63e8177cd01be49637ad986232b4457f484d",
+        "figures/real_truncation_mismatch.pdf": "bb0efa2d4ba9f992a608fdfd82b9f6a06c1728c25661927b9660d8545db9ff85",
+        "figures/triple_identification_ab_stream.pdf": "c45d145db747b5886b7b043069e439f09ff0873af9fa3ee23a749b597340e367",
+        "results/numbers_real_streams.json": "73b58a66b9770c3a23e357eb303671a37a88f5d785eba2b8e3d8ddd263336c1d"
+      },
+      "figure_checks": {
+        "figures/anytime_power_clinical_replay.pdf": {
+          "sha256": "fe013493a08f9cdbce82e6040309f958c580a6dba894b0f1299f3cf70b435c4f",
+          "version": 2,
+          "texts": 27,
+          "data": 8,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/crra_gamma_sweep.pdf": {
+          "sha256": "f75aeeacb7733cd5d91bbd2d63699cbcf28c3c50c530f99f3e0d1aeca8b5fa64",
+          "version": 2,
+          "texts": 32,
+          "data": 6,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/hedge_horizon_optimality.pdf": {
+          "sha256": "2e67cd2d59b9d752aef38417826219fa23d97608140bc98b8ac28a26b56fa07e",
+          "version": 2,
+          "texts": 54,
+          "data": 8,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/hedge_horizon_stability.pdf": {
+          "sha256": "4f914b0a906ce227e207ce374b8f63e8177cd01be49637ad986232b4457f484d",
+          "version": 2,
+          "texts": 24,
+          "data": 7,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/real_truncation_mismatch.pdf": {
+          "sha256": "bb0efa2d4ba9f992a608fdfd82b9f6a06c1728c25661927b9660d8545db9ff85",
+          "version": 2,
+          "texts": 59,
+          "data": 38,
+          "faint": 0,
+          "hits": []
+        },
+        "figures/triple_identification_ab_stream.pdf": {
+          "sha256": "c45d145db747b5886b7b043069e439f09ff0873af9fa3ee23a749b597340e367",
+          "version": 2,
+          "texts": 38,
+          "data": 17,
+          "faint": 0,
+          "hits": []
+        }
+      },
+      "environment": {
+        "image": "core+notebook",
+        "image_build": "core+notebook@9e52623ec21c",
+        "python": "3.12.1",
+        "packages": {
+          "cycler": "0.12.1",
+          "defusedxml": "0.7.1",
+          "fonttools": "4.66.0",
+          "kiwisolver": "1.5.1",
+          "matplotlib": "3.10.9",
+          "numpy": "2.4.4",
+          "pillow": "12.3.0",
+          "pyparsing": "3.3.3",
+          "python_dateutil": "2.9.0.post0",
+          "scipy": "1.17.1"
+        }
+      },
+      "ran": "20261209T100146Z-1b5d",
+      "wall_s": 11.6
+    },
+    "notebooks/6_constructions.py": {
+      "source_sha256": "cb2b8a966c36c194c6d8e25b98021de0324a4aade5fc61d5f53bab669f1cff30",
+      "executed": "notebooks/6_constructions.ipynb",
+      "executed_sha256": "55d4ec390820848f93be36463296775265f254b87e6b37dcbf8062f31665c500",
+      "inputs": {
+        "notebooks/reported.py": "fa5c71c28271c782a23a0e923b9086230c12d8542012d39f4084e7ab99e6f2a6"
+      },
+      "unread": {
+        "data/fetch_data.py": "1e450ab17c7ecb22bdc72141bb44bd0941730fb37d46e88bcc424b9c9d208d93",
+        "results/betting_baselines_validation.json": "7c590d205473e0ec2c9bf6102e19c269e010fe3ed174f6ac801c990749b7e751",
+        "results/clinical_replay_power.json": "b92edb490868899013b6078c074ed342fc5c2dd5ec1f3d6889fd84a723ee4239",
+        "results/clinical_replay_power_cells.json": "925604c05a3e98ee25ad0432210e6fa65d9be19ec3ff9eeef545d95b2d386357",
+        "results/criteo_stream_facts.json": "4c1b6e6eaacc46ab1f014e714d55136b9ff9b0d38a4f464cb5901799f51d5c65",
+        "results/crra_gamma_sweep.json": "7491cd2e92e257910eecefd79292dd0052856cbb020eda63964d3c3d9c0c9f53",
+        "results/crra_gamma_sweep_cells.json": "7957d7853f5faa0a143640fa0a8a16e41570843439547b2f18365b78a27160e8",
+        "results/growth_rate_convergence.json": "d5c62add622a931b59fa25fd88f3243d0587fc17138ce97907a253bbc894a2e6",
+        "results/hedge_horizon_optimality.json": "f03e0792199d55edeed0f2df9ad52887d35e213aecf62ec4a8bd710056f59b5d",
+        "results/hedge_horizon_stability.json": "6ccf8ea2d43cfde6b9570b5921b9220a21e07f43745bcfcdecb46f6283d3d191",
+        "results/merton_finite_step_gbm.json": "b740edf69213c27a5ef75815accd3916dc89a1ddb4020adf91959312e3d6fccb",
+        "results/merton_finite_step_quadrature.json": "536a6064de66301616b837c87a8ca181f4c3751a86a0785e88f3705d7b89d4af",
+        "results/numbers_numeraire.json": "aadd56982beab44ac8ab0c8e2c31ba9fab242229af4e80e3c1cae862b4eb8be3",
+        "results/numbers_real_streams.json": "73b58a66b9770c3a23e357eb303671a37a88f5d785eba2b8e3d8ddd263336c1d",
+        "results/numbers_rigidity.json": "37d413e58b57db48f1f5fbbeb7c863a1807f6dcd85ca59a0cc3075bc7a84c294",
+        "results/numbers_side_information.json": "4b88f2443e57f18c16512cf631288649c1f00f1d247efa51636c9eb7b650b7a2",
+        "results/numbers_universal_portfolio.json": "e5697bea0b00e478cf27af49450793f87b2b62bbf58c070a15fd166aaef33f98",
+        "results/numeraire_bakeoff.json": "d5af13d309e22b7bf21e1649ad08bb0bae43d58b198fea36b0c5343b3645847d",
+        "results/numeraire_bakeoff_cells.json": "31fafaeb43db6955f3be14595afed0f54efc64d70215d21284b2b90b64badfe7",
+        "results/numeraire_dominance_fx_bars.json": "78e9f2641cf3dd91929d18ae23ef000e6b13a7c133f06d3feb85a8fe023ec3b9",
+        "results/numeraire_dominance_fx_bars_cells.json": "e204534410222e60bb5d54ad42d61624dc1d6f71a50f36275a57d923ca069428",
+        "results/real_truncation_mismatch.json": "3d565e9b96a92e3f763e3129300b61bd7f1f4acb68e96198c3d04da6dcadbbcf",
+        "results/real_truncation_mismatch_cells.json": "b728926f92055e267441298564dcfb615afdde71b8d953aa01174924d5d0d3bd",
+        "results/rigidity_diagnostics.json": "0592cb6bdaa6d6258dacc83724354ab5114f7dfbbee2f0348337b40942e62531",
+        "results/side_information_exact_markets.json": "ec91d90f8a6ca5e2aa27f666bbb991129afbbeca0471c99132c3b5d9be179964",
+        "results/side_information_exact_markets_cells.json": "6abd4751429b6ca441a9ecde3f2aba7f66edd3deec9294044976ff5a94524434",
+        "results/triple_identification_ab_stream.json": "502838f5cf8ac74838f9be388fdadee7e9ac5fc99eb75d388d572cb26b35acd6",
+        "results/universal_portfolio_regret.json": "8b40e95139946c502bb02a3ae90109ae1c907bf0c7322c9ca336807ebdd1ee40"
+      },
+      "trace": {
+        "complete": true,
+        "imports": [
+          "charset_normalizer",
+          "cython",
+          "numpy",
+          "psutil",
+          "reported",
+          "scikits",
+          "scipy",
+          "sksparse",
+          "uarray"
+        ],
+        "failed_imports": [
+          "charset_normalizer",
+          "cython",
+          "psutil",
+          "reported",
+          "scikits",
+          "sksparse",
+          "uarray"
+        ]
+      },
+      "outputs": {
+        "results/numbers_constructions.json": "48415bb821f123df33ea9f35155114442ead7f19e71b38593b3187b4d292b64a"
+      },
+      "figure_checks": {},
+      "environment": {
+        "image": "core+notebook",
+        "image_build": "core+notebook@9e52623ec21c",
+        "python": "3.12.1",
+        "packages": {
+          "numpy": "2.4.4",
+          "scipy": "1.17.1"
+        }
+      },
+      "ran": "20261208T004256Z-b883",
+      "wall_s": 3.3
+    }
+  },
+  "images": {
+    "core+notebook@9e52623ec21c": {
+      "label": "core+notebook",
+      "python": "3.12.1",
+      "installed": {
+        "aiohttp": "3.9.1",
+        "aiosignal": "1.3.1",
+        "aiostream": "0.4.4",
+        "annotated-doc": "0.0.5",
+        "annotated-types": "0.8.0",
+        "anyio": "4.2.0",
+        "asgiref": "3.5.2",
+        "asttokens": "2.4.1",
+        "attrs": "23.2.0",
+        "beautifulsoup4": "4.15.0",
+        "bleach": "6.4.0",
+        "certifi": "2023.11.17",
+        "click": "8.1.7",
+        "cloudpickle": "2.2.0",
+        "comm": "0.2.3",
+        "commonmark": "0.9.1",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "debugpy": "1.8.22",
+        "decorator": "5.1.1",
+        "defusedxml": "0.7.1",
+        "executing": "2.0.1",
+        "fastapi": "0.88.0",
+        "fastjsonschema": "2.22.2",
+        "fastprogress": "1.0.0",
+        "fonttools": "4.66.0",
+        "frozenlist": "1.4.1",
+        "grpclib": "0.4.7",
+        "h2": "4.1.0",
+        "hpack": "4.0.0",
+        "hyperframe": "6.0.1",
+        "idna": "3.6",
+        "importlib-metadata": "4.8.1",
+        "ipykernel": "7.4.0",
+        "ipython": "8.20.0",
+        "jedi": "0.19.1",
+        "Jinja2": "3.1.6",
+        "joblib": "1.5.3",
+        "jsonschema": "4.26.0",
+        "jsonschema-specifications": "2025.9.1",
+        "jupyter_client": "8.10.0",
+        "jupyter_core": "5.9.1",
+        "jupyterlab_pygments": "0.3.0",
+        "jupytext": "1.19.6",
+        "kiwisolver": "1.5.1",
+        "markdown-it-py": "4.2.0",
+        "MarkupSafe": "3.0.4",
+        "matplotlib": "3.10.9",
+        "matplotlib-inline": "0.1.6",
+        "mdit-py-plugins": "0.6.1",
+        "mdurl": "0.1.2",
+        "mistune": "3.3.4",
+        "mpmath": "1.3.0",
+        "multidict": "6.0.4",
+        "nbclient": "0.11.0",
+        "nbconvert": "7.17.1",
+        "nbformat": "5.11.1",
+        "nest-asyncio2": "1.7.3",
+        "networkx": "3.6.1",
+        "numpy": "2.4.4",
+        "packaging": "26.3",
+        "pandas": "2.3.3",
+        "pandocfilters": "1.5.1",
+        "parso": "0.8.3",
+        "pexpect": "4.9.0",
+        "pillow": "12.3.0",
+        "pip": "23.3.2",
+        "platformdirs": "4.12.3",
+        "prompt-toolkit": "3.0.43",
+        "protobuf": "4.25.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.2",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "Pygments": "2.17.2",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-multipart": "0.0.6",
+        "pytz": "2026.4",
+        "PyYAML": "6.0.3",
+        "pyzmq": "27.2.0",
+        "referencing": "0.37.0",
+        "rich": "12.3.0",
+        "rpds-py": "2026.9.1",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.1",
+        "setuptools": "69.0.3",
+        "shellingham": "1.5.4",
+        "six": "1.16.0",
+        "sniffio": "1.3.0",
+        "soupsieve": "2.10",
+        "stack-data": "0.6.3",
+        "starlette": "0.22.0",
+        "tblib": "1.7.0",
+        "threadpoolctl": "3.7.0",
+        "tinycss2": "1.5.1",
+        "toml": "0.10.2",
+        "tornado": "6.5.10",
+        "tqdm": "4.67.3",
+        "traitlets": "5.14.1",
+        "typeguard": "4.1.5",
+        "typer": "0.23.1",
+        "types-certifi": "2021.10.8.3",
+        "types-toml": "0.10.4",
+        "typing-inspection": "0.4.4",
+        "typing_extensions": "4.16.0",
+        "tzdata": "2026.4",
+        "wcwidth": "0.2.13",
+        "webencodings": "0.6.1",
+        "wheel": "0.42.0",
+        "yarl": "1.9.4",
+        "zipp": "3.17.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,556 @@
+{
+ "seed": 20260514,
+ "T_grid": [
+  20,
+  50,
+  100,
+  200,
+  500,
+  1000,
+  2000,
+  5000,
+  10000
+ ],
+ "B_traj": 500,
+ "p0": 0.5,
+ "families": [
+  {
+   "name": "Beta(1,1)",
+   "alpha": 1.0,
+   "beta": 1.0,
+   "rows": [
+    {
+     "T": 20,
+     "mean_growth_rate": 0.14138468490952352,
+     "mean_kl": 0.19849359740967262,
+     "mean_gap_abs_means": 0.0571089125001491,
+     "gap_per_trajectory_mean": 0.09274630394025594,
+     "gap_per_trajectory_ci_lo": 0.0867157462820127,
+     "gap_per_trajectory_ci_hi": 0.09921323042011643,
+     "asymptotic_sigma2_mean": 0.22186208049133838
+    },
+    {
+     "T": 50,
+     "mean_growth_rate": 0.15863743109867479,
+     "mean_kl": 0.19300639516889095,
+     "mean_gap_abs_means": 0.03436896407021617,
+     "gap_per_trajectory_mean": 0.054189846558920056,
+     "gap_per_trajectory_ci_lo": 0.05046810188662693,
+     "gap_per_trajectory_ci_hi": 0.05805423096926767,
+     "asymptotic_sigma2_mean": 0.21254190721992997
+    },
+    {
+     "T": 100,
+     "mean_growth_rate": 0.17360328015967394,
+     "mean_kl": 0.19235164704864166,
+     "mean_gap_abs_means": 0.01874836688896772,
+     "gap_per_trajectory_mean": 0.03907656820076855,
+     "gap_per_trajectory_ci_lo": 0.03662595690842893,
+     "gap_per_trajectory_ci_hi": 0.04206609851953337,
+     "asymptotic_sigma2_mean": 0.21053302783611105
+    },
+    {
+     "T": 200,
+     "mean_growth_rate": 0.1884957887129486,
+     "mean_kl": 0.2019723730503233,
+     "mean_gap_abs_means": 0.013476584337374725,
+     "gap_per_trajectory_mean": 0.025868062551563393,
+     "gap_per_trajectory_ci_lo": 0.02398550071185162,
+     "gap_per_trajectory_ci_hi": 0.027985459206351135,
+     "asymptotic_sigma2_mean": 0.21111389139756667
+    },
+    {
+     "T": 500,
+     "mean_growth_rate": 0.19359925197568292,
+     "mean_kl": 0.198638985043679,
+     "mean_gap_abs_means": 0.005039733067996072,
+     "gap_per_trajectory_mean": 0.016002150927955813,
+     "gap_per_trajectory_ci_lo": 0.014896257163311494,
+     "gap_per_trajectory_ci_hi": 0.017323572803987494,
+     "asymptotic_sigma2_mean": 0.21894530146621602
+    },
+    {
+     "T": 1000,
+     "mean_growth_rate": 0.18727598275332988,
+     "mean_kl": 0.18939312111203993,
+     "mean_gap_abs_means": 0.0021171383587100523,
+     "gap_per_trajectory_mean": 0.010844170115754054,
+     "gap_per_trajectory_ci_lo": 0.009964234101867942,
+     "gap_per_trajectory_ci_hi": 0.011793716180851566,
+     "asymptotic_sigma2_mean": 0.21049275757915403
+    },
+    {
+     "T": 2000,
+     "mean_growth_rate": 0.1901152680216556,
+     "mean_kl": 0.1922802823172064,
+     "mean_gap_abs_means": 0.002165014295550799,
+     "gap_per_trajectory_mean": 0.007874464449784655,
+     "gap_per_trajectory_ci_lo": 0.007262407502660463,
+     "gap_per_trajectory_ci_hi": 0.00857098207692496,
+     "asymptotic_sigma2_mean": 0.21913834663324538
+    },
+    {
+     "T": 5000,
+     "mean_growth_rate": 0.1874140988065525,
+     "mean_kl": 0.18839916833975603,
+     "mean_gap_abs_means": 0.000985069533203542,
+     "gap_per_trajectory_mean": 0.004591683087517034,
+     "gap_per_trajectory_ci_lo": 0.0042322545659611265,
+     "gap_per_trajectory_ci_hi": 0.005006770209858303,
+     "asymptotic_sigma2_mean": 0.21020002820913364
+    },
+    {
+     "T": 10000,
+     "mean_growth_rate": 0.18426898307865866,
+     "mean_kl": 0.18445392581291595,
+     "mean_gap_abs_means": 0.00018494273425728736,
+     "gap_per_trajectory_mean": 0.0030664525312094513,
+     "gap_per_trajectory_ci_lo": 0.0028318690689996782,
+     "gap_per_trajectory_ci_hi": 0.0033372699786794855,
+     "asymptotic_sigma2_mean": 0.2041215013945146
+    }
+   ],
+   "slope_point": -0.5428776116432334,
+   "slope_intercept": -0.7626260600132944,
+   "slope_r2": 0.9995843415092285,
+   "slope_ci_lo": -0.5535541663198182,
+   "slope_median": -0.5426893239759965,
+   "slope_ci_hi": -0.5310810375998785,
+   "T1000_relative_gap": 0.057257465593689286,
+   "T1000_meets_005_bound": false
+  },
+  {
+   "name": "Beta(2,1)",
+   "alpha": 2.0,
+   "beta": 1.0,
+   "rows": [
+    {
+     "T": 20,
+     "mean_growth_rate": 0.13301159455298192,
+     "mean_kl": 0.19189918831009656,
+     "mean_gap_abs_means": 0.05888759375711464,
+     "gap_per_trajectory_mean": 0.09048128948663077,
+     "gap_per_trajectory_ci_lo": 0.08477501164799489,
+     "gap_per_trajectory_ci_hi": 0.09652416646899467,
+     "asymptotic_sigma2_mean": 0.21693982267319786
+    },
+    {
+     "T": 50,
+     "mean_growth_rate": 0.1661410284860123,
+     "mean_kl": 0.19916082265137766,
+     "mean_gap_abs_means": 0.03301979416536535,
+     "gap_per_trajectory_mean": 0.05143118906137831,
+     "gap_per_trajectory_ci_lo": 0.0478165922062268,
+     "gap_per_trajectory_ci_hi": 0.05569631239588342,
+     "asymptotic_sigma2_mean": 0.21256434794876342
+    },
+    {
+     "T": 100,
+     "mean_growth_rate": 0.17133587307872,
+     "mean_kl": 0.18980969574964907,
+     "mean_gap_abs_means": 0.018473822670929063,
+     "gap_per_trajectory_mean": 0.0384140606046446,
+     "gap_per_trajectory_ci_lo": 0.03579540801305487,
+     "gap_per_trajectory_ci_hi": 0.04154010007573488,
+     "asymptotic_sigma2_mean": 0.21643476029436534
+    },
+    {
+     "T": 200,
+     "mean_growth_rate": 0.17879733707037979,
+     "mean_kl": 0.1882331013786068,
+     "mean_gap_abs_means": 0.009435764308227013,
+     "gap_per_trajectory_mean": 0.02538379618724102,
+     "gap_per_trajectory_ci_lo": 0.023733579221436964,
+     "gap_per_trajectory_ci_hi": 0.027188604309202308,
+     "asymptotic_sigma2_mean": 0.20755639260665526
+    },
+    {
+     "T": 500,
+     "mean_growth_rate": 0.1804250470144297,
+     "mean_kl": 0.1870554103024054,
+     "mean_gap_abs_means": 0.006630363287975699,
+     "gap_per_trajectory_mean": 0.015807713045575558,
+     "gap_per_trajectory_ci_lo": 0.014685312394198867,
+     "gap_per_trajectory_ci_hi": 0.017075006623494184,
+     "asymptotic_sigma2_mean": 0.21438090082340353
+    },
+    {
+     "T": 1000,
+     "mean_growth_rate": 0.18376778744355093,
+     "mean_kl": 0.18640492460253144,
+     "mean_gap_abs_means": 0.002637137158980507,
+     "gap_per_trajectory_mean": 0.010498686826858549,
+     "gap_per_trajectory_ci_lo": 0.009657409117320055,
+     "gap_per_trajectory_ci_hi": 0.011369183055458995,
+     "asymptotic_sigma2_mean": 0.20227895291969128
+    },
+    {
+     "T": 2000,
+     "mean_growth_rate": 0.2022113002801336,
+     "mean_kl": 0.204139766233462,
+     "mean_gap_abs_means": 0.0019284659533284065,
+     "gap_per_trajectory_mean": 0.00807846889132533,
+     "gap_per_trajectory_ci_lo": 0.0074783319393123045,
+     "gap_per_trajectory_ci_hi": 0.008798829038492936,
+     "asymptotic_sigma2_mean": 0.2225983305267846
+    },
+    {
+     "T": 5000,
+     "mean_growth_rate": 0.19454514534151207,
+     "mean_kl": 0.1953770553381376,
+     "mean_gap_abs_means": 0.0008319099966255239,
+     "gap_per_trajectory_mean": 0.004967223849939327,
+     "gap_per_trajectory_ci_lo": 0.004559509199010885,
+     "gap_per_trajectory_ci_hi": 0.005444165210420596,
+     "asymptotic_sigma2_mean": 0.21502511370165017
+    },
+    {
+     "T": 10000,
+     "mean_growth_rate": 0.1925824490234669,
+     "mean_kl": 0.1931167666015867,
+     "mean_gap_abs_means": 0.0005343175781197806,
+     "gap_per_trajectory_mean": 0.003340052289776482,
+     "gap_per_trajectory_ci_lo": 0.0030694939996166915,
+     "gap_per_trajectory_ci_hi": 0.003643182003557584,
+     "asymptotic_sigma2_mean": 0.21447149535582524
+    }
+   ],
+   "slope_point": -0.5233606782186586,
+   "slope_intercept": -0.8788996741125646,
+   "slope_r2": 0.9988136594262692,
+   "slope_ci_lo": -0.5372898853272305,
+   "slope_median": -0.5239282356513806,
+   "slope_ci_hi": -0.5113813455983135,
+   "T1000_relative_gap": 0.05632193918290919,
+   "T1000_meets_005_bound": false
+  },
+  {
+   "name": "Beta(1,2)",
+   "alpha": 1.0,
+   "beta": 2.0,
+   "rows": [
+    {
+     "T": 20,
+     "mean_growth_rate": 0.1423913770620392,
+     "mean_kl": 0.2015754604178204,
+     "mean_gap_abs_means": 0.05918408335578121,
+     "gap_per_trajectory_mean": 0.09191423382766714,
+     "gap_per_trajectory_ci_lo": 0.08575712565925739,
+     "gap_per_trajectory_ci_hi": 0.09833904230126989,
+     "asymptotic_sigma2_mean": 0.2202082106699773
+    },
+    {
+     "T": 50,
+     "mean_growth_rate": 0.16345350872286948,
+     "mean_kl": 0.19367688325962598,
+     "mean_gap_abs_means": 0.030223374536756498,
+     "gap_per_trajectory_mean": 0.05347782320852925,
+     "gap_per_trajectory_ci_lo": 0.04995349332939112,
+     "gap_per_trajectory_ci_hi": 0.05758394219702498,
+     "asymptotic_sigma2_mean": 0.22000517014452536
+    },
+    {
+     "T": 100,
+     "mean_growth_rate": 0.17908640176899512,
+     "mean_kl": 0.1968986414623512,
+     "mean_gap_abs_means": 0.017812239693356074,
+     "gap_per_trajectory_mean": 0.03790742248952938,
+     "gap_per_trajectory_ci_lo": 0.035278515128195784,
+     "gap_per_trajectory_ci_hi": 0.04043325337108784,
+     "asymptotic_sigma2_mean": 0.21567162434699827
+    },
+    {
+     "T": 200,
+     "mean_growth_rate": 0.18808544185962814,
+     "mean_kl": 0.20017773125163543,
+     "mean_gap_abs_means": 0.012092289392007294,
+     "gap_per_trajectory_mean": 0.026674138972712872,
+     "gap_per_trajectory_ci_lo": 0.024932062391862662,
+     "gap_per_trajectory_ci_hi": 0.028817416652194748,
+     "asymptotic_sigma2_mean": 0.22468722264942548
+    },
+    {
+     "T": 500,
+     "mean_growth_rate": 0.18913920474454102,
+     "mean_kl": 0.19470952047901732,
+     "mean_gap_abs_means": 0.0055703157344763055,
+     "gap_per_trajectory_mean": 0.015246446183939276,
+     "gap_per_trajectory_ci_lo": 0.01409103941192787,
+     "gap_per_trajectory_ci_hi": 0.01658515350044511,
+     "asymptotic_sigma2_mean": 0.21276189322176395
+    },
+    {
+     "T": 1000,
+     "mean_growth_rate": 0.20087184235862673,
+     "mean_kl": 0.203971040314194,
+     "mean_gap_abs_means": 0.003099197955567262,
+     "gap_per_trajectory_mean": 0.01084558661693052,
+     "gap_per_trajectory_ci_lo": 0.009978966635248237,
+     "gap_per_trajectory_ci_hi": 0.011825206589238387,
+     "asymptotic_sigma2_mean": 0.2193210718196019
+    },
+    {
+     "T": 2000,
+     "mean_growth_rate": 0.19279091974729393,
+     "mean_kl": 0.19522299693831938,
+     "mean_gap_abs_means": 0.00243207719102545,
+     "gap_per_trajectory_mean": 0.007761423115419658,
+     "gap_per_trajectory_ci_lo": 0.007157685850863753,
+     "gap_per_trajectory_ci_hi": 0.008393475736987783,
+     "asymptotic_sigma2_mean": 0.21019008583970203
+    },
+    {
+     "T": 5000,
+     "mean_growth_rate": 0.1975976709676428,
+     "mean_kl": 0.19828492024637662,
+     "mean_gap_abs_means": 0.0006872492787338147,
+     "gap_per_trajectory_mean": 0.00478691687386381,
+     "gap_per_trajectory_ci_lo": 0.004440092267299073,
+     "gap_per_trajectory_ci_hi": 0.00525530637125996,
+     "asymptotic_sigma2_mean": 0.20848052502644723
+    },
+    {
+     "T": 10000,
+     "mean_growth_rate": 0.19378934714623872,
+     "mean_kl": 0.19419413572212277,
+     "mean_gap_abs_means": 0.0004047885758840519,
+     "gap_per_trajectory_mean": 0.0030450950857623675,
+     "gap_per_trajectory_ci_lo": 0.0028090583534800292,
+     "gap_per_trajectory_ci_hi": 0.0033069295629678153,
+     "asymptotic_sigma2_mean": 0.21708517568451627
+    }
+   ],
+   "slope_point": -0.5391962585291653,
+   "slope_intercept": -0.7907841824288255,
+   "slope_r2": 0.9992710302920219,
+   "slope_ci_lo": -0.5512500274747745,
+   "slope_median": -0.5385217668998791,
+   "slope_ci_hi": -0.5281228796014529,
+   "T1000_relative_gap": 0.053172188562769195,
+   "T1000_meets_005_bound": false
+  },
+  {
+   "name": "Beta(5,5)",
+   "alpha": 5.0,
+   "beta": 5.0,
+   "rows": [
+    {
+     "T": 20,
+     "mean_growth_rate": 0.006279848214365839,
+     "mean_kl": 0.04874366423430377,
+     "mean_gap_abs_means": 0.04246381601993793,
+     "gap_per_trajectory_mean": 0.06902172090520692,
+     "gap_per_trajectory_ci_lo": 0.06517632057822766,
+     "gap_per_trajectory_ci_hi": 0.07310173684633804,
+     "asymptotic_sigma2_mean": 0.08386869863865826
+    },
+    {
+     "T": 50,
+     "mean_growth_rate": 0.021433432900311872,
+     "mean_kl": 0.0496869858347337,
+     "mean_gap_abs_means": 0.02825355293442183,
+     "gap_per_trajectory_mean": 0.04233366806856703,
+     "gap_per_trajectory_ci_lo": 0.03998827194013783,
+     "gap_per_trajectory_ci_hi": 0.04459059619942541,
+     "asymptotic_sigma2_mean": 0.0857639810597693
+    },
+    {
+     "T": 100,
+     "mean_growth_rate": 0.03078837872877167,
+     "mean_kl": 0.045923719544238066,
+     "mean_gap_abs_means": 0.015135340815466396,
+     "gap_per_trajectory_mean": 0.024952135518069858,
+     "gap_per_trajectory_ci_lo": 0.02355534748015358,
+     "gap_per_trajectory_ci_hi": 0.02664600377051025,
+     "asymptotic_sigma2_mean": 0.07943297944608489
+    },
+    {
+     "T": 200,
+     "mean_growth_rate": 0.0373930395141592,
+     "mean_kl": 0.046527702437863326,
+     "mean_gap_abs_means": 0.009134662923704129,
+     "gap_per_trajectory_mean": 0.017519157988720557,
+     "gap_per_trajectory_ci_lo": 0.016374290358995926,
+     "gap_per_trajectory_ci_hi": 0.01880798853530208,
+     "asymptotic_sigma2_mean": 0.08069261969671436
+    },
+    {
+     "T": 500,
+     "mean_growth_rate": 0.0383504469846189,
+     "mean_kl": 0.04351722533921991,
+     "mean_gap_abs_means": 0.005166778354601012,
+     "gap_per_trajectory_mean": 0.00945854194036017,
+     "gap_per_trajectory_ci_lo": 0.008769265697573686,
+     "gap_per_trajectory_ci_hi": 0.010234694875065458,
+     "asymptotic_sigma2_mean": 0.07619905111938712
+    },
+    {
+     "T": 1000,
+     "mean_growth_rate": 0.04337467509305957,
+     "mean_kl": 0.045674174968509194,
+     "mean_gap_abs_means": 0.002299499875449626,
+     "gap_per_trajectory_mean": 0.0070091347554007335,
+     "gap_per_trajectory_ci_lo": 0.006503908112154645,
+     "gap_per_trajectory_ci_hi": 0.007651751344067749,
+     "asymptotic_sigma2_mean": 0.08023492373079143
+    },
+    {
+     "T": 2000,
+     "mean_growth_rate": 0.04257599682941792,
+     "mean_kl": 0.04429292812120597,
+     "mean_gap_abs_means": 0.00171693129178805,
+     "gap_per_trajectory_mean": 0.004765019579471338,
+     "gap_per_trajectory_ci_lo": 0.004374037507068783,
+     "gap_per_trajectory_ci_hi": 0.005167510272996066,
+     "asymptotic_sigma2_mean": 0.07850778383997149
+    },
+    {
+     "T": 5000,
+     "mean_growth_rate": 0.04633716472402702,
+     "mean_kl": 0.047058810119131225,
+     "mean_gap_abs_means": 0.0007216453951042062,
+     "gap_per_trajectory_mean": 0.002617635896761927,
+     "gap_per_trajectory_ci_lo": 0.0023912898818163127,
+     "gap_per_trajectory_ci_hi": 0.002875208259212965,
+     "asymptotic_sigma2_mean": 0.08207770064329513
+    },
+    {
+     "T": 10000,
+     "mean_growth_rate": 0.04885581516858539,
+     "mean_kl": 0.04941341946051979,
+     "mean_gap_abs_means": 0.0005576042919343965,
+     "gap_per_trajectory_mean": 0.0019453702893801818,
+     "gap_per_trajectory_ci_lo": 0.0017697267828749564,
+     "gap_per_trajectory_ci_hi": 0.002155805925160694,
+     "asymptotic_sigma2_mean": 0.08528560193429388
+    }
+   ],
+   "slope_point": -0.5805252402881729,
+   "slope_intercept": -0.9605967447893372,
+   "slope_r2": 0.9980057317561749,
+   "slope_ci_lo": -0.5935382135322737,
+   "slope_median": -0.5806175015931915,
+   "slope_ci_hi": -0.5683216699798599,
+   "T1000_relative_gap": 0.1534594715773913,
+   "T1000_meets_005_bound": false
+  },
+  {
+   "name": "Beta(0.5,0.5)",
+   "alpha": 0.5,
+   "beta": 0.5,
+   "rows": [
+    {
+     "T": 20,
+     "mean_growth_rate": 0.22837618423291747,
+     "mean_kl": 0.3056926737955803,
+     "mean_gap_abs_means": 0.07731648956266282,
+     "gap_per_trajectory_mean": 0.10510087728541029,
+     "gap_per_trajectory_ci_lo": 0.09882719902513026,
+     "gap_per_trajectory_ci_hi": 0.11121455602349135,
+     "asymptotic_sigma2_mean": 0.2254275555604688
+    },
+    {
+     "T": 50,
+     "mean_growth_rate": 0.2711526241185779,
+     "mean_kl": 0.3086657386933349,
+     "mean_gap_abs_means": 0.037513114574757034,
+     "gap_per_trajectory_mean": 0.05927573474765188,
+     "gap_per_trajectory_ci_lo": 0.055790448334968344,
+     "gap_per_trajectory_ci_hi": 0.06315283339697997,
+     "asymptotic_sigma2_mean": 0.22874542997466085
+    },
+    {
+     "T": 100,
+     "mean_growth_rate": 0.2945970620421545,
+     "mean_kl": 0.3163795529590225,
+     "mean_gap_abs_means": 0.021782490916867958,
+     "gap_per_trajectory_mean": 0.04194488605523485,
+     "gap_per_trajectory_ci_lo": 0.03934725291144863,
+     "gap_per_trajectory_ci_hi": 0.04510827970788048,
+     "asymptotic_sigma2_mean": 0.24132453706567064
+    },
+    {
+     "T": 200,
+     "mean_growth_rate": 0.2929542557862021,
+     "mean_kl": 0.30491804370284387,
+     "mean_gap_abs_means": 0.011963787916641766,
+     "gap_per_trajectory_mean": 0.02705690763330559,
+     "gap_per_trajectory_ci_lo": 0.025109867365507108,
+     "gap_per_trajectory_ci_hi": 0.02911586368985447,
+     "asymptotic_sigma2_mean": 0.2361459598150632
+    },
+    {
+     "T": 500,
+     "mean_growth_rate": 0.30599423969831596,
+     "mean_kl": 0.3111256506850233,
+     "mean_gap_abs_means": 0.00513141098670733,
+     "gap_per_trajectory_mean": 0.016705942522675293,
+     "gap_per_trajectory_ci_lo": 0.015458921301988263,
+     "gap_per_trajectory_ci_hi": 0.01795178224101896,
+     "asymptotic_sigma2_mean": 0.22716396373094586
+    },
+    {
+     "T": 1000,
+     "mean_growth_rate": 0.3036669590262263,
+     "mean_kl": 0.3070426283460963,
+     "mean_gap_abs_means": 0.0033756693198699894,
+     "gap_per_trajectory_mean": 0.012411293214592615,
+     "gap_per_trajectory_ci_lo": 0.011508045384307943,
+     "gap_per_trajectory_ci_hi": 0.01341771103303734,
+     "asymptotic_sigma2_mean": 0.24242099715992385
+    },
+    {
+     "T": 2000,
+     "mean_growth_rate": 0.2767742918092193,
+     "mean_kl": 0.277799131407358,
+     "mean_gap_abs_means": 0.0010248395981387048,
+     "gap_per_trajectory_mean": 0.007816324184592756,
+     "gap_per_trajectory_ci_lo": 0.007238241717296728,
+     "gap_per_trajectory_ci_hi": 0.008487243545551275,
+     "asymptotic_sigma2_mean": 0.22161137380731136
+    },
+    {
+     "T": 5000,
+     "mean_growth_rate": 0.3104361073331788,
+     "mean_kl": 0.31080289239872344,
+     "mean_gap_abs_means": 0.0003667850655446614,
+     "gap_per_trajectory_mean": 0.005127853472130049,
+     "gap_per_trajectory_ci_lo": 0.00467211615547927,
+     "gap_per_trajectory_ci_hi": 0.005555347606061744,
+     "asymptotic_sigma2_mean": 0.23613360913328219
+    },
+    {
+     "T": 10000,
+     "mean_growth_rate": 0.3047309313310473,
+     "mean_kl": 0.3054086201577603,
+     "mean_gap_abs_means": 0.000677688826713041,
+     "gap_per_trajectory_mean": 0.0035796511308850876,
+     "gap_per_trajectory_ci_lo": 0.0032990841186016583,
+     "gap_per_trajectory_ci_hi": 0.003885074907280822,
+     "asymptotic_sigma2_mean": 0.2370793669233028
+    }
+   ],
+   "slope_point": -0.5402490504686216,
+   "slope_intercept": -0.6936193309487406,
+   "slope_r2": 0.998625351818759,
+   "slope_ci_lo": -0.5517266926199788,
+   "slope_median": -0.5405208031520545,
+   "slope_ci_hi": -0.5274126236395947,
+   "T1000_relative_gap": 0.04042205240831476,
+   "T1000_meets_005_bound": true
+  }
+ ],
+ "sigma2_ushape_vs_bell": {
+  "ushape_05_05": 0.2370793669233028,
+  "bell_5_5": 0.08528560193429388,
+  "ushape_dominates": true
+ },
+ "pre_reg": {
+  "slope_minus_half_band_low": -0.85,
+  "slope_minus_half_band_high": -0.15,
+  "n_families": 5,
+  "n_families_slope_in_pm_035_of_minus_half": 5,
+  "n_families_T1000_rel_le_005": 1
+ },
+ "wall_time_sec": 5.320578098297119
+}

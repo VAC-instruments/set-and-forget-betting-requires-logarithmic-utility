@@ -1,0 +1,28 @@
+# Spelling check (typos). Generated files are skipped: the executed notebooks, the
+# record of each run, the stored results and the written tables. `mis` is the first half
+# of mis-specified, the paper's spelling. The other names are short local variables of the
+# study scripts and notebooks: `inh`, `nd`, `thr`, `yhat`, `gam`, `pn` and `byt`.
+# `vermillion` is the spelling of the Okabe-Ito colour in the plotting code.
+[files]
+extend-exclude = [
+  "*.ipynb",
+  "*.pdf",
+  "*.png",
+  "*.gz",
+  "OUTPUTS.json",
+  "papers/*/results/**/*.json",
+  "papers/*/tables/",
+]
+
+[default.extend-words]
+mis = "mis"
+inh = "inh"
+pn = "pn"
+vermillion = "vermillion"
+
+[default.extend-identifiers]
+nd = "nd"
+thr = "thr"
+yhat = "yhat"
+gam = "gam"
+byt = "byt"

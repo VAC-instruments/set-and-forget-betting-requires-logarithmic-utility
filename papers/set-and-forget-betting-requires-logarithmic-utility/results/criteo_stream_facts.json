@@ -1,0 +1,80 @@
+{
+ "source": {
+  "dataset": "Criteo Uplift Prediction Dataset, version 2.1",
+  "url": "https://huggingface.co/datasets/criteo/criteo-uplift/resolve/main/criteo-research-uplift-v2.1.csv.gz",
+  "bytes": 311422618,
+  "sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc"
+ },
+ "file": {
+  "rows": 13979592,
+  "treatment_share": 0.8500001287591226,
+  "visit_rate": 0.046992000911042324,
+  "conversion_rate": 0.002916680257907384
+ },
+ "subsample": {
+  "stride": 40,
+  "rows": 300000,
+  "last_row_of_file": 12000000,
+  "treatment_rows": 254585,
+  "control_rows": 45415,
+  "treatment_conversions": 853,
+  "control_conversions": 101,
+  "treatment_runs": 7,
+  "visit_block_rows": 30000,
+  "visit_rate_by_block": [
+   0.024633333333333333,
+   0.024266666666666666,
+   0.024266666666666666,
+   0.025666666666666667,
+   0.025166666666666667,
+   0.039966666666666664,
+   0.061533333333333336,
+   0.08283333333333333,
+   0.07983333333333334,
+   0.0866
+  ]
+ },
+ "stream": {
+  "events": 200000,
+  "conversions": 763,
+  "rate": 0.003815,
+  "first_100000": {
+   "events": 100000,
+   "conversions": 467,
+   "rate": 0.00467
+  },
+  "last_50000": {
+   "events": 50000,
+   "conversions": 84,
+   "rate": 0.00168
+  },
+  "to_last_first_crossing": {
+   "events": 77626,
+   "conversions": 356,
+   "rate": 0.004586092288666168
+  },
+  "null_multiples_of_control_rate": [
+   0.6,
+   0.8,
+   1.0,
+   1.25,
+   1.6
+  ],
+  "alpha": 0.05,
+  "first_crossing_by_null_multiple": {
+   "0.6": 1856,
+   "0.8": 4863,
+   "1": 5451,
+   "1.25": 7572,
+   "1.6": 77626
+  },
+  "final_log_e_at_control_rate": 85.83306055095373,
+  "first_crossing_by_null_multiple_gamma_0.25": {
+   "0.6": 7526,
+   "0.8": 12879,
+   "1": 28625,
+   "1.25": 51948,
+   "1.6": 128526
+  }
+ }
+}

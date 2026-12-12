@@ -1,0 +1,20 @@
+{
+  "title": "Set-and-forget betting requires logarithmic utility: reproduction code",
+  "upload_type": "software",
+  "description": "The paper \"Set-and-forget betting requires logarithmic utility\", its PDF and its reproduction code. Among continuously differentiable, strictly concave utilities satisfying the Inada conditions, only the logarithm, up to a positive affine transformation, keeps its optimal betting strategy optimal at every horizon against every positive martingale. The notebooks regenerate the paper's computed figures, its results tables and the computed numbers of its evaluation on a CPU, reading only stored results, and the scripts rerun the paper's studies. The code is under the MIT license. That license does not cover the PDF under papers/*/paper/, which stays the author's copyright.",
+  "creators": [
+    {
+      "name": "Balsubramani, Akshay"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "anytime-valid inference",
+    "e-values",
+    "testing by betting",
+    "sequential testing",
+    "log-optimal betting",
+    "Kelly criterion",
+    "mutual information"
+  ]
+}

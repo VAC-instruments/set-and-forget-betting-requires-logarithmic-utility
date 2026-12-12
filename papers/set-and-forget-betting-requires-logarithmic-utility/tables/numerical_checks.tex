@@ -1,0 +1,12 @@
+\begin{tabular}{l >{\raggedright\arraybackslash}p{0.30\textwidth} >{\raggedright\arraybackslash}p{0.39\textwidth}}
+\toprule
+\textbf{Check} & \textbf{What it measures} & \textbf{Outcome} \\
+\midrule
+Value-of-information identity & Value of side information under $\log$ at eight initial wealths from $x=1$ to $x=10^4$ on exactly solvable markets. & $\log$: equals $I(\F_T;G)$ at every wealth, up to the cancellation error of subtracting two value functions. \\
+Growth rate & GRO growth rate on i.i.d.\ Bernoulli$(p)$, $p\in\{0.3,0.5,0.7\}$ vs.\ $p_0=0.5$, $T=10^3$, $B=200$. & $\log$: $T^{-1}\E[\log E^*_T]$ matches $D_{\mathrm{KL}}(\mathrm{Ber}(p)\|\mathrm{Ber}(0.5))$ to relative error $0.18\%$ at $p=0.3$ and $1.13\%$ at $p=0.7$; at $p=0.5$ both the target and the estimate are exactly zero. \\
+Horizon-stability gap & Mean of $|\Delta_U|$, with $\Delta_U$ the horizon-stability gap, over $4096$ tuples $(u,v,\lambda)\in[0.5,2]^2\times[0.1,0.9]$. & $\log$: $\Delta_U\equiv 0$. $U_\gamma$ at $\gamma\in\{0.25,0.5,0.75,1.5,2.0\}$: mean $|\Delta_U|\in\{0.012,0.054,0.366,0.278,0.074\}$. \\
+Value-of-information sweep & Log-wealth slope $s_\gamma$ at unit wealth of the value of side information across $T\in\{4,8,16,32\}$ and mutual information $I(\F_T;G)\in\{0.001,\dots,0.1\}$ nats (exact, no sampling). & $\log$: $s_{\log}=0$ exactly across all 24 configurations. $U_\gamma$ at $\gamma\in\{0.25,0.5,0.75\}$: mean $s_\gamma\in\{1.07{\cdot}10^{-2},3.74{\cdot}10^{-2},1.93{\cdot}10^{-1}\}$, increasing toward the $\gamma=1$ singularity. \\
+Triple-identification gaps & Triple-identification gaps $(\Delta_a,\Delta_b,\Delta_c)$ on $T=50$, $B=200$, streams drawn from $\mathrm{Ber}(p)$, $p\in\{0.4,0.45,0.5,0.55,0.6\}$, against the null $\mathrm{Ber}(1/2)$. & $\log$: $\Delta_a=\Delta_b=\Delta_c=0$. $U_\gamma$ at $\gamma\in\{0.25,0.5,1.5\}$ ($p\ne 1/2$): $\Delta_a$ averages $\{0.068,0.60,5.66\}$ nats; $\Delta_b\in\{1.5{\cdot}10^{-1},3.3,1.05{\cdot}10^7\}$. \\
+Truncation mismatch & Truncation mismatch $\|W_t-X^*_t\|_{L^1}$ at $T=10$, $x=1$, three regimes (binomial / continuous / mixture). & $\log$: $\mathrm{Mismatch}_t=0$ identically across all $t$, all regimes. $U_{0.5}$: $0$ in exact arithmetic in the binomial and continuous regimes, whose increments are independent; max-over-$t$ $3.34$ in the mixture regime. \\
+\bottomrule
+\end{tabular}

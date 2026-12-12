@@ -1,0 +1,1732 @@
+{
+ "cells": [
+  {
+   "cell_id": "EURUSD_blk0",
+   "config": {
+    "pair": "EURUSD",
+    "block": 0,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "EURUSD",
+    "block": 0,
+    "n_one_step_bets": 80659,
+    "n_paths": 40,
+    "path_len": 1344,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 2.0138637693452367e-06,
+    "sigma2_warmup": 2.7326024592531876e-08,
+    "pi_star": 72.90756071248313,
+    "pi_star_insample": -21.54009763038465,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 262.72994851345265,
+      "mean_rel_return": 0.6069385317100323,
+      "path_se": 0.0961786602649949,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 145.81512142496626,
+      "mean_rel_return": 0.783855646749343,
+      "path_se": 0.06262859784026739,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 48.605040474988755,
+      "mean_rel_return": 1.0954010156337313,
+      "path_se": 0.032803099760522605,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": 36.453780356241566,
+      "mean_rel_return": 1.1489455115134892,
+      "path_se": 0.05264832243513484,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.3379302503397807,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": -8.538723326687204,
+      "mean_rel_return": 1.3235612083810602,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 72.90756071248313,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.9636877197617713,
+      "crra_0.5": 0.7244233790168624,
+      "crra_1.5": 0.000849957165577473,
+      "crra_2": 0.000849957165577473
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.7197784483814436,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      36032.53891046166,
+      5315.512409044414,
+      590.6124898938237,
+      1328.8781022611035
+     ],
+     "realized_shortfall": [
+      0.3930614682899677,
+      0.21614435325065695,
+      -0.09540101563373127,
+      -0.14894551151348923
+     ],
+     "predicted_shortfall_closedform": [
+      0.6616687018358841,
+      0.09760922492929844,
+      0.010845469436588717,
+      0.02440230623232461
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.117,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "EURUSD_blk1",
+   "config": {
+    "pair": "EURUSD",
+    "block": 1,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "EURUSD",
+    "block": 1,
+    "n_one_step_bets": 80658,
+    "n_paths": 40,
+    "path_len": 1344,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": -6.211406840784772e-09,
+    "sigma2_warmup": 2.1732981327001494e-08,
+    "pi_star": -0.32867042562159554,
+    "pi_star_insample": 10.835490871292109,
+    "comparators": {
+     "crra_0.25": {
+      "pi": -1.3146817024863822,
+      "mean_rel_return": 0.9997701624742585,
+      "path_se": 0.0007434903580147898,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": -0.6573408512431911,
+      "mean_rel_return": 0.9999231651989424,
+      "path_se": 0.00024789444609698115,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": -0.2191136170810637,
+      "mean_rel_return": 1.0000256612409806,
+      "path_se": 8.264602554440665e-05,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": -0.16433521281079777,
+      "mean_rel_return": 1.000038501189532,
+      "path_se": 0.0001239717862469725,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.0004256409743455,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": -20.70623681416079,
+      "mean_rel_return": 0.9421851139976963,
+      "dominated": true
+     },
+     "kelly_star": {
+      "pi": -0.32867042562159554,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.9936926544314166,
+      "crra_0.5": 0.953036755677969,
+      "crra_1.5": 9.1064495788289e-11,
+      "crra_2": 9.1064495788289e-11
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.9643153961820401,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      0.9722182381045269,
+      0.10802424867828077,
+      0.012002694297586752,
+      0.027006062169570192
+     ],
+     "realized_shortfall": [
+      0.00022983752574146088,
+      7.683480105757923e-05,
+      -2.566124098057898e-05,
+      -3.8501189532080815e-05
+     ],
+     "predicted_shortfall_closedform": [
+      1.4198822947341295e-05,
+      1.5776469941490328e-06,
+      1.7529411046100365e-07,
+      3.944117485372582e-07
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.25,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "EURUSD_blk2",
+   "config": {
+    "pair": "EURUSD",
+    "block": 2,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "EURUSD",
+    "block": 2,
+    "n_one_step_bets": 80658,
+    "n_paths": 40,
+    "path_len": 1344,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 1.205513514117355e-07,
+    "sigma2_warmup": 1.545764059480738e-08,
+    "pi_star": 7.8407288970704485,
+    "pi_star_insample": 55.68179220928124,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 31.362915588281794,
+      "mean_rel_return": 1.0211014270743213,
+      "path_se": 0.01636514713903227,
+      "dominated": false
+     },
+     "crra_0.5": {
+      "pi": 15.681457794140897,
+      "mean_rel_return": 1.006947511307962,
+      "path_se": 0.005393837341104726,
+      "dominated": false
+     },
+     "crra_1.5": {
+      "pi": 5.227152598046966,
+      "mean_rel_return": 0.9977032835688069,
+      "path_se": 0.0017838573181420258,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": 3.9203644485352243,
+      "mean_rel_return": 0.9965584802902029,
+      "path_se": 0.002673106013985735,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9925218691235024,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": 46.02166961323957,
+      "mean_rel_return": 1.011052942310259,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 7.8407288970704485,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.8834253841264709,
+      "crra_0.5": 0.31984510525937054,
+      "crra_1.5": 1.3302181620587705e-09,
+      "crra_2": 1.3302181620587705e-09
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.3104475373782304,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      553.2932667362002,
+      61.47702963735557,
+      6.8307810708172845,
+      15.369257409338893
+     ],
+     "realized_shortfall": [
+      -0.021101427074321277,
+      -0.0069475113079620066,
+      0.002296716431193113,
+      0.003441519709797114
+     ],
+     "predicted_shortfall_closedform": [
+      0.005747352885613971,
+      0.000638594765068219,
+      7.095497389646876e-05,
+      0.00015964869126705475
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.165,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "EURUSD_blk3",
+   "config": {
+    "pair": "EURUSD",
+    "block": 3,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "EURUSD",
+    "block": 3,
+    "n_one_step_bets": 80658,
+    "n_paths": 40,
+    "path_len": 1344,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 2.0027658162501553e-06,
+    "sigma2_warmup": 1.3613221787892286e-08,
+    "pi_star": 148.1110243517564,
+    "pi_star_insample": 68.23712875977898,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 246.8517072529273,
+      "mean_rel_return": 0.8967165072861558,
+      "path_se": 0.06906391934743761,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 246.8517072529273,
+      "mean_rel_return": 0.8967165072861558,
+      "path_se": 0.06906391934743761,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 98.74068290117094,
+      "mean_rel_return": 1.073621438786759,
+      "path_se": 0.03765445909018637,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": 74.0555121758782,
+      "mean_rel_return": 1.1156651334648768,
+      "path_se": 0.058278561557590265,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.258177802412344,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": 80.84393412533373,
+      "mean_rel_return": 1.0256603201977568,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 148.1110243517564,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.841326248751606,
+      "crra_0.5": 0.20445583258796388,
+      "crra_1.5": 0.0057667058143578325,
+      "crra_2": 0.0057667058143578325
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.21365418382384213,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      9749.72245978958,
+      9749.72245978958,
+      2437.4306149473978,
+      5484.218883631645
+     ],
+     "realized_shortfall": [
+      0.10328349271384418,
+      0.10328349271384418,
+      -0.07362143878675909,
+      -0.11566513346487683
+     ],
+     "predicted_shortfall_closedform": [
+      0.08919129019282292,
+      0.08919129019282292,
+      0.022297822548205753,
+      0.050170100733462945
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.402,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "GBPUSD_blk0",
+   "config": {
+    "pair": "GBPUSD",
+    "block": 0,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "GBPUSD",
+    "block": 0,
+    "n_one_step_bets": 80616,
+    "n_paths": 40,
+    "path_len": 1343,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 1.496864338465169e-06,
+    "sigma2_warmup": 3.985528405616669e-08,
+    "pi_star": 37.21956855635875,
+    "pi_star_insample": 57.445449512614346,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 148.878274225435,
+      "mean_rel_return": 1.2233453709329345,
+      "path_se": 0.18147630100952183,
+      "dominated": false
+     },
+     "crra_0.5": {
+      "pi": 74.4391371127175,
+      "mean_rel_return": 1.0505372236355401,
+      "path_se": 0.05035736279982961,
+      "dominated": false
+     },
+     "crra_1.5": {
+      "pi": 24.81304570423917,
+      "mean_rel_return": 0.9880489102652719,
+      "path_se": 0.01556168615229552,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": 18.609784278179376,
+      "mean_rel_return": 0.9828457945626445,
+      "path_se": 0.023199508461665547,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9698388846763912,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": 49.62609140847832,
+      "mean_rel_return": 1.089925317948163,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 37.21956855635875,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.6905117820649606,
+      "crra_0.5": 0.05821488428614905,
+      "crra_1.5": 0.05821488428614905,
+      "crra_2": 0.05821488428614905
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.03444938487111277,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      12467.666551693403,
+      1385.2962835214892,
+      153.92180928016543,
+      346.3240708803723
+     ],
+     "realized_shortfall": [
+      -0.2233453709329345,
+      -0.05053722363554014,
+      0.011951089734728138,
+      0.017154205437355463
+     ],
+     "predicted_shortfall_closedform": [
+      0.33366995618455986,
+      0.037074439576062206,
+      0.004119382175118022,
+      0.009268609894015551
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.185,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "GBPUSD_blk1",
+   "config": {
+    "pair": "GBPUSD",
+    "block": 1,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "GBPUSD",
+    "block": 1,
+    "n_one_step_bets": 80616,
+    "n_paths": 40,
+    "path_len": 1343,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 4.968945582550639e-07,
+    "sigma2_warmup": 2.1654056797760797e-08,
+    "pi_star": 23.140218744877075,
+    "pi_star_insample": 50.08139759799988,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 92.5608749795083,
+      "mean_rel_return": 1.0523165633407245,
+      "path_se": 0.06067977843234239,
+      "dominated": false
+     },
+     "crra_0.5": {
+      "pi": 46.28043748975415,
+      "mean_rel_return": 1.0195552533573318,
+      "path_se": 0.019514872182430094,
+      "dominated": false
+     },
+     "crra_1.5": {
+      "pi": 15.426812496584716,
+      "mean_rel_return": 0.9930937800059481,
+      "path_se": 0.006368548963268482,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": 11.570109372438537,
+      "mean_rel_return": 0.9895732782940246,
+      "path_se": 0.009528979775208312,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9788485712667455,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": 53.11732030074057,
+      "mean_rel_return": 0.9436940403757188,
+      "dominated": true
+     },
+     "kelly_star": {
+      "pi": 23.140218744877075,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.8425142978306458,
+      "crra_0.5": 0.21233625574690226,
+      "crra_1.5": 3.3819890504677663e-05,
+      "crra_2": 3.3819890504677663e-05
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.20305096160136538,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      4819.227512046843,
+      535.4697235607604,
+      59.49663595119559,
+      133.8674308901901
+     ],
+     "realized_shortfall": [
+      -0.05231656334072454,
+      -0.01955525335733177,
+      0.006906219994051943,
+      0.010426721705975361
+     ],
+     "predicted_shortfall_closedform": [
+      0.07007493733842063,
+      0.007786104148713404,
+      0.0008651226831903781,
+      0.001946526037178351
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.133,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "GBPUSD_blk2",
+   "config": {
+    "pair": "GBPUSD",
+    "block": 2,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "GBPUSD",
+    "block": 2,
+    "n_one_step_bets": 80615,
+    "n_paths": 40,
+    "path_len": 1343,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 1.3016006058058326e-06,
+    "sigma2_warmup": 1.9274383936512526e-08,
+    "pi_star": 67.51452485757312,
+    "pi_star_insample": 66.89787221627088,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 209.34736389945152,
+      "mean_rel_return": 0.969998524097476,
+      "path_se": 0.10983694562096935,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 135.02904971514624,
+      "mean_rel_return": 0.9914751438641805,
+      "path_se": 0.04966901063626817,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 45.00968323838208,
+      "mean_rel_return": 0.9991970628044822,
+      "path_se": 0.015735905351387223,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": 33.75726242878656,
+      "mean_rel_return": 0.9979869784239466,
+      "path_se": 0.023511505557340457,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9904763449973188,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": 80.59873510128887,
+      "mean_rel_return": 0.9609505172677608,
+      "dominated": true
+     },
+     "kelly_star": {
+      "pi": 67.51452485757312,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.7877857409832429,
+      "crra_0.5": 0.11981138165894371,
+      "crra_1.5": 1.0633359201350183e-07,
+      "crra_2": 1.0633359201350183e-07
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.11457150309649382,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      20116.554230679387,
+      4558.211066743859,
+      506.4678963048732,
+      1139.5527666859648
+     ],
+     "realized_shortfall": [
+      0.030001475902524,
+      0.008524856135819547,
+      0.0008029371955178277,
+      0.002013021576053431
+     ],
+     "predicted_shortfall_closedform": [
+      0.2603635083981819,
+      0.0589957808751807,
+      0.006555086763908966,
+      0.014748945218795176
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": true
+   },
+   "wall_s": 2.018,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "GBPUSD_blk3",
+   "config": {
+    "pair": "GBPUSD",
+    "block": 3,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "GBPUSD",
+    "block": 3,
+    "n_one_step_bets": 80615,
+    "n_paths": 40,
+    "path_len": 1343,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 2.4660887981058145e-06,
+    "sigma2_warmup": 1.6488259873877223e-08,
+    "pi_star": 150.71132080209793,
+    "pi_star_insample": 76.9642992452467,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 254.36509840016527,
+      "mean_rel_return": 0.8602364765516132,
+      "path_se": 0.06955233340448377,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 254.36509840016527,
+      "mean_rel_return": 0.8602364765516132,
+      "path_se": 0.06955233340448377,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 100.47421386806529,
+      "mean_rel_return": 1.084818837885572,
+      "path_se": 0.04232817591252055,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": 75.35566040104897,
+      "mean_rel_return": 1.1313927223985698,
+      "path_se": 0.06652108202493846,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.2821498720376487,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": 99.83830112206488,
+      "mean_rel_return": 1.0277557475397994,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 150.71132080209793,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.7510010922768628,
+      "crra_0.5": 0.07242243492620792,
+      "crra_1.5": 0.019230422755810862,
+      "crra_2": 0.019230422755810862
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.07689748455702589,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      10744.105610349607,
+      10744.105610349607,
+      2523.7669131014304,
+      5678.475554478219
+     ],
+     "realized_shortfall": [
+      0.13976352344838683,
+      0.13976352344838683,
+      -0.0848188378855721,
+      -0.1313927223985698
+     ],
+     "predicted_shortfall_closedform": [
+      0.11895730303672754,
+      0.11895730303672754,
+      0.027942810352373695,
+      0.06287132329284083
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 1.958,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "USDJPY_blk0",
+   "config": {
+    "pair": "USDJPY",
+    "block": 0,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "USDJPY",
+    "block": 0,
+    "n_one_step_bets": 80738,
+    "n_paths": 40,
+    "path_len": 1345,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": -1.2621020801831472e-06,
+    "sigma2_warmup": 6.00508241127085e-08,
+    "pi_star": -21.475818045522438,
+    "pi_star_insample": -11.244461212385048,
+    "comparators": {
+     "crra_0.25": {
+      "pi": -80.28343194587826,
+      "mean_rel_return": 0.9641622426671855,
+      "path_se": 0.08174421676945386,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": -42.951636091044875,
+      "mean_rel_return": 0.98495173226211,
+      "path_se": 0.028497262853634964,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": -14.317212030348292,
+      "mean_rel_return": 1.0048360625782344,
+      "path_se": 0.009114739190285106,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": -10.737909022761219,
+      "mean_rel_return": 1.007146739623927,
+      "path_se": 0.013585550969167791,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.0145664766372628,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": -25.69069822268105,
+      "mean_rel_return": 0.9514825150746272,
+      "dominated": true
+     },
+     "kelly_star": {
+      "pi": -21.475818045522438,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.9804632049313999,
+      "crra_0.5": 0.8402993788081654,
+      "crra_1.5": 8.639076128207996e-06,
+      "crra_2": 8.639076128207996e-06
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.8595165681261894,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      3458.3354526533235,
+      461.21076072438717,
+      51.245640080487455,
+      115.30269018109679
+     ],
+     "realized_shortfall": [
+      0.03583775733281447,
+      0.015048267737890031,
+      -0.004836062578234435,
+      -0.00714673962392709
+     ],
+     "predicted_shortfall_closedform": [
+      0.1396620387082944,
+      0.018625618017347474,
+      0.002069513113038608,
+      0.0046564045043368685
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.015,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "USDJPY_blk1",
+   "config": {
+    "pair": "USDJPY",
+    "block": 1,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "USDJPY",
+    "block": 1,
+    "n_one_step_bets": 80738,
+    "n_paths": 40,
+    "path_len": 1345,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": -7.395971614209087e-07,
+    "sigma2_warmup": 3.932366779885588e-08,
+    "pi_star": -19.23604789162509,
+    "pi_star_insample": -32.09512913302606,
+    "comparators": {
+     "crra_0.25": {
+      "pi": -76.94419156650036,
+      "mean_rel_return": 1.053158381469799,
+      "path_se": 0.07133524209794823,
+      "dominated": false
+     },
+     "crra_0.5": {
+      "pi": -38.47209578325018,
+      "mean_rel_return": 1.0121448574563705,
+      "path_se": 0.022548073055852734,
+      "dominated": false
+     },
+     "crra_1.5": {
+      "pi": -12.824031927750061,
+      "mean_rel_return": 0.9972906531528837,
+      "path_se": 0.007484732244337716,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": -9.618023945812546,
+      "mean_rel_return": 0.9961959321735993,
+      "path_se": 0.011244028028718902,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9950018345851624,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": -24.267014263280885,
+      "mean_rel_return": 0.9990273858942267,
+      "dominated": true
+     },
+     "kelly_star": {
+      "pi": -19.23604789162509,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.9142263945662559,
+      "crra_0.5": 0.45896716170529567,
+      "crra_1.5": 1.587508261595336e-05,
+      "crra_2": 1.587508261595336e-05
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.47608885743382534,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      3330.229846400047,
+      370.02553848889414,
+      41.113948720988226,
+      92.50638462222354
+     ],
+     "realized_shortfall": [
+      -0.0531583814697989,
+      -0.012144857456370506,
+      0.002709346847116323,
+      0.0038040678264007477
+     ],
+     "predicted_shortfall_closedform": [
+      0.08806848308679328,
+      0.009785387009643699,
+      0.0010872652232937438,
+      0.0024463467524109246
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.052,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "USDJPY_blk2",
+   "config": {
+    "pair": "USDJPY",
+    "block": 2,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "USDJPY",
+    "block": 2,
+    "n_one_step_bets": 80738,
+    "n_paths": 40,
+    "path_len": 1345,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": -1.324708081309192e-06,
+    "sigma2_warmup": 3.207719625488799e-08,
+    "pi_star": -40.807977943022394,
+    "pi_star_insample": 42.91499795497111,
+    "comparators": {
+     "crra_0.25": {
+      "pi": -145.74277836793712,
+      "mean_rel_return": 0.8409664903851495,
+      "path_se": 0.061155289686227854,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": -81.61595588604479,
+      "mean_rel_return": 0.939731762342489,
+      "path_se": 0.02780201329873783,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": -27.205318628681596,
+      "mean_rel_return": 1.0215138740423728,
+      "path_se": 0.009944210080809902,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": -20.403988971511197,
+      "mean_rel_return": 1.0326335770505701,
+      "path_se": 0.01501701981750079,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.068416736474361,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": 43.358476564461284,
+      "mean_rel_return": 1.002236077145156,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": -40.807977943022394,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.9262395919095372,
+      "crra_0.5": 0.5088979745265524,
+      "crra_1.5": 0.0023514732946230054,
+      "crra_2": 0.0023514732946230054
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.5107609305456715,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      11011.312340216684,
+      1665.2910637982022,
+      185.03234042202246,
+      416.32276594955056
+     ],
+     "realized_shortfall": [
+      0.15903350961485052,
+      0.06026823765751099,
+      -0.021513874042372816,
+      -0.03263357705057013
+     ],
+     "predicted_shortfall_closedform": [
+      0.23753508813127286,
+      0.03592351641491472,
+      0.003991501823879413,
+      0.00898087910372868
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.063,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "USDJPY_blk3",
+   "config": {
+    "pair": "USDJPY",
+    "block": 3,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "USDJPY",
+    "block": 3,
+    "n_one_step_bets": 80737,
+    "n_paths": 40,
+    "path_len": 1345,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 1.5230273455088633e-07,
+    "sigma2_warmup": 8.450235899920416e-09,
+    "pi_star": 18.356704246318998,
+    "pi_star_insample": -37.640142025464485,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 73.42681698527599,
+      "mean_rel_return": 0.8720990377896486,
+      "path_se": 0.03992025105409639,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 36.713408492637996,
+      "mean_rel_return": 0.958309803889916,
+      "path_se": 0.015023828284102056,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 12.237802830879332,
+      "mean_rel_return": 1.0136153204440763,
+      "path_se": 0.0054497674556181095,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": 9.178352123159499,
+      "mean_rel_return": 1.0203676746309522,
+      "path_se": 0.008264131932262126,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.038618791520801,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": -48.51414693670017,
+      "mean_rel_return": 1.0987114102061752,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 18.356704246318998,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.884432005578595,
+      "crra_0.5": 0.3297098641524087,
+      "crra_1.5": 0.0007636984347557185,
+      "crra_2": 0.0007636984347557185
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.30015191558898535,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      3032.7173170814335,
+      336.9685907868259,
+      37.440954531869544,
+      84.24214769670648
+     ],
+     "realized_shortfall": [
+      0.1279009622103514,
+      0.041690196110083955,
+      -0.013615320444076318,
+      -0.020367674630952237
+     ],
+     "predicted_shortfall_closedform": [
+      0.017234276362432722,
+      0.001914919595825858,
+      0.0002127688439806509,
+      0.0004787298989564645
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 1.979,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "AUDUSD_blk0",
+   "config": {
+    "pair": "AUDUSD",
+    "block": 0,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "AUDUSD",
+    "block": 0,
+    "n_one_step_bets": 80536,
+    "n_paths": 40,
+    "path_len": 1342,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 5.024688403479879e-06,
+    "sigma2_warmup": 6.204757394202115e-08,
+    "pi_star": 80.83964786766794,
+    "pi_star_insample": 30.496108329456575,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 230.97042247905122,
+      "mean_rel_return": 0.8639180291762341,
+      "path_se": 0.2205667224822069,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 161.67929573533587,
+      "mean_rel_return": 0.8569660993405585,
+      "path_se": 0.11489166369624433,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 53.89309857844529,
+      "mean_rel_return": 1.1467701792143425,
+      "path_se": 0.0738582760146884,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": 40.41982393383397,
+      "mean_rel_return": 1.258127753184635,
+      "path_se": 0.13367801302753418,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.8644959819112816,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": 13.280799292545453,
+      "mean_rel_return": 1.2092705482103558,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 80.83964786766794,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.8553854739024629,
+      "crra_0.5": 0.24912671797696642,
+      "crra_1.5": 8.238813271771317e-07,
+      "crra_2": 8.238813271771317e-07
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.23027104249164287,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      22539.24948541397,
+      6535.048667368549,
+      726.1165185965054,
+      1633.7621668421373
+     ],
+     "realized_shortfall": [
+      0.13608197082376594,
+      0.14303390065944155,
+      -0.14677017921434254,
+      -0.2581277531846351
+     ],
+     "predicted_shortfall_closedform": [
+      0.9383973576084471,
+      0.2720797072355854,
+      0.030231078581731706,
+      0.06801992680889635
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 1.926,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "AUDUSD_blk1",
+   "config": {
+    "pair": "AUDUSD",
+    "block": 1,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "AUDUSD",
+    "block": 1,
+    "n_one_step_bets": 80536,
+    "n_paths": 40,
+    "path_len": 1342,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 1.1161712251279093e-06,
+    "sigma2_warmup": 3.837750985839158e-08,
+    "pi_star": 28.641177726129882,
+    "pi_star_insample": 60.36582542466711,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 114.56471090451953,
+      "mean_rel_return": 1.2905063642585344,
+      "path_se": 0.19755410004250587,
+      "dominated": false
+     },
+     "crra_0.5": {
+      "pi": 57.282355452259765,
+      "mean_rel_return": 1.0637742945499553,
+      "path_se": 0.043346148462998405,
+      "dominated": false
+     },
+     "crra_1.5": {
+      "pi": 19.09411848408659,
+      "mean_rel_return": 0.9823799352181396,
+      "path_se": 0.012356870492075563,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": 14.320588863064941,
+      "mean_rel_return": 0.9740654272902113,
+      "path_se": 0.01828617769593881,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9508050406344234,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": 42.45633404108665,
+      "mean_rel_return": 0.9659124708317244,
+      "dominated": true
+     },
+     "kelly_star": {
+      "pi": 28.641177726129882,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.6404150544116378,
+      "crra_0.5": 0.05000019974410529,
+      "crra_1.5": 0.05000019974410529,
+      "crra_2": 0.05000019974410529
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.012026808394393247,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      7382.853553857826,
+      820.3170615397585,
+      91.14634017108426,
+      205.07926538493962
+     ],
+     "realized_shortfall": [
+      -0.2905063642585344,
+      -0.06377429454995531,
+      0.0176200647818604,
+      0.025934572709788717
+     ],
+     "predicted_shortfall_closedform": [
+      0.19011814401602706,
+      0.021124238224003007,
+      0.002347137580444778,
+      0.005281059556000752
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.087,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "AUDUSD_blk2",
+   "config": {
+    "pair": "AUDUSD",
+    "block": 2,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "AUDUSD",
+    "block": 2,
+    "n_one_step_bets": 80536,
+    "n_paths": 40,
+    "path_len": 1342,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 1.7816800924032682e-06,
+    "sigma2_warmup": 4.496379536886313e-08,
+    "pi_star": 39.09648254751335,
+    "pi_star_insample": 86.1050708129332,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 123.13852770870344,
+      "mean_rel_return": 1.2269543057970682,
+      "path_se": 0.15386258300490385,
+      "dominated": false
+     },
+     "crra_0.5": {
+      "pi": 78.1929650950267,
+      "mean_rel_return": 1.0888005439094486,
+      "path_se": 0.05061011646752432,
+      "dominated": false
+     },
+     "crra_1.5": {
+      "pi": 26.06432169834223,
+      "mean_rel_return": 0.973033809851462,
+      "path_se": 0.013209085512228214,
+      "dominated": true
+     },
+     "crra_2": {
+      "pi": 19.548241273756673,
+      "mean_rel_return": 0.9598266565133905,
+      "path_se": 0.019403776627757316,
+      "dominated": true
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 0.9211889496262258,
+      "dominated": true
+     },
+     "adaptive_numeraire": {
+      "pi_final": 84.04204516119009,
+      "mean_rel_return": 1.1758000584430246,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 39.09648254751335,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 0.483742666847784,
+      "crra_0.5": 0.001836666197882512,
+      "crra_1.5": 3.3048505924750173e-10,
+      "crra_2": 3.3048505924750173e-10
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 0.0013920395936154785,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      7063.0653548755145,
+      1528.5349475880157,
+      169.83721639866843,
+      382.1337368970039
+     ],
+     "realized_shortfall": [
+      -0.2269543057970682,
+      -0.08880054390944858,
+      0.02696619014853796,
+      0.0401733434866095
+     ],
+     "predicted_shortfall_closedform": [
+      0.21309767317195816,
+      0.04611697957292482,
+      0.005124108841436092,
+      0.011529244893231205
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.252,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  },
+  {
+   "cell_id": "AUDUSD_blk3",
+   "config": {
+    "pair": "AUDUSD",
+    "block": 3,
+    "gammas": [
+     0.25,
+     0.5,
+     1.5,
+     2.0
+    ]
+   },
+   "measurements": {
+    "pair": "AUDUSD",
+    "block": 3,
+    "n_one_step_bets": 80536,
+    "n_paths": 40,
+    "path_len": 1342,
+    "betting_hypothesis": "intraday mean-reversion (-sign of lagged return * excess)",
+    "mu_excess_warmup": 2.0642159179937874e-06,
+    "sigma2_warmup": 2.861841038065802e-08,
+    "pi_star": 73.10136603524657,
+    "pi_star_insample": -0.6344486372318414,
+    "comparators": {
+     "crra_0.25": {
+      "pi": 162.44748007832567,
+      "mean_rel_return": 0.7442594879824019,
+      "path_se": 0.0527512065614405,
+      "dominated": true
+     },
+     "crra_0.5": {
+      "pi": 146.20273207049314,
+      "mean_rel_return": 0.7906171921912966,
+      "path_se": 0.04616033778826961,
+      "dominated": true
+     },
+     "crra_1.5": {
+      "pi": 48.734244023497716,
+      "mean_rel_return": 1.0687104855927205,
+      "path_se": 0.022705407032844738,
+      "dominated": false
+     },
+     "crra_2": {
+      "pi": 36.550683017623285,
+      "mean_rel_return": 1.102775976334289,
+      "path_se": 0.03577169242829056,
+      "dominated": false
+     },
+     "buy_and_hold": {
+      "pi": 1.0,
+      "mean_rel_return": 1.2057207257186022,
+      "dominated": false
+     },
+     "adaptive_numeraire": {
+      "pi_final": 10.965204905286981,
+      "mean_rel_return": 1.1406414166584522,
+      "dominated": false
+     },
+     "kelly_star": {
+      "pi": 73.10136603524657,
+      "mean_rel_return": 1.0,
+      "dominated": true
+     }
+    },
+    "insample_dominance": {
+     "ratios": {
+      "crra_0.25": 1.0,
+      "crra_0.5": 0.9998471408020349,
+      "crra_1.5": 2.5899398150059965e-07,
+      "crra_2": 2.5899398150059965e-07
+     },
+     "holds": true,
+     "buy_and_hold_raw_ratio": 1.060153795785927,
+     "note": "in-class CRRA fractions on the SAME betting stream and grid; every ratio is <= 1 by construction, since pi* maximizes realized log-wealth over that grid. buy_and_hold is a different (raw-asset) process, reported separately."
+    },
+    "shortfall_identity": {
+     "delta_pi_sq": [
+      7982.728094598896,
+      5343.809716219101,
+      593.7566351354556,
+      1335.9524290547752
+     ],
+     "realized_shortfall": [
+      0.25574051201759807,
+      0.20938280780870344,
+      -0.06871048559272053,
+      -0.10277597633428903
+     ],
+     "predicted_shortfall_closedform": [
+      0.15329195532942289,
+      0.10261692877424185,
+      0.011401880974915759,
+      0.025654232193560462
+     ],
+     "gammas": [
+      0.25,
+      0.5,
+      1.5,
+      2.0
+     ]
+    },
+    "all_competitors_dominated": false
+   },
+   "wall_s": 2.256,
+   "exit_status": "ok",
+   "schema_version": 1,
+   "run_mode": "production"
+  }
+ ]
+}
